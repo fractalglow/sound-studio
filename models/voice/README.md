@@ -241,6 +241,10 @@ syllable is heard on its own (outtake voice 019). The recognizer works at 16 kHz
 is no human recording here beside either voice, so these figures say as much about it as about the voices. A listener is the
 test that matters.
 
+**First sentence (v1.4).** "Your ears are the better judge here," from the conversation, spoken by the tube
+(`tests/voice/say.js`: ARPAbet with chosen durations, a pitch line of a few anchors, 2.45 s). Not a test: a listening. One
+reading: PocketSphinx, left free with its whole English vocabulary, wrote it down as "for oriental rug he". Kept.
+
 **Outtakes.**
 - voice 008, every fricative hissed at 6-9 kHz, sh above f: one fixed wide noise band. Now each jet's noise peaks where its
   speed and width put it (a Strouhal number, set by measurement).
