@@ -1,3 +1,5 @@
+**On the shelf at v1.5 (2026-12-08): see SHELVED.md. The studio sings with singer v0.2.**
+
 # Voice v1.0: a voice built as a body of air
 
 The studio's first singer (models/singer.js, v0.2) was a formant synthesizer: a buzz passed through four resonances set by
