@@ -15,10 +15,13 @@
 // sphenoidal 8.36 and 5.74 cm^3 at 4.2 cm, maxillary 11.0 and 9.92 cm^3 at 6.0 and 6.3 cm). The frontal sinuses' openings
 // were not measured; they are left out. What is heard is the flow from the lips and the nostrils together, differentiated.
 // Turbulence in the tract (step 4): where air jets through a narrowing fast enough (Reynolds number above 1800), it makes a
-// noise pressure growing with Re^2 above 1800^2 (Flanagan's form), injected just downstream of the narrowing; for a narrowing
-// within 3 cm of the lips (s, sh, and the like) the jet strikes the teeth, an obstacle that makes it noisier (Shadle), and
-// the noise is put in at the teeth. Its strength is one number, set from /s/'s level against its vowel (Jongman, Wayland and
-// Wong 2000); the other fricatives' spectra and levels are then predictions.
+// noise pressure growing as v^3 sqrt(A) (Stevens 1971), shaped by the jet's Strouhal frequency and injected just downstream
+// of the narrowing. Where the jet leaves the narrowing and travels at least half a centimetre before striking the teeth (s, sh),
+// the teeth are an obstacle that makes it noisier (Shadle 1985) and the noise is put in there; a narrowing at the teeth or
+// lips (th, f) has no obstacle ahead of it. The jet's speed is held to what the pressure behind it can drive by the loss of
+// a jet widening into a wider tube (Borda-Carnot). The noise strength is one number, set so the four voiceless fricatives'
+// mean level against the vowel is the published mean (Jongman, Wayland and Wong 2000); each one's own level and spectrum
+// are then readings.
 // Shapes: measured area functions (story2008.json, MRI of one adult speaker, 44 sections), resampled to this tube's sections,
 // and scaled in length for other voices. The simulation runs at four times 44.1 kHz and is filtered down.
 'use strict';
@@ -56,6 +59,7 @@ class Tract {
     this.iL = 0; this.prad = 0; this.uPrev = 0;                  // radiation load: current in its inertance, pressure at the lips
     this.walls = o.walls !== false;
     this.turb = o.turbulence ?? 0;                               // supraglottal turbulence strength (0: off, as in steps 1-3)
+    this.jetLoss = o.jetLoss !== false;                          // step 4: on unless asked off
     this.st = o.strouhal ?? 0.2;                                 // where a jet's noise peaks: f = st x velocity / diameter
     this.pz = new Float64Array(N + 1); this.zl = new Float64Array(N + 1); this.zm = new Float64Array(N + 1); this.zh = new Float64Array(N + 1); this.zs = 9;
     this.fir = lowpass(); this.hist = new Float64Array(this.fir.length); this.hpos = 0;
@@ -72,7 +76,11 @@ class Tract {
       if (A[j - 1] <= 0 || A[j] <= 0) { u[j] = 0; continue; }  // a closure: nothing passes
       // the air between two section centres: half of each section, in series (an averaged area hid a narrow neighbour and
       // let the step outrun the physics when the lips sealed: outtake voice 004)
-      const Lj = RHO * dx / 2 * (1 / A[j - 1] + 1 / A[j]), Rj = 8 * Math.PI * MU * dx / 2 * (1 / (A[j - 1] * A[j - 1]) + 1 / (A[j] * A[j]));
+      const Lj = RHO * dx / 2 * (1 / A[j - 1] + 1 / A[j]); let Rj = 8 * Math.PI * MU * dx / 2 * (1 / (A[j - 1] * A[j - 1]) + 1 / (A[j] * A[j]));
+      // the jet's loss where air passes from narrow to wide (Borda-Carnot): rho/2 v^2 (1 - A_up/A_down)^2, as a resistance
+      // growing with the flow (the tube had only wall friction, so a narrowing hardly held the flow back: outtake voice 013)
+      if (this.jetLoss) { const up = u[j] >= 0 ? A[j - 1] : A[j], dn = u[j] >= 0 ? A[j] : A[j - 1];
+        if (up < dn) { const r = 1 - up / dn; Rj += 0.5 * RHO * Math.abs(u[j]) / (up * up) * r * r; } }
       u[j] = (u[j] * (Lj / DT - Rj / 2) + (p[j - 1] - p[j] + this.pz[j])) / (Lj / DT + Rj / 2);
     }
     if (this.turb) this.turbulence(dx);
@@ -103,7 +111,10 @@ class Tract {
       // solved implicitly together: with small lips the load reacts faster than one step, and an explicit update overshoots
       // (outtake voice 001: /u/, lips 0.16 cm^2, blew up)
       const a = DT * Rr / Lr, Reff = Rr / (1 + a);
-      u[N] = (Lh / DT * u[N] + p[N - 1] + Reff * this.iL) / (Lh / DT + Reff);
+      // the jet leaving the lips loses its kinetic energy into the open air (Borda-Carnot with nothing downstream), and the
+      // noise made there (a lip release, /f/ near the lips) drives the lip flow (that noise was made but went nowhere: outtake voice 015)
+      const Rjet = this.jetLoss ? 0.5 * RHO * Math.abs(u[N]) / (Al * Al) : 0;
+      u[N] = (Lh / DT * u[N] + p[N - 1] + this.pz[N] + Reff * this.iL) / (Lh / DT + Reff + Rjet);
       this.iL = (this.iL + a * u[N]) / (1 + a); this.prad = Rr * (u[N] - this.iL); }
     }
     for (let i = 0; i < N; i++) {                              // pressures: air's springiness, filled by the flows in and out, and by the walls moving
@@ -131,21 +142,29 @@ class Tract {
   turbulence(dx) {
     const N = this.N, A = this.A, u = this.u, pz = this.pz, NU = 0.15, Rc2 = 1800 * 1800, teeth = Math.max(1, N - 1 - Math.round(0.7 / dx));
     pz.fill(0);
-    for (let j = 1; j < N; j++) {
-      const Am = Math.min(A[j - 1], A[j]); if (Am <= 0 || Am > 1.0) continue;
+    for (let j = 1; j <= N; j++) {
+      if (j === N && !this.jetLoss) break;                     // the lip exit (open air downstream), with jet losses on
+      let Am = j === N ? A[N - 1] : Math.min(A[j - 1], A[j]), r = 1; if (Am <= 0 || Am > 1.0) continue;
+      // with jet losses on, the noise comes where the jet leaves a narrowing: its source is the upstream area's jet, weighted by
+      // the share of its energy the widening takes, (1 - A_up/A_down)^2 (zero inside an even narrowing, near one at an abrupt exit)
+      // (every narrowed junction made noise, so a two-section constriction sounded twice and its entrance hissed: outtake voice 014)
+      if (this.jetLoss && j < N) { const up = u[j] >= 0 ? A[j - 1] : A[j], dn = u[j] >= 0 ? A[j] : A[j - 1]; if (up >= dn || up > 1.0) continue; Am = up; r = (1 - up / dn) * (1 - up / dn); }
+      if (j === N && u[N] <= 0) continue;                       // air drawn in at the lips makes its jet inside, at the next widening
       const Re = 2 * Math.abs(u[j]) / (NU * Math.sqrt(Math.PI * Am)); if (Re * Re <= Rc2) continue;
       // the noise grows with the pressure drop across the narrowing, as Stevens (1971) measured for consonants: amplitude
       // proportional to velocity^3 x sqrt(area). (Flanagan's Re^2 rule, first used here, does not see velocity in a slit: outtake voice 009)
-      const vj = Math.abs(u[j]) / Am, e = vj * vj * vj * Math.sqrt(Am) * 1e-9;
-      const fromLips = (N - j) * dx, obst = fromLips < 3.0 && fromLips > 0.6;                // the jet strikes the teeth
-      const k = obst ? teeth : Math.min(N, j + 1);
+      const vj = Math.abs(u[j]) / Am, e = r * vj * vj * vj * Math.sqrt(Am) * 9.8e-8;   // 9.8e-8: f and th at 0.1 cm^2 at their published mean level (step 4, with jet losses)
+      const fromLips = (N - j) * dx, obst = fromLips < 4.5 && fromLips > 1.2;                // the jet travels to the teeth (0.7 cm) and strikes them
+      const k = obst ? teeth : j;                                  // at the exit itself, where the jet's resistance is the source's own (Flanagan); at the teeth for an obstacle
       this.zs = (this.zs * 1664525 + 1013904223) >>> 0; const w = this.zs / 4294967296 * 2 - 1;
       // jet noise peaks near f = St x velocity / jet diameter (St set by measurement, below) (a fast thin jet hisses high, a slower
       // wide one low, leaving the cavity in front to shape it); two low-pass poles there, a high-pass near 200 Hz.
       // (a fixed wide band put every fricative's energy at 6-9 kHz, sh above f: outtake voice 008)
       const v = vj, dj = 2 * Math.sqrt(Am / Math.PI), fc = Math.max(500, Math.min(12000, this.st * v / dj)), al = 1 - Math.exp(-2 * Math.PI * fc / FS);
-      this.zl[k] += al * (w - this.zl[k]); this.zm[k] += al * (this.zl[k] - this.zm[k]);
-      const hpf = this.zm[k] - this.zh[k]; this.zh[k] = 0.993 * this.zh[k] + 0.007 * this.zm[k];
+      // each source keeps its own filter (they were kept per injection point, so two sources feeding the teeth ran one filter
+      // twice a step at two cutoffs: outtake voice 016)
+      this.zl[j] += al * (w - this.zl[j]); this.zm[j] += al * (this.zl[j] - this.zm[j]);
+      const hpf = this.zm[j] - this.zh[j]; this.zh[j] = 0.993 * this.zh[j] + 0.007 * this.zm[j];
       pz[k] += this.turb * (obst ? 3 : 1) * e * hpf * Math.sign(u[j]);
     }
   }

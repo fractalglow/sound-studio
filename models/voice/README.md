@@ -145,10 +145,11 @@ breathiness, aspiration and the sound of an inhale. Settings glide toward their 
 the tract (the bifurcations Titze describes). No subglottal tract: the lungs are a steady pressure. Growl's false-fold
 rattle is imposed. Falsetto here is a setting, not a register the folds fall into; the break between registers is a switch.
 
-## Step 4: consonants (in progress)
+## Step 4: consonants (in progress; v1.1)
 
-**Files.** `speech.js` (phonemes to movements of the tube), `tract.js` turbulence, tests `tests/voice/consonants.js`,
-`fit_fricatives.py`, `cv_tokens.js`; results `results/fricatives_check.csv`, `fricative_sweep.csv`, `cv_recognition.csv`.
+**Files.** `speech.js` (phonemes to movements of the tube), `tract.js` turbulence and jet losses, tests
+`tests/voice/consonants.js`, `fric_scan.sh`, `fric_level.py`, `cv_tokens.js` (`fit_fricatives.py`, v1.0's fit); results
+`results/fricatives_check_v11.csv`, `cv_recognition_v11.csv` (v1.0: `fricatives_check.csv`, `cv_recognition.csv`).
 
 **How it speaks.** Vowels set the tube's underlying shape, gliding from vowel to vowel; each consonant is a narrowing or a
 closure laid over that shape at its place (a smooth dip, flat across the nearest section, after Story 2005's superposition
@@ -160,26 +161,40 @@ glottis, so a voiceless consonant, with the glottis wide open, aspirated as loud
 fricatives. Both noise sources now follow what Stevens (1971) measured for consonants: amplitude ~ velocity^3 x sqrt(area),
 above the critical Re. Step 3 was recalibrated by the same criterion (breathy now 11.8 dB noisier than modal; modal 29.8 dB).
 
-**Fricatives, against Jongman, Wayland and Wong (2000).** What is fitted: each voiceless fricative's constriction area, set
-so its noise sits at its published level against the vowel (f 0.100, th 0.150, s 0.112, sh 0.136 cm^2); the noise's breadth
-(Strouhal 0.3) and strength fixed. What is then a test, their spectral means (40 ms Hamming window mid-fricative, 0-11 kHz):
+**v1.1: the air is held back by its own jets.** The tube had only wall friction, so a narrowing hardly resisted the flow:
+in a steady /s/ the jet ran at 77 m/s with 861 cm^3/s through 0.11 cm^2, about twice what the pressure behind it can drive.
+Every junction where the air passes from narrow to wide now loses the jet's energy as it widens (Borda-Carnot, half rho v^2
+(1 - A_up/A_down)^2), the lips into open air included. The same /s/ now runs 348 cm^3/s at 6 cmH2O behind the constriction,
+in the range measured for fricatives. The noise comes where the jet leaves a narrowing, weighted by the share of its energy
+that widening takes, and is injected behind the jet's own resistance (Flanagan's source with its constriction as internal
+impedance), or at the teeth when the jet travels at least half a centimetre to strike them (s, sh). Vowels move little: level
+-0.2 to -3.3 dB, spectrum 0.2-3.4 dB rms (the larger figures in breathy /u/, through rounded lips); the voicebox's readings
+hold (modal HNR 30.1 dB, was 29.8; breathy H1-H2 15.0 dB, was 13.0; pressed and falsetto unchanged). The tract's own noise in
+modal vowels sits 43-75 dB below them, in breathy /u/ 23 dB.
 
-| | here | published (both sexes, voiced and voiceless pooled) |
-|---|---|---|
-| s | 8397 Hz | 6133 Hz (+37%) |
-| f | 6099 | 5108 (+19%) |
-| th | 5941 | 5137 (+16%) |
-| sh | 5063 | 4229 (+20%) |
+**Fricatives, against Jongman, Wayland and Wong (2000).** Set, in this order: the noise's breadth (Strouhal 0.56) so the four
+voiceless fricatives' mean spectral mean is the published mean; its strength so f and th, at 0.1 cm^2, sit at their published
+mean level; s's and sh's areas (0.184, 0.210 cm^2) from a scan of level against area (`tests/voice/fric_scan.sh`). Readings:
 
-The order is right (s highest, sh lowest, f and th between); all are too bright, s the most. The likeliest reason: no lips
-beyond the teeth, so the cavity in front of the teeth is too short. Open.
+| | spectral mean, here | published | level re vowel, here | published |
+|---|---|---|---|---|
+| s | 5395 Hz | 6133 (-12%) | -10.9 dB (set) | -11.0 |
+| sh | 4959 | 4229 (+17%) | -9.9 (set) | -9.9 |
+| f | 4471 | 5108 (-12%) | -21.9 | -20.8 |
+| th | 4353 | 5137 (-15%) | -20.7 | -21.9 |
 
-**Intelligibility: the first measurement.** 22 consonants before /a/ (p b t d k g f v th dh s z sh m n l r w y h ch jh), each at
-three pitches, by this voice and by singer v0.2, same timing, recognized by PocketSphinx restricted to the 22 syllables
-(chance 4.5%). Voice v1.0: 6 of 66 (9%). Singer v0.2: 11 of 66 (17%). The new voice is above chance and below the singer it
-is meant to replace. Its stops are heard as l, w, th: their releases are too weak to register as bursts (under the new law a
-wide-open glottis hardly aspirates, so the puff after p, t, k has gone quiet). There is no human recording to set either
-voice against, so 17% says as much about the recognizer as about the singer.
+v1.0's spectral means were 16-37% too bright; these are 12-17% off either way. s is highest, as it should be; sh sits above
+f and th, where it should sit below: its 2-3 kHz resonance is there, but so is a strong 8-10 kHz band from the teeth.
+
+**Intelligibility.** 22 consonants before /a/ (p b t d k g f v th dh s z sh m n l r w y h ch jh), three pitches each, by this
+voice and by singer v0.2, recognized by PocketSphinx restricted to the 22 syllables (chance 4.5%): v1.0 7 of 66 (11%), v1.1
+8 of 66 (12%), singer v0.2 13 of 66 (20%). (A first reading, 6 and 11, was made through a filter that cut the test's copies
+from 4 kHz: outtake voice 012.) Neither voice gets a single stop. v1.1's stops, traced in 5 ms steps against the vowel's
+loudest 30 ms: /t/ and /k/ open with a 5 ms burst near the vowel's level centred at 4-5 kHz, then 15 ms of low sound
+(centroid 1-2 kHz) within 5 dB of the vowel, then aspiration 20 dB down at 6-7 kHz until the voice starts. That low part is
+not noise (it remains with every noise source off): it is the tract ringing as the held pressure is let go. Whether it is
+too loud, or the opening too quick, is the next question. There is no human recording to set either voice against, so these
+percentages say as much about the recognizer as about the voices.
 
 **Outtakes.**
 - voice 008, every fricative hissed at 6-9 kHz, sh above f: one fixed wide noise band. Now each jet's noise peaks where its
@@ -190,6 +205,15 @@ voice against, so 17% says as much about the recognizer as about the singer.
   The first fricative fit was made on that wrong geometry and thrown away.
 - voice 011, the recognizer heard nothing: the planner left the voice sounding through the lead and the tail, so every
   syllable was "ah-pa-ah". It now rests outside the utterance.
+- voice 012, the recognition test's 16 kHz copies were made with two one-pole filters that cut from about 4 kHz, taking
+  most of every fricative and burst away from the ear. Now a proper resampler.
+- voice 013, a narrowing hardly held the air back (wall friction only), so jets ran about twice as fast as their pressure
+  allows, and the noise law, growing as speed cubed, was calibrated on that. Jet losses added; the noise recalibrated.
+- voice 014, every narrowed junction made noise, so a constriction two sections long sounded twice and its entrance hissed.
+  Now only where the jet widens.
+- voice 015, noise made at the lips went nowhere: the lip flow never took it in, so /f/'s noise and a lip release's were lost.
+- voice 016, the noise filters were kept per injection point, so two sources feeding the teeth ran one filter twice a step,
+  at two cutoffs.
 
 **Open.** Intelligibility of words is still unmeasured (outtake singer 003). The voicebox does not yet feel the tract
 pushing back. No nose, no sinuses, no consonants yet.

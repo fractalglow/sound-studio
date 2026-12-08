@@ -15,16 +15,17 @@ const V = { iy: 'i', ih: 'ɪ', ey: 'e', eh: 'ɛ', ae: 'æ', ah: 'ʌ', aa: 'ɑ', 
 const DIPH = { ay: ['aa', 'iy'], aw: ['aa', 'uh'], oy: ['ao', 'iy'] };
 const PLACE = { lips: [0, 0.45], labiodental: [0.3, 0.45], dental: [1.0, 0.6], alveolar: [1.8, 0.6], postalveolar: [2.8, 0.7], palatal: [4.2, 1.1], velar: [6.2, 1.2] };
 // consonant: place(s) and target area (cm^2), voiced?, nasal?, kind; stops close (0), fricatives narrow, approximants open a little.
-// The fricatives' areas are fitted: each set so its noise sits at its published level against the vowel (Jongman, Wayland and
-// Wong 2000), with the noise's strength and breadth fixed (tests/voice/fit_fricatives.py); their spectra are then the test.
+// Fricative areas (v1.1, with jet losses): f and th at 0.1 cm^2, the area the noise strength was set at (their levels are then
+// readings); s and sh each set so its level against the vowel is the published one (Jongman, Wayland and Wong 2000), read off
+// a scan of level against area (tests/voice/fric_scan.sh). Their spectra are the test. (v1.0's fit: f .100, th .150, s .112, sh .136.)
 const C = {
   p: { at: [['lips', 0]], voiced: false, kind: 'stop', vot: 0.058 }, b: { at: [['lips', 0]], voiced: true, kind: 'stop' },
   t: { at: [['alveolar', 0]], voiced: false, kind: 'stop', vot: 0.070 }, d: { at: [['alveolar', 0]], voiced: true, kind: 'stop' },
   k: { at: [['velar', 0]], voiced: false, kind: 'stop', vot: 0.080 }, g: { at: [['velar', 0]], voiced: true, kind: 'stop' },
   f: { at: [['labiodental', 0.100]], voiced: false, kind: 'fric' }, v: { at: [['labiodental', 0.100]], voiced: true, kind: 'fric' },
-  th: { at: [['dental', 0.150]], voiced: false, kind: 'fric' }, dh: { at: [['dental', 0.150]], voiced: true, kind: 'fric' },
-  s: { at: [['alveolar', 0.112]], voiced: false, kind: 'fric' }, z: { at: [['alveolar', 0.112]], voiced: true, kind: 'fric' },
-  sh: { at: [['postalveolar', 0.136], ['lips', 1.2]], voiced: false, kind: 'fric' }, zh: { at: [['postalveolar', 0.136], ['lips', 1.2]], voiced: true, kind: 'fric' },
+  th: { at: [['dental', 0.100]], voiced: false, kind: 'fric' }, dh: { at: [['dental', 0.100]], voiced: true, kind: 'fric' },
+  s: { at: [['alveolar', 0.184]], voiced: false, kind: 'fric' }, z: { at: [['alveolar', 0.184]], voiced: true, kind: 'fric' },
+  sh: { at: [['postalveolar', 0.210], ['lips', 1.2]], voiced: false, kind: 'fric' }, zh: { at: [['postalveolar', 0.210], ['lips', 1.2]], voiced: true, kind: 'fric' },
   h: { at: [], voiced: false, kind: 'fric' },
   m: { at: [['lips', 0]], voiced: true, nasal: true, kind: 'nasal' }, n: { at: [['alveolar', 0]], voiced: true, nasal: true, kind: 'nasal' },
   ng: { at: [['velar', 0]], voiced: true, nasal: true, kind: 'nasal' },

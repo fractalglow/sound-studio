@@ -1,3 +1,4 @@
+# Voice v1.0 step 4 (superseded in v1.1 by fric_scan.sh: with jet losses a fricative is no longer quieter for being wider, so bisection fails)
 # Voice v1.0 step 4: each voiceless fricative's constriction area set so its level against the vowel is the published one
 # (Jongman, Wayland and Wong 2000, Table V); strength and breadth of the noise held fixed. Bisection on log area.
 import json, os, subprocess, sys, numpy as np
