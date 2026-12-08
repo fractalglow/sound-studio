@@ -16,17 +16,28 @@
 // were not measured; they are left out. What is heard is the flow from the lips and the nostrils together, differentiated.
 // Turbulence in the tract (step 4): where air jets through a narrowing fast enough (Reynolds number above 1800), it makes a
 // noise pressure growing as v^3 sqrt(A) (Stevens 1971), shaped by the jet's Strouhal frequency and injected just downstream
-// of the narrowing. Where the jet leaves the narrowing and travels at least half a centimetre before striking the teeth (s, sh),
-// the teeth are an obstacle that makes it noisier (Shadle 1985); a narrowing at the teeth or lips (th, f) has none ahead. The jet's speed is held to what the pressure behind it can drive by the loss of
-// a jet widening into a wider tube (Borda-Carnot). The noise strength is one number, set so the four voiceless fricatives'
-// mean level against the vowel is the published mean (Jongman, Wayland and Wong 2000); each one's own level and spectrum
-// are then readings.
+// of the narrowing. Where the jet leaves the narrowing and travels at least half a centimetre before striking the teeth (s, sh,
+// the release of t), the teeth are an obstacle that makes it noisier (Shadle 1985); where the incisors are themselves a
+// narrowing, the noise is put in at their gap, otherwise at the jet's exit. A narrowing at the teeth or lips (th, f) has no
+// obstacle ahead. The jet's speed is held to what the pressure behind it can drive by the loss of a jet widening into a wider
+// tube (Borda-Carnot). The noise's strength and breadth (Strouhal number) are set from f and th (their published mean level
+// and spectral mean, Jongman, Wayland and Wong 2000); s's and sh's constriction areas from their levels; the rest are readings.
 // Shapes: measured area functions (story2008.json, MRI of one adult speaker, 44 sections), resampled to this tube's sections,
 // and scaled in length for other voices. The simulation runs at four times 44.1 kHz and is filtered down.
 'use strict';
 const C = 35000, RHO = 0.00114, MU = 1.86e-4;                 // cm/s, g/cm^3, g/(cm s): warm humid air
 const WALL = { m: 1.5, r: 1600, k: 3.0e5 };                    // per cm^2 of wall: g, dyn s/cm, dyn/cm (soft tissue)
 const OS = 4, FS = 44100 * OS, DT = 1 / FS;
+// Losses that grow with frequency (v1.3): the air rubbing and exchanging heat in a thin layer along the walls, whose thickness
+// shrinks as the square root of frequency, so both losses grow as sqrt(f) (Flanagan 1972; viscous per unit length
+// (S/A^2) sqrt(rho mu omega / 2), thermal (gamma - 1) S / (rho c^2) sqrt(kappa omega / 2), S the perimeter). sqrt(j omega) is
+// made from twelve first-order high-passes, their weights fitted so the real part follows sqrt(f) within 0.2% from 80 Hz to
+// 16 kHz. (Without them the tube's only friction was steady, so its upper formants rang 4-30 Hz wide where measured ones are
+// 50-90 Hz, and sibilants fell into valleys a real tract does not have: outtake voice 018.)
+const BANK_A = [188.5, 376.2, 750.7, 1498.2, 2990.0, 5967.2, 11908.7, 23766.0, 47429.7, 94655.1, 188902.4, 376991.1];
+const BANK_W = [14.3438, 0.0, 5.7718, 9.6534, 10.7333, 18.4117, 22.2772, 36.4876, 42.2759, 88.1957, 0.0, 414.3773];
+const BANK_AL = BANK_A.map(a => 1 - Math.exp(-a * DT)), BANK_WS = BANK_W.reduce((x, y) => x + y, 0), NB = BANK_A.length;
+const KAPPA = 0.22, GAMMA = 1.4;                               // air's thermal diffusivity (cm^2/s) and ratio of specific heats
 
 function resample(areas, n) {                                   // an area function given in any number of sections, to n sections
   const m = areas.length, out = new Float64Array(n);
@@ -57,7 +68,10 @@ class Tract {
     this.vw = new Float64Array(N); this.xw = new Float64Array(N);     // wall velocity and displacement
     this.iL = 0; this.prad = 0; this.uPrev = 0;                  // radiation load: current in its inertance, pressure at the lips
     this.walls = o.walls !== false;
+    this.hfLoss = o.hfLoss !== false;                            // v1.3: losses growing with frequency (on unless asked off)
+    this.lv = new Float64Array((N + 1) * NB); this.lt = new Float64Array(N * NB);
     this.turb = o.turbulence ?? 0;                               // supraglottal turbulence strength (0: off, as in steps 1-3)
+    this.obstAt = o.obstacleAt ?? 'teeth';                       // v1.3: at the teeth when they narrow ('exit': at the jet's exit)
     this.obstacle = o.obstacle !== false;                        // the teeth as an obstacle (on unless asked off)
     this.jetLoss = o.jetLoss !== false;                          // step 4: on unless asked off
     this.st = o.strouhal ?? 0.2;                                 // where a jet's noise peaks: f = st x velocity / diameter
@@ -81,6 +95,12 @@ class Tract {
       // growing with the flow (the tube had only wall friction, so a narrowing hardly held the flow back: outtake voice 013)
       if (this.jetLoss) { const up = u[j] >= 0 ? A[j - 1] : A[j], dn = u[j] >= 0 ? A[j] : A[j - 1];
         if (up < dn) { const r = 1 - up / dn; Rj += 0.5 * RHO * Math.abs(u[j]) / (up * up) * r * r; } }
+      if (this.hfLoss) {                                       // the boundary layer's friction, sqrt(j omega) times Rv
+        const Rv = Math.sqrt(RHO * MU) * dx / 2 * (2 * Math.sqrt(Math.PI * A[j - 1]) / (A[j - 1] * A[j - 1]) + 2 * Math.sqrt(Math.PI * A[j]) / (A[j] * A[j]));
+        let h = 0; const b = j * NB; for (let k = 0; k < NB; k++) h += BANK_W[k] * this.lv[b + k];
+        u[j] = (u[j] * (Lj / DT - Rj / 2) + (p[j - 1] - p[j] + this.pz[j]) + Rv * h) / (Lj / DT + Rj / 2 + Rv * BANK_WS);
+        for (let k = 0; k < NB; k++) this.lv[b + k] += BANK_AL[k] * (u[j] - this.lv[b + k]);
+      } else
       u[j] = (u[j] * (Lj / DT - Rj / 2) + (p[j - 1] - p[j] + this.pz[j])) / (Lj / DT + Rj / 2);
     }
     if (this.turb) this.turbulence(dx);
@@ -122,7 +142,12 @@ class Tract {
       let uw = 0;
       if (this.walls) { const S = 2 * Math.sqrt(Math.PI * A[i]) * dx;      // wall area of this section
         this.vw[i] += DT * (p[i] - WALL.r * this.vw[i] - WALL.k * this.xw[i]) / WALL.m; this.xw[i] += DT * this.vw[i]; uw = S * this.vw[i]; }
-      if (Ci > 0) p[i] += DT * (u[i] - u[i + 1] - uw - (i === kv ? uv : 0)) / Ci;
+      let ut = 0;
+      if (this.hfLoss && Ci > 0) {                             // heat flowing into the walls, sqrt(j omega) times G
+        const G = (GAMMA - 1) / (RHO * C * C) * Math.sqrt(KAPPA) * 2 * Math.sqrt(Math.PI * A[i]) * dx, b = i * NB;
+        for (let k = 0; k < NB; k++) ut += BANK_W[k] * (p[i] - this.lt[b + k]); ut *= G; }
+      if (Ci > 0) p[i] += DT * (u[i] - u[i + 1] - uw - ut - (i === kv ? uv : 0)) / Ci;
+      if (this.hfLoss) { const b = i * NB; for (let k = 0; k < NB; k++) this.lt[b + k] += BANK_AL[k] * (p[i] - this.lt[b + k]); }
     }
     this.uNose = uNose;
     return u[N] + uNose;                                        // the lips and the nostrils radiate together
@@ -158,7 +183,12 @@ class Tract {
       // at the exit itself, where the jet's resistance is the source's own (Flanagan); an obstacle ahead makes it louder, not
       // elsewhere (put in at the teeth, the noise rang the short tube between teeth and lips at 13 and 19 kHz, and /s/ and
       // the /t/ burst carried most of their energy there: outtake voice 017)
-      const k = j;
+      // where the incisors are a narrowing of their own (s, z, sh, zh, t, d: the jaw raised), the jet strikes them and the noise
+      // is put in where the air leaves their gap (Shadle's obstacle source); where they are not, at the jet's own exit
+      let k = j;
+      if (obst && this.obstAt !== 'exit') { let best = -1, rb = 1.3;
+        for (let q = Math.max(j + 1, teeth - 1); q <= Math.min(N, teeth + 2); q++) { const rr = (q < N ? A[q] : 99) / A[q - 1]; if (A[q - 1] < 1.0 && rr > rb) { rb = rr; best = q; } }
+        if (best > 0) k = best; }
       this.zs = (this.zs * 1664525 + 1013904223) >>> 0; const w = this.zs / 4294967296 * 2 - 1;
       // jet noise peaks near f = St x velocity / jet diameter (St set by measurement, below) (a fast thin jet hisses high, a slower
       // wide one low, leaving the cavity in front to shape it); two low-pass poles there, a high-pass near 200 Hz.

@@ -30,7 +30,7 @@ function pulse(x, sq) { const r = sq / (1 + sq); return x < r ? 0.5 - 0.5 * Math
 // phonate: o = { dur, f0: t => Hz, quality: t => name or {name: weight, ...} or settings, shape: t => {areas, length, velum},
 //   inhale: [[t0, t1], ...], gain, seed, tract: {nasal}, noise: k (turbulence strength), trace: true }
 function phonate(o) {
-  const sr = 44100, n = Math.round(o.dur * sr), out = new Float64Array(n), T = new Tract({ sections: 40, nasal: o.tract?.nasal !== false, turbulence: o.tract?.turbulence ?? 0, strouhal: o.tract?.strouhal ?? 0.79, jetLoss: o.tract?.jetLoss, obstacle: o.tract?.obstacle });
+  const sr = 44100, n = Math.round(o.dur * sr), out = new Float64Array(n), T = new Tract({ sections: 40, nasal: o.tract?.nasal !== false, turbulence: o.tract?.turbulence ?? 0, strouhal: o.tract?.strouhal ?? 0.79, jetLoss: o.tract?.jetLoss, obstacle: o.tract?.obstacle, obstacleAt: o.tract?.obstacleAt });
   const trace = o.trace ? { ag: new Float32Array(n), ug: new Float32Array(n), pn: new Float32Array(n) } : null;
   let s = (o.seed || 7) >>> 0; const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296) * 2 - 1;
   let ph = 0, cyc = 0, per = 1, amp = 1, nz1 = 0, nz2 = 0, nzp = 0, nza = 0, ventPh = 0;

@@ -15,11 +15,11 @@ const V = { iy: 'i', ih: 'ɪ', ey: 'e', eh: 'ɛ', ae: 'æ', ah: 'ʌ', aa: 'ɑ', 
 const DIPH = { ay: ['aa', 'iy'], aw: ['aa', 'uh'], oy: ['ao', 'iy'] };
 const PLACE = { lips: [0, 0.45], teeth: [0.7, 0.2], labiodental: [0.3, 0.45], dental: [1.0, 0.6], alveolar: [1.8, 0.6], postalveolar: [2.8, 0.7], palatal: [4.2, 1.1], velar: [6.2, 1.2] };
 // consonant: place(s) and target area (cm^2), voiced?, nasal?, kind; stops close (0), fricatives narrow, approximants open a little.
-// Fricative areas (v1.2, with jet losses and the incisors): f and th at 0.1 cm^2, the area the noise strength was set at (their levels are then
+// Fricative areas (v1.3, with jet losses, the incisors, and the noise at their gap): f and th at 0.1 cm^2, the area the noise strength was set at (their levels are then
 // readings); s and sh each set so its level against the vowel is the published one (Jongman, Wayland and Wong 2000), read off
-// a scan of level against area (tests/voice/fric_scan.sh). Their spectra are the test. (v1.0: f .100, th .150, s .112, sh .136; v1.1: s .184, sh .210.)
-// The incisors (v1.2): MRI does not see teeth, so the measured shapes have none. For s, z, t and d, whose jaw rises to bring
-// the tongue tip to the ridge, the upper and lower incisors leave a gap the jet must pass through 0.7 cm behind the lips
+// a scan of level against area (tests/voice/fric_scan.sh). Their spectra are the test. (v1.0: f .100, th .150, s .112, sh .136; v1.1: s .184, sh .210; v1.2: s .205, sh .115.)
+// The incisors (v1.2; sh and zh since v1.3): MRI does not see teeth, so the measured shapes have none. For s, z, sh, zh, t and
+// d, whose jaw rises to bring the tongue to the ridge, the upper and lower incisors leave a gap the jet must pass through 0.7 cm behind the lips
 // (0.4 cm^2: a choice; 0.35-0.6 cm^2 put /s/'s peak at 5-6 kHz, without them it sat at 4-5 kHz).
 const TEETH = 0.4;
 const C = {
@@ -28,8 +28,8 @@ const C = {
   k: { at: [['velar', 0]], voiced: false, kind: 'stop', vot: 0.080 }, g: { at: [['velar', 0]], voiced: true, kind: 'stop' },
   f: { at: [['labiodental', 0.100]], voiced: false, kind: 'fric' }, v: { at: [['labiodental', 0.100]], voiced: true, kind: 'fric' },
   th: { at: [['dental', 0.100]], voiced: false, kind: 'fric' }, dh: { at: [['dental', 0.100]], voiced: true, kind: 'fric' },
-  s: { at: [['alveolar', 0.205], ['teeth', TEETH]], voiced: false, kind: 'fric' }, z: { at: [['alveolar', 0.205], ['teeth', TEETH]], voiced: true, kind: 'fric' },
-  sh: { at: [['postalveolar', 0.115], ['lips', 1.2]], voiced: false, kind: 'fric' }, zh: { at: [['postalveolar', 0.115], ['lips', 1.2]], voiced: true, kind: 'fric' },
+  s: { at: [['alveolar', 0.254], ['teeth', TEETH]], voiced: false, kind: 'fric' }, z: { at: [['alveolar', 0.254], ['teeth', TEETH]], voiced: true, kind: 'fric' },
+  sh: { at: [['postalveolar', 0.153], ['lips', 1.2], ['teeth', TEETH]], voiced: false, kind: 'fric' }, zh: { at: [['postalveolar', 0.153], ['lips', 1.2], ['teeth', TEETH]], voiced: true, kind: 'fric' },
   h: { at: [], voiced: false, kind: 'fric' },
   m: { at: [['lips', 0]], voiced: true, nasal: true, kind: 'nasal' }, n: { at: [['alveolar', 0]], voiced: true, nasal: true, kind: 'nasal' },
   ng: { at: [['velar', 0]], voiced: true, nasal: true, kind: 'nasal' },

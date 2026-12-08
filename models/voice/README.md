@@ -145,11 +145,11 @@ breathiness, aspiration and the sound of an inhale. Settings glide toward their 
 the tract (the bifurcations Titze describes). No subglottal tract: the lungs are a steady pressure. Growl's false-fold
 rattle is imposed. Falsetto here is a setting, not a register the folds fall into; the break between registers is a switch.
 
-## Step 4: consonants (in progress; v1.2)
+## Step 4: consonants (in progress; v1.3)
 
 **Files.** `speech.js` (phonemes to movements of the tube), `tract.js` turbulence and jet losses, tests
 `tests/voice/consonants.js`, `fric_scan.sh`, `fric_level.py`, `cv_tokens.js` (`fit_fricatives.py`, v1.0's fit); results
-`results/fricatives_check_v12.csv`, `cv_recognition_v12.csv` (v1.1: `fricatives_check_v11.csv`, `cv_recognition_v11.csv`; v1.0: `fricatives_check.csv`, `cv_recognition.csv`).
+`results/fricatives_check_v13.csv`, `cv_recognition_v13.csv`, `voice_bandwidths_v13.csv`, `voicebox_check_v13.csv`; tests `losses.js`, `voice_read.py` (v1.2: `fricatives_check_v12.csv`, `cv_recognition_v12.csv`; v1.1: `fricatives_check_v11.csv`, `cv_recognition_v11.csv`; v1.0: `fricatives_check.csv`, `cv_recognition.csv`).
 
 **How it speaks.** Vowels set the tube's underlying shape, gliding from vowel to vowel; each consonant is a narrowing or a
 closure laid over that shape at its place (a smooth dip, flat across the nearest section, after Story 2005's superposition
@@ -172,28 +172,42 @@ impedance), louder where the jet travels at least half a centimetre to strike th
 hold (modal HNR 30.1 dB, was 29.8; breathy H1-H2 15.0 dB, was 13.0; pressed and falsetto unchanged). The tract's own noise in
 modal vowels sits 43-75 dB below them, in breathy /u/ 23 dB.
 
+**Losses that grow with frequency (v1.3).** The tube's only friction was steady (Poiseuille), so its upper resonances rang far
+too long: F2-F5 of the measured vowels were 4-30 Hz wide in /i/, /e/, /ɛ/, /o/, /ʊ/, /u/ (outtake voice 018), where
+measured male formants with the glottis closed run about 35-70 Hz for F1 (Fujimura and Lindqvist 1971) and 50-90 Hz for
+the first three (Hanna, Smith and Wolfe 2016). The air rubbing and trading heat in the thin layer along the walls is now in:
+both losses grow as the square root of frequency (Flanagan's forms), built from twelve first-order filters whose real part
+follows sqrt(f) within 0.2% from 80 Hz to 16 kHz. Checked against Stevens (1998, Table 3.1), who gives what each loss adds
+to a uniform tube 15 cm long and 3 cm^2: viscosity and heat conduction together 9, 14, 17, 21 Hz at its first four
+resonances; this tube's losses add 7.1, 12.3, 16.2, 19.8 Hz. In the vowels, F2-F5 are now mostly 25-140 Hz wide; rounded
+vowels' upper formants (o, ʊ, u) stay narrowest, 23-44 Hz. F1 widths, set by the walls, moved little (/i/ 69 to 79 Hz, /ɑ/
+34 to 52). Formant frequencies moved about 1% down. The voicebox's readings hold (modal HNR 30.2 dB, breathy 18.6; H1-H2
+pressed -4.3, modal -0.2, breathy 14.3, falsetto -2.3 dB). Results: `voice_bandwidths_v13.csv`, `voicebox_check_v13.csv`.
+
+The losses did not do what I expected for /sh/: its 3-8 kHz valley stayed (17-25 dB down). That valley was not sharp
+resonances; it was where the noise went in (below).
+
 **Fricatives, against Jongman, Wayland and Wong (2000).** Set, in this order: the noise's breadth (Strouhal 0.79) so f and
 th's mean spectral mean is their published mean; its strength so f and th, at 0.1 cm^2, sit at their published mean level;
-s's and sh's areas (0.205, 0.115 cm^2) from a scan of level against area (`tests/voice/fric_scan.sh`). Readings:
+s's and sh's areas (0.254, 0.153 cm^2) from a scan of level against area (`tests/voice/fric_scan.sh`). Readings (v1.3):
 
-| | spectral mean, here | published | level re vowel, here | published | main peak, here |
+| | spectral mean, here | published | level re vowel, here | published | main peaks, here |
 |---|---|---|---|---|---|
-| f | 5368 Hz | 5108 (+5%) | -21.9 dB | -20.8 | flat |
-| th | 5092 | 5137 (-1%) | -20.7 | -21.9 | flat |
-| s | 5052 | 6133 (-18%) | -11.0 (set) | -11.0 | 5.9 kHz |
-| sh | 2514 | 4229 (-41%) | -9.0 (set) | -9.9 | 2.1 kHz |
+| s | 5759 Hz | 6133 (-6%) | -11.2 dB (set) | -11.0 | 5.6-6.7 kHz, little below 3 kHz |
+| f | 5427 | 5108 (+6%) | -21.9 | -20.8 | flat |
+| th | 5088 | 5137 (-1%) | -20.5 | -21.9 | flat |
+| sh | 2960 | 4229 (-30%) | -9.3 (set) | -9.9 | 1.9-3.0 kHz, broad to 6 kHz |
 
-(the spectral mean runs 0-11 kHz, as the published one; the published means pool women and men, voiced and voiceless.)
-v1.1's sibilant means looked closer (s 5395, sh 4959), but for a wrong reason: the noise was put in at the teeth, where it
-rang the 0.7 cm of tube in front of them at 13 and 19 kHz, and most of /s/'s energy sat there (outtake voice 017). Put in
-where the jet leaves its narrowing, /s/ peaks at 5.9 kHz and /sh/ at 2.1 kHz, where those two peaks are found in men's
-speech, and f and th stay flat. What is missing is the broad energy above a sibilant's peak: /sh/ falls 17-27 dB between 3
-and 8 kHz, where a real one stays high. The tube's losses do not grow with frequency (only steady wall friction), so its
-high resonances are too sharp and the valleys between them too deep: the likeliest reason, open.
+(0-11 kHz, as the published means, which pool women and men, voiced and voiceless.) The order is now the published one,
+s above f and th above sh, for the first time. What changed: where the jet strikes the incisors, its noise now goes in at
+their gap, and the incisors are a narrowing for sh and zh too. Put in at the teeth without the teeth (v1.1) it rang 13 and
+19 kHz (outtake voice 017); put in at the jet's exit (v1.2) it came out through the whole cavity in front, which hid /sh/'s
+upper band. /sh/ is still 30% dark, and both sibilants carry a band at 10-14 kHz a real one has much less of. v1.2 readings:
+`fricatives_check_v12.csv`.
 
-**The incisors (v1.2).** MRI does not see teeth, so the measured shapes have none. For s, z, t and d the incisors now leave a
+**The incisors (v1.2; sh and zh since v1.3).** MRI does not see teeth, so the measured shapes have none. For s, z, sh, zh, t and d the incisors leave a
 0.4 cm^2 gap 0.7 cm behind the lips (a choice: 0.35-0.6 cm^2 moved /s/'s peak from 4-5 to 5-6 kHz). The jet striking them
-makes the noise louder (x3, after Shadle), counted where the jet leaves its narrowing.
+makes the noise louder (x3, after Shadle), put in where the air leaves the incisors' gap.
 
 **Stop releases (v1.2), in three stages.** The release used to open the closure smoothly to the vowel in 25 ms. It now
 follows Stevens's account as Hanson and Stevens (2000) modelled it for synthesis: a quick rise to a small opening, a pause in
@@ -205,12 +219,12 @@ near the vowel's level at 3-4 kHz. The ringing remains, 3-9 dB below the vowel.
 
 **Intelligibility.** 22 consonants before /a/ (p b t d k g f v th dh s z sh m n l r w y h ch jh), three pitches each, by this
 voice and by singer v0.2, recognized by PocketSphinx restricted to the 22 syllables (chance 4.5%): v1.0 7 of 66, v1.1 8,
-v1.2 7, singer v0.2 13. (A first reading was made through a filter that cut the test's copies from 4 kHz: outtake voice
-012.) The score did not move; what is heard did. v1.1's /s/ was heard as l three times out of three; v1.2's as sh three out
-of three: a sibilant, at the wrong place. No voice yet gets a stop; most of v1.2's errors are heard as l, w or n. The
-recognizer works at 16 kHz (nothing above 8 kHz reaches it) and was trained on recorded speech, and there is no human
-recording here to set beside either voice, so these figures say as much about the recognizer as about the voices. The test
-that matters most is a listener.
+v1.2 7, v1.3 9, singer v0.2 13. v1.3 gets every /sh/; its /s/ is heard as l, sh and th. No voice yet gets a stop, and most
+of v1.3's other errors are heard as l, w or n. The test's code is now kept (`tests/voice/voice_read.py`; it had lived only
+in an analysis session and was lost when that restarted), and each syllable is now heard on its own (outtake voice 019); run
+forwards and backwards, 98.5% of its answers agree. The recognizer works at 16 kHz and was trained on recorded speech, and
+there is no human recording here beside either voice, so these figures say as much about it as about the voices. A
+listener is the test that matters.
 
 **Outtakes.**
 - voice 008, every fricative hissed at 6-9 kHz, sh above f: one fixed wide noise band. Now each jet's noise peaks where its
@@ -233,6 +247,10 @@ that matters most is a listener.
 - voice 017, the noise put in at the teeth rang the 0.7 cm of tube in front of them at 13 and 19 kHz: /s/ and the /t/ burst
   carried most of their energy there, which made v1.1's sibilants look nearly right on a 0-11 kHz measure. Now the noise
   goes in where the jet leaves its narrowing, and the incisors are a narrowing of their own.
+- voice 018, the tube had only steady friction, so its upper formants rang 4-30 Hz wide (measured ones are 50-90 Hz).
+  Losses growing with frequency added, checked against Stevens's uniform tube.
+- voice 019, the recognition test carried each syllable's cepstral mean over from the ones heard before, so a token's reading
+  depended on the order of the session (the same syllables read 7 and 13, or 7 and 12). Each is now heard on its own.
 
 **Open.** Intelligibility of words is still unmeasured (outtake singer 003). The voicebox does not yet feel the tract
 pushing back. No nose, no sinuses, no consonants yet.
