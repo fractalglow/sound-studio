@@ -37,7 +37,7 @@ recordings, videos and pictures (about 4 GB) are not here; they are on the studi
 
 ## Running it
 
-Node 18+ renders sound: `node models/render_score.js pieces/blues/pass3.score.json out.wav dry`. The ears need Python 3 with
+Node 18+ renders sound: `node models/render_score.js pieces/blues/pass2.score.json out.wav dry`. The ears need Python 3 with
 numpy and scipy (and Pillow for pictures); the build also uses ffmpeg. Paths in `build.py` assume the studio lives at
 `/home/claude/soundstudio`.
 
