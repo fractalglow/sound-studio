@@ -107,6 +107,17 @@ class Tract {
     this.uNose = uNose;
     return u[N] + uNose;                                        // the lips and the nostrils radiate together
   }
+  // one step driven by the voicebox instead of a fixed flow (step 3): the glottal opening Ag (cm^2), the lungs' pressure Psub
+  // (dyn/cm^2), and a turbulence pressure pn (dyn/cm^2) in series. The flow through the glottis is solved against the tube's
+  // own pressure just above it, p[0]: the air in the glottis has mass (rho T / Ag, folds T = 0.3 cm thick), and the jet loses
+  // kt rho/2 (U/Ag)^2 of pressure as it leaves (kt = 1.1; Titze 2008). So the source feels the tract.
+  stepG(Ag, Psub, pn = 0) {
+    const kt = 1.1, T = 0.3;
+    if (Ag <= 1e-4) this.ug = 0;
+    else { const Lg = RHO * T / Ag, Rk = kt * RHO / 2 * Math.abs(this.ug || 0) / (Ag * Ag);
+      this.ug = ((this.ug || 0) * Lg / DT + Psub + pn - this.p[0]) / (Lg / DT + Rk); }
+    return this.step(this.ug);
+  }
   // run a buffer of glottal flow at 44.1 kHz (each sample held for the four sub-steps); returns sound at 44.1 kHz
   run(ug44) {
     const out = new Float64Array(ug44.length), f = this.fir, h = this.hist, K = f.length;

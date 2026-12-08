@@ -10,7 +10,7 @@ Steps (each one measured before the next):
 1. **The tube and the lips** (done, 2026-12-07): the vocal tract as about 40 sections of moving air, with soft walls and
    lips that radiate. Shapes measured by MRI.
 2. **The nose and the sinuses** (done, 2026-12-07): a side tube opened by the velum; the sinuses as Helmholtz resonators.
-3. Breath: inhales, breathiness, pressed and breathy phonation, growl, fry, a falsetto break; a voicebox that feels the tract.
+3. **Breath and the voicebox** (done, 2026-12-07): the folds open an orifice and lung pressure drives air through it against the tract; turbulence; six qualities; inhales.
 4. Consonants: closures, bursts and hiss made by the tube itself.
 5. The wireframe drawn from the model's state.
 6. Discontinuity Blues sung by it, beside pass 4.
@@ -91,6 +91,59 @@ openings were not measured; they stay out. The ethmoids were not quantified.
 
 **Weak.** /n/'s antiresonance sits only a little above /m/'s because the shape closed here is /ʌ/ with its large mouth
 cavity; a real /n/ raises the tongue, which shortens the branch. That waits for the consonants (step 4).
+
+## Step 3: the voicebox and the breath
+
+**Files.** `larynx.js` (the voicebox and `phonate`), `tract.js` `stepG` (the tube driven by pressure), tests
+`tests/voice/voicebox.js`, `noise_sweep.js`, `phrase.js`; results `results/voicebox_check.csv`, `voicebox_noise_sweep.csv`.
+
+**The physics.** The folds set an opening each cycle (kinematic: its shape is set, not simulated as masses on springs): a rise
+and a fall within the open part of the cycle, closed for the rest, and for a breathy voice a gap at the back that never
+closes. The air through the opening is not imposed: the lungs' pressure drives it against the tube's own pressure just
+above the glottis, through the air's mass in the glottis (folds 0.3 cm thick) and the pressure lost as the jet leaves
+(1.1 x rho/2 x velocity^2; Titze 2008). So the source feels the tract. Turbulence: where the jet's Reynolds number passes
+1200, a noise pressure grows with Re^2 minus 1200^2 (Flanagan's form), shaped broad and below about 4 kHz. That one rule gives
+breathiness, aspiration and the sound of an inhale. Settings glide toward their targets in 15 ms.
+
+**Qualities** (the settings are choices; the measurements are what they produce, on /a/ through the measured tract):
+
+| quality | set | measured |
+|---|---|---|
+| pressed | open 35% of the cycle, closes hard, 12 cmH2O | H1-H2 -4.3 dB, harmonics-to-noise 32.5 dB, flow 56 cm^3/s |
+| modal | open 55%, closes fully, 8 cmH2O | H1-H2 -0.3 dB, HNR 31.5 dB, flow 121 cm^3/s |
+| breathy | open 85%, a 0.07 cm^2 gap, 6 cmH2O | H1-H2 +13.0 dB, HNR 19.3 dB, flow 328 cm^3/s |
+| falsetto | open 80%, a small gap, 10 cmH2O, at 330 Hz | H1-H2 -2.8 dB, HNR 33.7 dB |
+| fry | two openings a cycle, irregular, 4 cmH2O, at 45 Hz | F0 45.4 Hz, 2.06 openings a cycle, flow 34 cm^3/s |
+| growl | alternate pulses unequal, the false folds rattling at half the pitch | a subharmonic at half the pitch, 19 dB under the fundamental |
+| inhale | the lungs pulling 2.5 cmH2O through a glottis 0.4 cm^2 open | 22 dB under the modal vowel; centred near 7 kHz |
+
+**Against what is known of voices.**
+- H1-H2 is the measure that best separates phonation types across languages (Keating et al. 2011). Breathy voice has H1
+  well above H2 (more than 10 dB), modal near zero or slightly below, pressed and creaky voices can go negative (Klatt and
+  Klatt 1990, as summarized by Hoole): here +13.0, -0.3, -4.3.
+- With the tract pushing back, the flow pulse leans later than the opening: skewing (rise time over fall time) of the flow
+  against the opening's, modal 1.80 against 1.19, fry 1.88 against 1.28, pressed 1.41 against 1.37. Titze (2004) gives
+  skewing quotients from 1.0 to 10.0 for this interaction.
+- Fry: pulse rates of about 15-80 a second (as earlier studies are summarized in DTIC report AD0711808), an F0 range of 31.6-69.1 Hz in one study, several
+  openings and closings within a cycle, and less airflow than modal: here 45.4 Hz, 2.06 openings a cycle, 34 against 121
+  cm^3/s.
+- Breathy voice is noisier: harmonics-to-noise 12.2 dB below modal. The turbulence's strength was set to meet that, a
+  criterion fixed before measuring (breathy at least 10 dB noisier, modal above 20 dB); a sweep of strengths is in
+  results/voicebox_noise_sweep.csv.
+
+**Outtakes.**
+- voice 005, breathy voice came out cleaner than modal. Flanagan's turbulence coefficient, taken over as it stood, does not
+  carry into this model's units: the breathy voice's harmonics-to-noise was 34.5 dB, modal's 31.8. The strength is now set
+  by measurement against a stated criterion.
+- voice 006, the inhale was a 12 kHz hiss. The first noise filter had its pole on the wrong side and lifted the top of the
+  band. Now two low-pass poles near 4 kHz and a high-pass near 300 Hz; the lips' radiation still lifts the top, and the
+  inhale is centred near 7 kHz, which may still be bright.
+- voice 007, the qualities clicked where they changed. A setting switched in one sample made a full-scale jump; settings
+  now glide (15 ms), and an inhale opens and closes the glottis over 80 ms.
+
+**Not modelled.** The folds are not masses on springs: their motion is set, so they cannot be pulled into a new pattern by
+the tract (the bifurcations Titze describes). No subglottal tract: the lungs are a steady pressure. Growl's false-fold
+rattle is imposed. Falsetto here is a setting, not a register the folds fall into; the break between registers is a switch.
 
 **Open.** Intelligibility of words is still unmeasured (outtake singer 003). The voicebox does not yet feel the tract
 pushing back. No nose, no sinuses, no consonants yet.
