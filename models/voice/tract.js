@@ -17,8 +17,7 @@
 // Turbulence in the tract (step 4): where air jets through a narrowing fast enough (Reynolds number above 1800), it makes a
 // noise pressure growing as v^3 sqrt(A) (Stevens 1971), shaped by the jet's Strouhal frequency and injected just downstream
 // of the narrowing. Where the jet leaves the narrowing and travels at least half a centimetre before striking the teeth (s, sh),
-// the teeth are an obstacle that makes it noisier (Shadle 1985) and the noise is put in there; a narrowing at the teeth or
-// lips (th, f) has no obstacle ahead of it. The jet's speed is held to what the pressure behind it can drive by the loss of
+// the teeth are an obstacle that makes it noisier (Shadle 1985); a narrowing at the teeth or lips (th, f) has none ahead. The jet's speed is held to what the pressure behind it can drive by the loss of
 // a jet widening into a wider tube (Borda-Carnot). The noise strength is one number, set so the four voiceless fricatives'
 // mean level against the vowel is the published mean (Jongman, Wayland and Wong 2000); each one's own level and spectrum
 // are then readings.
@@ -59,6 +58,7 @@ class Tract {
     this.iL = 0; this.prad = 0; this.uPrev = 0;                  // radiation load: current in its inertance, pressure at the lips
     this.walls = o.walls !== false;
     this.turb = o.turbulence ?? 0;                               // supraglottal turbulence strength (0: off, as in steps 1-3)
+    this.obstacle = o.obstacle !== false;                        // the teeth as an obstacle (on unless asked off)
     this.jetLoss = o.jetLoss !== false;                          // step 4: on unless asked off
     this.st = o.strouhal ?? 0.2;                                 // where a jet's noise peaks: f = st x velocity / diameter
     this.pz = new Float64Array(N + 1); this.zl = new Float64Array(N + 1); this.zm = new Float64Array(N + 1); this.zh = new Float64Array(N + 1); this.zs = 9;
@@ -153,9 +153,12 @@ class Tract {
       const Re = 2 * Math.abs(u[j]) / (NU * Math.sqrt(Math.PI * Am)); if (Re * Re <= Rc2) continue;
       // the noise grows with the pressure drop across the narrowing, as Stevens (1971) measured for consonants: amplitude
       // proportional to velocity^3 x sqrt(area). (Flanagan's Re^2 rule, first used here, does not see velocity in a slit: outtake voice 009)
-      const vj = Math.abs(u[j]) / Am, e = r * vj * vj * vj * Math.sqrt(Am) * 9.8e-8;   // 9.8e-8: f and th at 0.1 cm^2 at their published mean level (step 4, with jet losses)
-      const fromLips = (N - j) * dx, obst = fromLips < 4.5 && fromLips > 1.2;                // the jet travels to the teeth (0.7 cm) and strikes them
-      const k = obst ? teeth : j;                                  // at the exit itself, where the jet's resistance is the source's own (Flanagan); at the teeth for an obstacle
+      const vj = Math.abs(u[j]) / Am, e = r * vj * vj * vj * Math.sqrt(Am) * 7.8e-8;   // 7.8e-8: f and th at 0.1 cm^2 at their published mean level (step 4, with jet losses)
+      const fromLips = (N - j) * dx, obst = this.obstacle && fromLips < 4.5 && fromLips > 1.2;                // the jet travels to the teeth (0.7 cm) and strikes them
+      // at the exit itself, where the jet's resistance is the source's own (Flanagan); an obstacle ahead makes it louder, not
+      // elsewhere (put in at the teeth, the noise rang the short tube between teeth and lips at 13 and 19 kHz, and /s/ and
+      // the /t/ burst carried most of their energy there: outtake voice 017)
+      const k = j;
       this.zs = (this.zs * 1664525 + 1013904223) >>> 0; const w = this.zs / 4294967296 * 2 - 1;
       // jet noise peaks near f = St x velocity / jet diameter (St set by measurement, below) (a fast thin jet hisses high, a slower
       // wide one low, leaving the cavity in front to shape it); two low-pass poles there, a high-pass near 200 Hz.

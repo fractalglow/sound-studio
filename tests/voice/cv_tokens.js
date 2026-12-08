@@ -17,7 +17,7 @@ for (const c of CS) for (const f0 of F0) {
   // v1.0: the tube
   const P = plan(ph, { lead: 0.25, tail: 0.3 }); P.segments; const r = phonate({ dur: P.dur, f0: t => f0 * (1 - 0.08 * t), quality: P.quality, shape: P.shape, tract: { turbulence: 1 }, seed: 11 });
   // a 16 kHz copy (a simple low-pass by averaging, then decimation: the recognizer's band is 8 kHz)
-  wav(`${out}/v1_${c}_${f0}.wav`, r.out); list.push({ file: `v1_${c}_${f0}.wav`, voice: 'v1.1', c, f0 });
+  wav(`${out}/v1_${c}_${f0}.wav`, r.out); list.push({ file: `v1_${c}_${f0}.wav`, voice: 'v1.2', c, f0 });
   // v0.2: the formant singer, the same syllable as one sung phrase
   const n = Math.round(P.dur * 44100), L = new Float32Array(n), R = new Float32Array(n);
   singInto(L, R, 44100, 0.25 + 0.08, { syl: [[0, ph, f0, 0.42, []]], vel: 0.5, pan: 0, seed: 11 });
