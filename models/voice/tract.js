@@ -14,6 +14,11 @@
 // Helmholtz resonators, a cavity behind a narrow neck, with one speaker's measured volumes, necks and places (their Sub.4:
 // sphenoidal 8.36 and 5.74 cm^3 at 4.2 cm, maxillary 11.0 and 9.92 cm^3 at 6.0 and 6.3 cm). The frontal sinuses' openings
 // were not measured; they are left out. What is heard is the flow from the lips and the nostrils together, differentiated.
+// Turbulence in the tract (step 4): where air jets through a narrowing fast enough (Reynolds number above 1800), it makes a
+// noise pressure growing with Re^2 above 1800^2 (Flanagan's form), injected just downstream of the narrowing; for a narrowing
+// within 3 cm of the lips (s, sh, and the like) the jet strikes the teeth, an obstacle that makes it noisier (Shadle), and
+// the noise is put in at the teeth. Its strength is one number, set from /s/'s level against its vowel (Jongman, Wayland and
+// Wong 2000); the other fricatives' spectra and levels are then predictions.
 // Shapes: measured area functions (story2008.json, MRI of one adult speaker, 44 sections), resampled to this tube's sections,
 // and scaled in length for other voices. The simulation runs at four times 44.1 kHz and is filtered down.
 'use strict';
@@ -50,6 +55,9 @@ class Tract {
     this.vw = new Float64Array(N); this.xw = new Float64Array(N);     // wall velocity and displacement
     this.iL = 0; this.prad = 0; this.uPrev = 0;                  // radiation load: current in its inertance, pressure at the lips
     this.walls = o.walls !== false;
+    this.turb = o.turbulence ?? 0;                               // supraglottal turbulence strength (0: off, as in steps 1-3)
+    this.st = o.strouhal ?? 0.2;                                 // where a jet's noise peaks: f = st x velocity / diameter
+    this.pz = new Float64Array(N + 1); this.zl = new Float64Array(N + 1); this.zm = new Float64Array(N + 1); this.zh = new Float64Array(N + 1); this.zs = 9;
     this.fir = lowpass(); this.hist = new Float64Array(this.fir.length); this.hpos = 0;
   }
   shape(areas, length, o = {}) {                               // set the tube: areas glottis to lips (any count), length in cm; o.velum: port area
@@ -65,8 +73,9 @@ class Tract {
       // the air between two section centres: half of each section, in series (an averaged area hid a narrow neighbour and
       // let the step outrun the physics when the lips sealed: outtake voice 004)
       const Lj = RHO * dx / 2 * (1 / A[j - 1] + 1 / A[j]), Rj = 8 * Math.PI * MU * dx / 2 * (1 / (A[j - 1] * A[j - 1]) + 1 / (A[j] * A[j]));
-      u[j] = (u[j] * (Lj / DT - Rj / 2) + (p[j - 1] - p[j])) / (Lj / DT + Rj / 2);
+      u[j] = (u[j] * (Lj / DT - Rj / 2) + (p[j - 1] - p[j] + this.pz[j])) / (Lj / DT + Rj / 2);
     }
+    if (this.turb) this.turbulence(dx);
     let uv = 0, kv = -1, uNose = 0;
     if (this.nasal) {                                          // the nose
       const M = NASAL.n, An = this.An, pn = this.pn, un = this.un, dn = NASAL.L / M;
@@ -117,6 +126,28 @@ class Tract {
     else { const Lg = RHO * T / Ag, Rk = kt * RHO / 2 * Math.abs(this.ug || 0) / (Ag * Ag);
       this.ug = ((this.ug || 0) * Lg / DT + Psub + pn - this.p[0]) / (Lg / DT + Rk); }
     return this.step(this.ug);
+  }
+  // turbulence downstream of each narrowing (used in the next step's flows)
+  turbulence(dx) {
+    const N = this.N, A = this.A, u = this.u, pz = this.pz, NU = 0.15, Rc2 = 1800 * 1800, teeth = Math.max(1, N - 1 - Math.round(0.7 / dx));
+    pz.fill(0);
+    for (let j = 1; j < N; j++) {
+      const Am = Math.min(A[j - 1], A[j]); if (Am <= 0 || Am > 1.0) continue;
+      const Re = 2 * Math.abs(u[j]) / (NU * Math.sqrt(Math.PI * Am)); if (Re * Re <= Rc2) continue;
+      // the noise grows with the pressure drop across the narrowing, as Stevens (1971) measured for consonants: amplitude
+      // proportional to velocity^3 x sqrt(area). (Flanagan's Re^2 rule, first used here, does not see velocity in a slit: outtake voice 009)
+      const vj = Math.abs(u[j]) / Am, e = vj * vj * vj * Math.sqrt(Am) * 1e-9;
+      const fromLips = (N - j) * dx, obst = fromLips < 3.0 && fromLips > 0.6;                // the jet strikes the teeth
+      const k = obst ? teeth : Math.min(N, j + 1);
+      this.zs = (this.zs * 1664525 + 1013904223) >>> 0; const w = this.zs / 4294967296 * 2 - 1;
+      // jet noise peaks near f = St x velocity / jet diameter (St set by measurement, below) (a fast thin jet hisses high, a slower
+      // wide one low, leaving the cavity in front to shape it); two low-pass poles there, a high-pass near 200 Hz.
+      // (a fixed wide band put every fricative's energy at 6-9 kHz, sh above f: outtake voice 008)
+      const v = vj, dj = 2 * Math.sqrt(Am / Math.PI), fc = Math.max(500, Math.min(12000, this.st * v / dj)), al = 1 - Math.exp(-2 * Math.PI * fc / FS);
+      this.zl[k] += al * (w - this.zl[k]); this.zm[k] += al * (this.zl[k] - this.zm[k]);
+      const hpf = this.zm[k] - this.zh[k]; this.zh[k] = 0.993 * this.zh[k] + 0.007 * this.zm[k];
+      pz[k] += this.turb * (obst ? 3 : 1) * e * hpf * Math.sign(u[j]);
+    }
   }
   // run a buffer of glottal flow at 44.1 kHz (each sample held for the four sub-steps); returns sound at 44.1 kHz
   run(ug44) {

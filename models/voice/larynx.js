@@ -21,18 +21,20 @@ const Q = {
   pressed:  { oq: 0.35, sq: 1.4, amax: 0.09, leak: 0.0, psub: 12 },
   falsetto: { oq: 0.80, sq: 1.0, amax: 0.05, leak: 0.015, psub: 10 },
   fry:      { oq: 0.22, sq: 1.3, amax: 0.10, leak: 0.0, psub: 4, double: 0.6, jitter: 0.07 },
-  growl:    { oq: 0.55, sq: 1.3, amax: 0.13, leak: 0.004, psub: 10, sub: 0.35, ventricular: 0.55 } };
+  growl:    { oq: 0.55, sq: 1.3, amax: 0.13, leak: 0.004, psub: 10, sub: 0.35, ventricular: 0.55 },
+  voiceless:{ oq: 0.5, sq: 1.0, amax: 0.0, leak: 0.25, psub: 8 },
+  rest:     { oq: 0.5, sq: 1.0, amax: 0.0, leak: 0.0, psub: 0 } };       // silent: the lungs not pushing, the glottis closed   // the folds held apart (p t k f s sh h): air but no voice
 const mix = (a, b, x) => { const o = {}; for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) o[k] = (a[k] ?? 0) * (1 - x) + (b[k] ?? 0) * x; return o; };
 function pulse(x, sq) { const r = sq / (1 + sq); return x < r ? 0.5 - 0.5 * Math.cos(Math.PI * x / r) : 0.5 + 0.5 * Math.cos(Math.PI * (x - r) / (1 - r)); }
 
 // phonate: o = { dur, f0: t => Hz, quality: t => name or {name: weight, ...} or settings, shape: t => {areas, length, velum},
 //   inhale: [[t0, t1], ...], gain, seed, tract: {nasal}, noise: k (turbulence strength), trace: true }
 function phonate(o) {
-  const sr = 44100, n = Math.round(o.dur * sr), out = new Float64Array(n), T = new Tract({ sections: 40, nasal: o.tract?.nasal !== false });
+  const sr = 44100, n = Math.round(o.dur * sr), out = new Float64Array(n), T = new Tract({ sections: 40, nasal: o.tract?.nasal !== false, turbulence: o.tract?.turbulence ?? 0, strouhal: o.tract?.strouhal ?? 0.3 });
   const trace = o.trace ? { ag: new Float32Array(n), ug: new Float32Array(n), pn: new Float32Array(n) } : null;
   let s = (o.seed || 7) >>> 0; const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296) * 2 - 1;
   let ph = 0, cyc = 0, per = 1, amp = 1, nz1 = 0, nz2 = 0, nzp = 0, nza = 0, ventPh = 0;
-  const kn = o.noise ?? 3.2e-5, Rc2 = 1200 * 1200, glL = 1.5, NU = 0.15, kIn = o.inhaleNoise ?? 0.25;
+  const kn = o.noise ?? 40, Rc2 = 1200 * 1200, glL = 1.5, NU = 0.15, kIn = o.inhaleNoise ?? 2.2;
   // turbulence: Flanagan's form and critical Re; its strength set by measurement (3.2e-5: breathy at least 10 dB noisier than modal, modal above
   // 20 dB harmonics-to-noise; Flanagan's own 2e-6, in this model's units, left breathy cleaner than modal: outtake voice 005)
   const qAt = t => { let q = typeof o.quality === 'function' ? o.quality(t) : o.quality || 'modal';
@@ -65,11 +67,12 @@ function phonate(o) {
       }
       if (q.ventricular && !inhaling) { ventPh += 0.5 * f0 / FS; T.A[1] = A1 * (1 - 0.6 * q.ventricular * (0.5 + 0.5 * Math.sin(2 * Math.PI * ventPh))); }
       // turbulence at the glottis: Re of the jet (hydraulic diameter of a slit 1.5 cm long), noise above the critical Re
-      const U = Math.abs(T.ug || 0), Re = 2 * U / (glL * NU);
+      // the same law as in the tract (Stevens 1971): amplitude ~ velocity^3 x sqrt(area), above the critical Re
+      const U = Math.abs(T.ug || 0), Re = 2 * U / (glL * NU), vg = Ag > 1e-4 ? U / Ag : 0, gl = vg * vg * vg * Math.sqrt(Math.max(Ag, 0)) * 1e-9;
       // noise shaped as turbulence is: broad, below about 4 kHz, little below 300 Hz (one-pole low-pass, one-pole high-pass).
       // (the first filter here boosted the top of the band instead; the inhale came out a 12 kHz hiss: outtake voice 006)
       { const w = rnd(); nza = 0.867 * nza + 0.133 * w; nz1 = 0.867 * nz1 + 0.133 * nza; const h = nz1 - nzp; nzp = nz1; nz2 = 0.989 * nz2 + h; }   // two poles: the lips' radiation lifts the top
-      const pn = Re * Re > Rc2 ? kn * (Re * Re - Rc2) * nz2 * (inhaling ? -kIn : 1) : 0;   // an inhale: gentler (its scale set so it sits well under the voice)
+      const pn = Re * Re > Rc2 ? kn * gl * nz2 * (inhaling ? -kIn : 1) : 0;   // an inhale: gentler (its scale set so it sits well under the voice)
       const ul = T.stepG(Ag, Ps, pn);
       const d = (ul - uPrev) * FS; uPrev = ul; hist[hp] = d; hp = (hp + 1) % K;
       if (k === OS - 1 && trace) { trace.ag[i] = Ag; trace.ug[i] = T.ug; trace.pn[i] = pn; }

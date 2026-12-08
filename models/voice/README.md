@@ -11,7 +11,7 @@ Steps (each one measured before the next):
    lips that radiate. Shapes measured by MRI.
 2. **The nose and the sinuses** (done, 2026-12-07): a side tube opened by the velum; the sinuses as Helmholtz resonators.
 3. **Breath and the voicebox** (done, 2026-12-07): the folds open an orifice and lung pressure drives air through it against the tract; turbulence; six qualities; inhales.
-4. Consonants: closures, bursts and hiss made by the tube itself.
+4. **Consonants** (in progress, 2026-12-07): constrictions laid over the vowel shapes; turbulence where the air jets; a forced-choice recognition test.
 5. The wireframe drawn from the model's state.
 6. Discontinuity Blues sung by it, beside pass 4.
 
@@ -110,8 +110,8 @@ breathiness, aspiration and the sound of an inhale. Settings glide toward their 
 | quality | set | measured |
 |---|---|---|
 | pressed | open 35% of the cycle, closes hard, 12 cmH2O | H1-H2 -4.3 dB, harmonics-to-noise 32.5 dB, flow 56 cm^3/s |
-| modal | open 55%, closes fully, 8 cmH2O | H1-H2 -0.3 dB, HNR 31.5 dB, flow 121 cm^3/s |
-| breathy | open 85%, a 0.07 cm^2 gap, 6 cmH2O | H1-H2 +13.0 dB, HNR 19.3 dB, flow 328 cm^3/s |
+| modal | open 55%, closes fully, 8 cmH2O | H1-H2 -0.3 dB, HNR 29.8 dB (31.5 under the first noise law), flow 121 cm^3/s |
+| breathy | open 85%, a 0.07 cm^2 gap, 6 cmH2O | H1-H2 +13.0 dB, HNR 18.0 dB (19.3 under the first noise law), flow 328 cm^3/s |
 | falsetto | open 80%, a small gap, 10 cmH2O, at 330 Hz | H1-H2 -2.8 dB, HNR 33.7 dB |
 | fry | two openings a cycle, irregular, 4 cmH2O, at 45 Hz | F0 45.4 Hz, 2.06 openings a cycle, flow 34 cm^3/s |
 | growl | alternate pulses unequal, the false folds rattling at half the pitch | a subharmonic at half the pitch, 19 dB under the fundamental |
@@ -144,6 +144,52 @@ breathiness, aspiration and the sound of an inhale. Settings glide toward their 
 **Not modelled.** The folds are not masses on springs: their motion is set, so they cannot be pulled into a new pattern by
 the tract (the bifurcations Titze describes). No subglottal tract: the lungs are a steady pressure. Growl's false-fold
 rattle is imposed. Falsetto here is a setting, not a register the folds fall into; the break between registers is a switch.
+
+## Step 4: consonants (in progress)
+
+**Files.** `speech.js` (phonemes to movements of the tube), `tract.js` turbulence, tests `tests/voice/consonants.js`,
+`fit_fricatives.py`, `cv_tokens.js`; results `results/fricatives_check.csv`, `fricative_sweep.csv`, `cv_recognition.csv`.
+
+**How it speaks.** Vowels set the tube's underlying shape, gliding from vowel to vowel; each consonant is a narrowing or a
+closure laid over that shape at its place (a smooth dip, flat across the nearest section, after Story 2005's superposition
+of a constriction on a vowel). Voiceless consonants hold the folds apart until the voice onset time after release; nasals
+open the velum early. Bursts, frication and aspiration are not added: they are the tube's own turbulence.
+
+**The noise law changed.** Flanagan's rule (noise ~ Re^2 above a critical Re) does not see the air's speed in a slit-shaped
+glottis, so a voiceless consonant, with the glottis wide open, aspirated as loudly as a breathy vowel and drowned the
+fricatives. Both noise sources now follow what Stevens (1971) measured for consonants: amplitude ~ velocity^3 x sqrt(area),
+above the critical Re. Step 3 was recalibrated by the same criterion (breathy now 11.8 dB noisier than modal; modal 29.8 dB).
+
+**Fricatives, against Jongman, Wayland and Wong (2000).** What is fitted: each voiceless fricative's constriction area, set
+so its noise sits at its published level against the vowel (f 0.100, th 0.150, s 0.112, sh 0.136 cm^2); the noise's breadth
+(Strouhal 0.3) and strength fixed. What is then a test, their spectral means (40 ms Hamming window mid-fricative, 0-11 kHz):
+
+| | here | published (both sexes, voiced and voiceless pooled) |
+|---|---|---|
+| s | 8397 Hz | 6133 Hz (+37%) |
+| f | 6099 | 5108 (+19%) |
+| th | 5941 | 5137 (+16%) |
+| sh | 5063 | 4229 (+20%) |
+
+The order is right (s highest, sh lowest, f and th between); all are too bright, s the most. The likeliest reason: no lips
+beyond the teeth, so the cavity in front of the teeth is too short. Open.
+
+**Intelligibility: the first measurement.** 22 consonants before /a/ (p b t d k g f v th dh s z sh m n l r w y h ch jh), each at
+three pitches, by this voice and by singer v0.2, same timing, recognized by PocketSphinx restricted to the 22 syllables
+(chance 4.5%). Voice v1.0: 6 of 66 (9%). Singer v0.2: 11 of 66 (17%). The new voice is above chance and below the singer it
+is meant to replace. Its stops are heard as l, w, th: their releases are too weak to register as bursts (under the new law a
+wide-open glottis hardly aspirates, so the puff after p, t, k has gone quiet). There is no human recording to set either
+voice against, so 17% says as much about the recognizer as about the singer.
+
+**Outtakes.**
+- voice 008, every fricative hissed at 6-9 kHz, sh above f: one fixed wide noise band. Now each jet's noise peaks where its
+  speed and width put it (a Strouhal number, set by measurement).
+- voice 009, the glottis aspirated through every voiceless fricative and drowned it: Flanagan's Re rule does not see
+  velocity in a slit. Now Stevens' pressure-drop law, in the glottis and the tract alike.
+- voice 010, the constrictions never reached their targets (s at 0.20 cm^2 for 0.05): the dip was centred between sections.
+  The first fricative fit was made on that wrong geometry and thrown away.
+- voice 011, the recognizer heard nothing: the planner left the voice sounding through the lead and the tail, so every
+  syllable was "ah-pa-ah". It now rests outside the utterance.
 
 **Open.** Intelligibility of words is still unmeasured (outtake singer 003). The voicebox does not yet feel the tract
 pushing back. No nose, no sinuses, no consonants yet.
