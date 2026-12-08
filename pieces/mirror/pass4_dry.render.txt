@@ -1,0 +1,2 @@
+rendered 275.05 s: 0 string plucks, 1 stones, 0 drops, 0 raindrops, 1142 piano notes, 13 cello lines
+turned down x0.73 to avoid clipping (raw peak 1.21)

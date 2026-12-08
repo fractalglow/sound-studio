@@ -1,0 +1,19 @@
+RAYS: First Duet, pass 1
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 188 sounds (187 pure, short, 1 harmonic), C5 to F#7, 70% in key, median step 0. Not melody: 70% in key, no more than chance would give (p = 0.17).
+  0:00.9 G6  0:01.0 D6  0:01.1 C6  0:08.7 D6  0:08.9 D6  0:09.0 F6  0:09.1 G5  0:09.2 A6  0:09.2 F6  0:09.3 F6  0:09.4 F6  0:09.4 A6  0:09.5 F6  0:09.5 A6  0:09.6 A6  0:09.7 F6 ...
+From below: 4 sounds (4 harmonic), D2 to E3, 100% in key, median step 4. Not melody: 100% in key, no more than chance would give (p = 0.20).
+  0:00.7 D2  0:32.6 E3  0:35.6 E3  0:48.6 C3
+From the left: 100 sounds (94 pure, short, 6 harmonic), B4 to B5, 90% in key, median step 0. MELODY.
+  0:00.7 E5  0:08.9 G5  0:09.0 G5  0:09.1 G5  0:09.3 G5  0:09.4 G5  0:09.4 G5  0:09.6 G5  0:09.8 G5  0:09.9 D5  0:10.0 D5  0:10.1 D5  0:10.2 D5  0:10.4 D5  0:10.8 D5  0:11.1 C#5 ...
+From the right: 101 sounds (100 pure, short, 1 harmonic), A#4 to B5, 92% in key, median step 0. MELODY.
+  0:08.9 G5  0:09.0 G5  0:09.1 G5  0:09.3 G5  0:09.4 G5  0:09.5 G5  0:09.5 D5  0:09.6 D5  0:09.8 D5  0:09.8 G5  0:09.8 D5  0:09.9 D5  0:10.0 D5  0:10.1 D5  0:10.2 D5  0:10.4 D5 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 5%
+  from above / from the right: 4%
+  from below / from the left: 0%
+  from below / from the right: 0%
+  from the left / from the right: 36%

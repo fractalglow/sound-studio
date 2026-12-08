@@ -1,0 +1,14 @@
+MUSIC: C G Am F, strummed twice
+Length 18.0 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 24 pitched sounds kept; 24 loud enough to weigh: 24 harmonic.
+Key: C major (r = 0.94), next A minor (0.85).
+Pulse: every 1.997 s (30.1 per minute); it catches 100% of sound onsets (a random grid would catch 4%).
+
+Lines (sounds that hang together): 0 of 4+ sounds; 0 heard as melody by the rule.
+  none.
+
+Chords: 8 named: 0:00.3 C  0:02.3 G  0:04.3 Am  0:06.3 F  0:08.3 C  0:10.3 G  0:12.3 Am  0:14.3 F
+  returns: 4 chords at 0:00.3-0:06.3 come back at 0:08.3-0:14.3: C G Am F
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

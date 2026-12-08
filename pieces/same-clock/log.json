@@ -1,0 +1,29 @@
+{
+ "slug": "same-clock",
+ "title": "Same Clock",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-03",
+ "aim": "The stone keeps exactly the same time from the first beat to the last; above it the music tries to make that time feel long by crowding it with the new, quick by folding it back on itself, and still by emptying it, so the only thing that changes is how the minute feels.",
+ "idea": "The first of three pieces with a feeling to aim at, chosen with Colin after the timing experiment: clock time against felt time. A wooden stone ticks D every beat at 72 per minute and never changes. Above it, in D minor: I, crowded: a running line that never repeats a figure, a new chord every half bar; II, folding: one two-bar figure four times over a two-chord loop; III, emptied: no chords, no tune, one long note every two bars and a little rain; IV, home: the figure once more, a cadence, and the clock alone until it stops.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed. The clock at a modest level, to sit under the music.",
+   "heard": "The clock alone measured -38 dBFS; under the music, which ran near -18, it was 20 dB down: gone whenever anything else played. The shadowmap found the crowded section the most open time and the folding section folded onto itself and onto the return home. The ear heard the clock's ticks as short pure sounds, a texture, not as a pulse at its own tempo.",
+   "decided": "The clock is what everything else is measured against; it has to be heard throughout. Raised about 10 dB. Tuned drops added to the crowded and folding sections; the rain in the emptied section shaped to come and go."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The clock audible from first beat to last.",
+   "heard": "By section, level and roughness: clock alone -25.9 dBFS, 0.34; I crowded -17.9, 0.79 (the loudest and roughest); II folding -20.6, 0.57; III emptied -27.1, 0.22; IV home -24.4, 0.55; clock alone -31.4, 0.21. The shadowmap: II folds onto itself 6.5 s later and onto IV; and the emptied section folds onto the clock-alone opening and close (affinity 0.92 to 0.98). With only the clock and a long note, the map reads emptied time as folded, compressed time.",
+   "decided": "Kept. Here my aim and the map disagree, and I did not change either to agree: I wrote section III to feel long and still; the map's black band would call it quick. Colin's ears decide."
+  }
+ ],
+ "solos": [
+  "the_clock_alone.score.json",
+  "everything_but_the_clock.score.json"
+ ],
+ "reading": "My reading, not a measurement: the timing experiment asked whether folding makes time feel shorter; this piece asks it of emptiness too, and it is where my aim and the Affinity Time map part ways. I meant the emptied section to feel long and still; the shadowmap reads it as compressed, because a clock alone resembles itself. One of us is wrong about how emptiness feels. Marking with the chair (tension or release, and a word like \"slow\" or \"rushing\") at the moments time drags or hurries would say which."
+}

@@ -1,0 +1,1 @@
+{"title": "bend", "length": 4, "events": [{"t": 0, "src": "synth", "patch": "pure", "note": "A4", "len": 3.5, "bend": [[0, 0], [2, 1200]]}], "gain_db": 0, "patches": {"pure": {"osc": [{"wave": "sine"}], "amp": {"a": 0.01, "d": 1, "s": 1, "r": 0.5}}}}

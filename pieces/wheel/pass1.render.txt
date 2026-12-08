@@ -1,0 +1,2 @@
+rendered 95.48 s: 0 string plucks, 16 stones, 0 drops, 4 raindrops, 2 hurdy-gurdy performances
+turned down x0.87 to avoid clipping (raw peak 1.02)

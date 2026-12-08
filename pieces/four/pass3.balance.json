@@ -1,0 +1,20 @@
+{
+ "unison": {
+  "flute": -6.3,
+  "cello": -5.2,
+  "voice": -7.4,
+  "guitar": -4.0,
+  "piano": -7.6,
+  "gurdy": -10.2,
+  "water_stone": -16.2
+ },
+ "harmony": {
+  "flute": -6.0,
+  "cello": -6.0,
+  "voice": -5.8,
+  "guitar": -13.5,
+  "piano": -2.8,
+  "gurdy": -22.0,
+  "water_stone": -30.2
+ }
+}

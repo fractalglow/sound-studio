@@ -1,0 +1,7278 @@
+{
+ "kinds_weighed": {
+  "struck": 55,
+  "pure, short": 35,
+  "harmonic": 213,
+  "pure, long": 44
+ },
+ "title": "Rain Learns the Tune, pass 1",
+ "length_s": 102.14,
+ "sounds": 373,
+ "faint": 26,
+ "kinds": {
+  "struck": 55,
+  "pure, short": 35,
+  "harmonic": 213,
+  "pure, long": 44
+ },
+ "key": [
+  {
+   "key": "E minor",
+   "r": 0.77
+  },
+  {
+   "key": "G major",
+   "r": 0.75
+  }
+ ],
+ "pulse": {
+  "period_s": 0.714,
+  "bpm": 84.0,
+  "phase_s": 0.03,
+  "caught": 0.67,
+  "chance": 0.11
+ },
+ "lines": [
+  {
+   "regular_s": null,
+   "sounds": 35,
+   "kinds": {
+    "harmonic": 35
+   },
+   "range": [
+    "B2",
+    "D5"
+   ],
+   "pan": -0.15,
+   "in_key": 0.89,
+   "on_pulse": 0.54,
+   "median_step": 3.0,
+   "steps": 9,
+   "leaps": 18,
+   "with_chords": 0.06,
+   "melody": true,
+   "why_not": [],
+   "concord": 0.92,
+   "dynamics": [
+    {
+     "kind": "diminuendo",
+     "from_s": 60.01,
+     "to_s": 65.37,
+     "change_db": -22.2
+    },
+    {
+     "kind": "crescendo",
+     "from_s": 71.09,
+     "to_s": 75.36,
+     "change_db": 13.8
+    }
+   ],
+   "returns": [
+    {
+     "kind": "exact",
+     "notes": 4,
+     "first": [
+      46.79,
+      57.15
+     ],
+     "again": [
+      75.36,
+      85.72
+     ],
+     "passage": "E4 B3 A3 G3"
+    }
+   ],
+   "first": 31.44,
+   "last": 88.58,
+   "notes": [
+    {
+     "t": 31.44,
+     "note": "C4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 32.51,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 33.94,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 38.23,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 38.58,
+     "note": "G4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 39.29,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 40.72,
+     "note": "A4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 42.15,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 43.94,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 44.29,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 45.0,
+     "note": "B4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 45.37,
+     "note": "A#4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 45.72,
+     "note": "G4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 46.43,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 46.79,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 50.01,
+     "note": "B3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 52.86,
+     "note": "A3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 57.15,
+     "note": "G3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 60.01,
+     "note": "C4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 61.08,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 62.5,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 62.86,
+     "note": "F4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 63.95,
+     "note": "A4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 65.37,
+     "note": "A4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 69.66,
+     "note": "F4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 71.09,
+     "note": "F4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 73.94,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 74.29,
+     "note": "G3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 75.36,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 78.58,
+     "note": "B3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 81.44,
+     "note": "A3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 85.72,
+     "note": "G3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 86.79,
+     "note": "B2",
+     "kind": "harmonic"
+    },
+    {
+     "t": 88.22,
+     "note": "B2",
+     "kind": "harmonic"
+    },
+    {
+     "t": 88.58,
+     "note": "E3",
+     "kind": "harmonic"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 20,
+   "kinds": {
+    "harmonic": 20
+   },
+   "range": [
+    "B2",
+    "D5"
+   ],
+   "pan": -0.15,
+   "in_key": 0.95,
+   "on_pulse": 0.65,
+   "median_step": 3.0,
+   "steps": 5,
+   "leaps": 12,
+   "with_chords": 0.05,
+   "melody": true,
+   "why_not": [],
+   "concord": 0.8,
+   "dynamics": [
+    {
+     "kind": "diminuendo",
+     "from_s": 17.15,
+     "to_s": 21.09,
+     "change_db": -17.1
+    },
+    {
+     "kind": "diminuendo",
+     "from_s": 28.58,
+     "to_s": 33.85,
+     "change_db": -10.9
+    }
+   ],
+   "returns": [],
+   "first": 9.66,
+   "last": 34.29,
+   "notes": [
+    {
+     "t": 9.66,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 10.01,
+     "note": "G4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 10.72,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 12.15,
+     "note": "A4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 13.58,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 15.72,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 16.43,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 16.8,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 17.15,
+     "note": "G4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 17.86,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 18.23,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 21.09,
+     "note": "F#4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 21.44,
+     "note": "B3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 24.29,
+     "note": "A3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 28.58,
+     "note": "G3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 29.67,
+     "note": "B2",
+     "kind": "harmonic"
+    },
+    {
+     "t": 31.09,
+     "note": "B2",
+     "kind": "harmonic"
+    },
+    {
+     "t": 31.44,
+     "note": "E3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 33.85,
+     "note": "F3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 34.29,
+     "note": "A3",
+     "kind": "harmonic"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 17,
+   "kinds": {
+    "harmonic": 17
+   },
+   "range": [
+    "C4",
+    "G5"
+   ],
+   "pan": -0.15,
+   "in_key": 0.88,
+   "on_pulse": 0.53,
+   "median_step": 4.0,
+   "steps": 2,
+   "leaps": 12,
+   "with_chords": 0.0,
+   "melody": true,
+   "why_not": [],
+   "concord": 0.57,
+   "dynamics": [
+    {
+     "kind": "diminuendo",
+     "from_s": 77.86,
+     "to_s": 81.08,
+     "change_db": -23.9
+    },
+    {
+     "kind": "crescendo",
+     "from_s": 82.51,
+     "to_s": 86.44,
+     "change_db": 32.0
+    }
+   ],
+   "returns": [],
+   "first": 75.0,
+   "last": 91.08,
+   "notes": [
+    {
+     "t": 75.0,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 75.72,
+     "note": "E5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 77.86,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 78.58,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 79.66,
+     "note": "G5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 81.08,
+     "note": "C#5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 82.51,
+     "note": "C#5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 83.93,
+     "note": "D#5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 85.01,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 86.44,
+     "note": "E5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 86.79,
+     "note": "G5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 87.15,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 87.86,
+     "note": "B4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 88.22,
+     "note": "G4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 88.58,
+     "note": "C4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 89.65,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 91.08,
+     "note": "E4",
+     "kind": "harmonic"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 16,
+   "kinds": {
+    "harmonic": 16
+   },
+   "range": [
+    "A4",
+    "G5"
+   ],
+   "pan": -0.15,
+   "in_key": 1.0,
+   "on_pulse": 0.5,
+   "median_step": 3.0,
+   "steps": 4,
+   "leaps": 9,
+   "with_chords": 0.0,
+   "melody": true,
+   "why_not": [],
+   "concord": 0.43,
+   "dynamics": [
+    {
+     "kind": "diminuendo",
+     "from_s": 29.29,
+     "to_s": 33.94,
+     "change_db": -10.4
+    },
+    {
+     "kind": "diminuendo",
+     "from_s": 35.0,
+     "to_s": 43.94,
+     "change_db": -13.4
+    },
+    {
+     "kind": "diminuendo",
+     "from_s": 49.29,
+     "to_s": 53.94,
+     "change_db": -19.7
+    }
+   ],
+   "returns": [],
+   "first": 29.29,
+   "last": 53.94,
+   "notes": [
+    {
+     "t": 29.29,
+     "note": "E5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 30.01,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 30.72,
+     "note": "B4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 33.94,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 35.0,
+     "note": "A4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 36.08,
+     "note": "B4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 38.23,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 41.44,
+     "note": "G5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 43.94,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 46.79,
+     "note": "B4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 47.15,
+     "note": "E5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 48.22,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 49.29,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 50.01,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 51.08,
+     "note": "G5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 53.94,
+     "note": "G5",
+     "kind": "harmonic"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 8,
+   "kinds": {
+    "harmonic": 8
+   },
+   "range": [
+    "B4",
+    "G5"
+   ],
+   "pan": -0.15,
+   "in_key": 1.0,
+   "on_pulse": 0.38,
+   "median_step": 2.0,
+   "steps": 3,
+   "leaps": 2,
+   "with_chords": 0.0,
+   "melody": true,
+   "why_not": [],
+   "concord": 0.5,
+   "dynamics": [
+    {
+     "kind": "diminuendo",
+     "from_s": 58.58,
+     "to_s": 68.23,
+     "change_db": -26.7
+    }
+   ],
+   "returns": [],
+   "first": 57.87,
+   "last": 68.23,
+   "notes": [
+    {
+     "t": 57.87,
+     "note": "E5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 58.58,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 59.29,
+     "note": "B4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 62.5,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 63.95,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 65.37,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 66.8,
+     "note": "G5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 68.23,
+     "note": "G5",
+     "kind": "harmonic"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 7,
+   "kinds": {
+    "harmonic": 7
+   },
+   "range": [
+    "B4",
+    "G5"
+   ],
+   "pan": -0.15,
+   "in_key": 1.0,
+   "on_pulse": 0.14,
+   "median_step": 0.0,
+   "steps": 0,
+   "leaps": 2,
+   "with_chords": 0.14,
+   "melody": false,
+   "why_not": [
+    "100% in key, no more than chance (67%) would give for 7 sounds (p = 0.06)"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 16.8,
+   "last": 31.09,
+   "notes": [
+    {
+     "t": 16.8,
+     "note": "B4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 18.23,
+     "note": "B4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 18.58,
+     "note": "E5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 19.6,
+     "note": "G5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 22.52,
+     "note": "G5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 25.37,
+     "note": "G5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 31.09,
+     "note": "G5",
+     "kind": "harmonic"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 11,
+   "kinds": {
+    "pure, short": 11
+   },
+   "range": [
+    "E6",
+    "D#8"
+   ],
+   "pan": 0.0,
+   "in_key": 0.91,
+   "on_pulse": 0.09,
+   "median_step": 5.0,
+   "steps": 5,
+   "leaps": 5,
+   "with_chords": 0.0,
+   "melody": false,
+   "why_not": [
+    "91% in key, no more than chance (67%) would give for 11 sounds (p = 0.08)"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 0.2,
+   "last": 4.202,
+   "notes": [
+    {
+     "t": 0.2,
+     "note": "F#6",
+     "kind": "pure, short"
+    },
+    {
+     "t": 0.342,
+     "note": "C8",
+     "kind": "pure, short"
+    },
+    {
+     "t": 1.121,
+     "note": "E7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 1.165,
+     "note": "D#7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 2.009,
+     "note": "C#7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 2.76,
+     "note": "E6",
+     "kind": "pure, short"
+    },
+    {
+     "t": 2.856,
+     "note": "F#6",
+     "kind": "pure, short"
+    },
+    {
+     "t": 3.219,
+     "note": "E6",
+     "kind": "pure, short"
+    },
+    {
+     "t": 4.093,
+     "note": "D7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 4.149,
+     "note": "D#7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 4.202,
+     "note": "D#8",
+     "kind": "pure, short"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 10,
+   "kinds": {
+    "pure, short": 10
+   },
+   "range": [
+    "C#6",
+    "C#8"
+   ],
+   "pan": 0.1,
+   "in_key": 0.6,
+   "on_pulse": 0.2,
+   "median_step": 8.0,
+   "steps": 2,
+   "leaps": 7,
+   "with_chords": 0.0,
+   "melody": false,
+   "why_not": [
+    "60% in key, no more than chance (67%) would give for 10 sounds (p = 0.79)",
+    "median step 8 semitones"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 92.677,
+   "last": 96.52,
+   "notes": [
+    {
+     "t": 92.677,
+     "note": "C#6",
+     "kind": "pure, short"
+    },
+    {
+     "t": 93.031,
+     "note": "D6",
+     "kind": "pure, short"
+    },
+    {
+     "t": 93.182,
+     "note": "D7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 93.867,
+     "note": "E6",
+     "kind": "pure, short"
+    },
+    {
+     "t": 94.285,
+     "note": "F#6",
+     "kind": "pure, short"
+    },
+    {
+     "t": 94.436,
+     "note": "D6",
+     "kind": "pure, short"
+    },
+    {
+     "t": 95.972,
+     "note": "C#8",
+     "kind": "pure, short"
+    },
+    {
+     "t": 96.015,
+     "note": "C#7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 96.411,
+     "note": "A7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 96.52,
+     "note": "F7",
+     "kind": "pure, short"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 5,
+   "kinds": {
+    "harmonic": 5
+   },
+   "range": [
+    "A4",
+    "D5"
+   ],
+   "pan": 0.24,
+   "in_key": 1.0,
+   "on_pulse": 0.4,
+   "median_step": 1.5,
+   "steps": 3,
+   "leaps": 0,
+   "with_chords": 0.0,
+   "melody": false,
+   "why_not": [
+    "100% in key, no more than chance (67%) would give for 5 sounds (p = 0.13)"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 6.43,
+   "last": 11.09,
+   "notes": [
+    {
+     "t": 6.43,
+     "note": "A4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 7.5,
+     "note": "B4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 7.86,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 9.66,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 11.09,
+     "note": "D5",
+     "kind": "harmonic"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 10,
+   "kinds": {
+    "struck": 10
+   },
+   "range": [
+    "D4",
+    "F4"
+   ],
+   "pan": -0.15,
+   "in_key": 0.9,
+   "on_pulse": 0.0,
+   "median_step": 1.0,
+   "steps": 4,
+   "leaps": 1,
+   "with_chords": 0.0,
+   "melody": false,
+   "why_not": [
+    "90% in key, no more than chance (67%) would give for 10 sounds (p = 0.10)"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 15.37,
+   "last": 33.85,
+   "notes": [
+    {
+     "t": 15.37,
+     "note": "E4",
+     "kind": "struck"
+    },
+    {
+     "t": 19.66,
+     "note": "E4",
+     "kind": "struck"
+    },
+    {
+     "t": 21.09,
+     "note": "D4",
+     "kind": "struck"
+    },
+    {
+     "t": 22.52,
+     "note": "D4",
+     "kind": "struck"
+    },
+    {
+     "t": 23.95,
+     "note": "E4",
+     "kind": "struck"
+    },
+    {
+     "t": 25.37,
+     "note": "E4",
+     "kind": "struck"
+    },
+    {
+     "t": 26.8,
+     "note": "F4",
+     "kind": "struck"
+    },
+    {
+     "t": 29.67,
+     "note": "D4",
+     "kind": "struck"
+    },
+    {
+     "t": 31.09,
+     "note": "D4",
+     "kind": "struck"
+    },
+    {
+     "t": 33.85,
+     "note": "D#4",
+     "kind": "struck"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 5,
+   "kinds": {
+    "harmonic": 5
+   },
+   "range": [
+    "B2",
+    "E3"
+   ],
+   "pan": -0.15,
+   "in_key": 1.0,
+   "on_pulse": 0.2,
+   "median_step": 0.5,
+   "steps": 1,
+   "leaps": 1,
+   "with_chords": 0.0,
+   "melody": false,
+   "why_not": [
+    "100% in key, no more than chance (67%) would give for 5 sounds (p = 0.13)"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 72.52,
+   "last": 79.66,
+   "notes": [
+    {
+     "t": 72.52,
+     "note": "E3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 73.94,
+     "note": "E3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 74.29,
+     "note": "C3",
+     "kind": "harmonic"
+    },
+    {
+     "t": 78.22,
+     "note": "B2",
+     "kind": "harmonic"
+    },
+    {
+     "t": 79.66,
+     "note": "B2",
+     "kind": "harmonic"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 6,
+   "kinds": {
+    "pure, long": 6
+   },
+   "range": [
+    "D5",
+    "B5"
+   ],
+   "pan": -0.15,
+   "in_key": 1.0,
+   "on_pulse": 0.83,
+   "median_step": 0.0,
+   "steps": 0,
+   "leaps": 2,
+   "with_chords": 0.0,
+   "melody": false,
+   "why_not": [
+    "100% in key, no more than chance (67%) would give for 6 sounds (p = 0.09)"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 35.0,
+   "last": 52.86,
+   "notes": [
+    {
+     "t": 35.0,
+     "note": "D5",
+     "kind": "pure, long"
+    },
+    {
+     "t": 38.23,
+     "note": "F#5",
+     "kind": "pure, long"
+    },
+    {
+     "t": 38.58,
+     "note": "B5",
+     "kind": "pure, long"
+    },
+    {
+     "t": 44.29,
+     "note": "B5",
+     "kind": "pure, long"
+    },
+    {
+     "t": 47.15,
+     "note": "B5",
+     "kind": "pure, long"
+    },
+    {
+     "t": 52.86,
+     "note": "B5",
+     "kind": "pure, long"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 4,
+   "kinds": {
+    "harmonic": 4
+   },
+   "range": [
+    "A4",
+    "C6"
+   ],
+   "pan": 0.3,
+   "in_key": 1.0,
+   "on_pulse": 1.0,
+   "median_step": 5.0,
+   "steps": 0,
+   "leaps": 3,
+   "with_chords": 0.25,
+   "melody": false,
+   "why_not": [
+    "100% in key, no more than chance (67%) would give for 4 sounds (p = 0.20)"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 20.72,
+   "last": 26.43,
+   "notes": [
+    {
+     "t": 20.72,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 23.58,
+     "note": "A4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 25.73,
+     "note": "D5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 26.43,
+     "note": "C6",
+     "kind": "harmonic"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 7,
+   "kinds": {
+    "struck": 7
+   },
+   "range": [
+    "D4",
+    "F#4"
+   ],
+   "pan": -0.15,
+   "in_key": 1.0,
+   "on_pulse": 0.0,
+   "median_step": 2.0,
+   "steps": 3,
+   "leaps": 1,
+   "with_chords": 0.14,
+   "melody": false,
+   "why_not": [
+    "100% in key, no more than chance (67%) would give for 7 sounds (p = 0.06)"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 72.52,
+   "last": 86.79,
+   "notes": [
+    {
+     "t": 72.52,
+     "note": "E4",
+     "kind": "struck"
+    },
+    {
+     "t": 76.8,
+     "note": "E4",
+     "kind": "struck"
+    },
+    {
+     "t": 78.22,
+     "note": "D4",
+     "kind": "struck"
+    },
+    {
+     "t": 79.66,
+     "note": "D4",
+     "kind": "struck"
+    },
+    {
+     "t": 82.51,
+     "note": "E4",
+     "kind": "struck"
+    },
+    {
+     "t": 86.07,
+     "note": "F#4",
+     "kind": "struck"
+    },
+    {
+     "t": 86.79,
+     "note": "D4",
+     "kind": "struck"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 6,
+   "kinds": {
+    "pure, short": 6
+   },
+   "range": [
+    "B5",
+    "C8"
+   ],
+   "pan": 0.1,
+   "in_key": 0.67,
+   "on_pulse": 0.17,
+   "median_step": 8.0,
+   "steps": 0,
+   "leaps": 5,
+   "with_chords": 0.0,
+   "melody": false,
+   "why_not": [
+    "67% in key, no more than chance (67%) would give for 6 sounds (p = 0.68)",
+    "median step 8 semitones"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 0.203,
+   "last": 5.1,
+   "notes": [
+    {
+     "t": 0.203,
+     "note": "B5",
+     "kind": "pure, short"
+    },
+    {
+     "t": 2.379,
+     "note": "C#7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 2.595,
+     "note": "C8",
+     "kind": "pure, short"
+    },
+    {
+     "t": 2.852,
+     "note": "F#7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 4.887,
+     "note": "A7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 5.1,
+     "note": "C#7",
+     "kind": "pure, short"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 5,
+   "kinds": {
+    "struck": 5
+   },
+   "range": [
+    "D4",
+    "F4"
+   ],
+   "pan": -0.15,
+   "in_key": 0.8,
+   "on_pulse": 0.0,
+   "median_step": 1.5,
+   "steps": 3,
+   "leaps": 0,
+   "with_chords": 0.0,
+   "melody": false,
+   "why_not": [
+    "80% in key, no more than chance (67%) would give for 5 sounds (p = 0.46)"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 48.22,
+   "last": 55.37,
+   "notes": [
+    {
+     "t": 48.22,
+     "note": "E4",
+     "kind": "struck"
+    },
+    {
+     "t": 49.65,
+     "note": "D4",
+     "kind": "struck"
+    },
+    {
+     "t": 51.08,
+     "note": "D4",
+     "kind": "struck"
+    },
+    {
+     "t": 53.94,
+     "note": "E4",
+     "kind": "struck"
+    },
+    {
+     "t": 55.37,
+     "note": "F4",
+     "kind": "struck"
+    }
+   ]
+  },
+  {
+   "regular_s": null,
+   "sounds": 4,
+   "kinds": {
+    "pure, short": 4
+   },
+   "range": [
+    "F#6",
+    "G7"
+   ],
+   "pan": -0.88,
+   "in_key": 0.75,
+   "on_pulse": 0.0,
+   "median_step": 6.0,
+   "steps": 1,
+   "leaps": 2,
+   "with_chords": 0.0,
+   "melody": false,
+   "why_not": [
+    "75% in key, no more than chance (67%) would give for 4 sounds (p = 0.59)",
+    "median step 6 semitones"
+   ],
+   "concord": null,
+   "dynamics": [],
+   "returns": [],
+   "first": 93.881,
+   "last": 98.676,
+   "notes": [
+    {
+     "t": 93.881,
+     "note": "F#7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 97.986,
+     "note": "G7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 98.447,
+     "note": "C#7",
+     "kind": "pure, short"
+    },
+    {
+     "t": 98.676,
+     "note": "F#6",
+     "kind": "pure, short"
+    }
+   ]
+  }
+ ],
+ "chords": [
+  {
+   "t": 5.72,
+   "chord": "Am",
+   "tones": [
+    0,
+    4,
+    9
+   ],
+   "level": -30.8,
+   "notes": "A2 E3 C4"
+  },
+  {
+   "t": 8.58,
+   "chord": "Em",
+   "tones": [
+    4,
+    7,
+    11
+   ],
+   "level": -30.6,
+   "notes": "E2 B2 G3"
+  },
+  {
+   "t": 11.43,
+   "chord": "F",
+   "tones": [
+    0,
+    5,
+    9
+   ],
+   "level": -30.6,
+   "notes": "F2 C3 A3"
+  },
+  {
+   "t": 19.6,
+   "chord": "unnamed",
+   "tones": [],
+   "level": -35.0,
+   "notes": "F3 A4"
+  },
+  {
+   "t": 20.01,
+   "chord": "G",
+   "tones": [
+    2,
+    7,
+    11
+   ],
+   "level": -30.6,
+   "notes": "G2 B2 D3"
+  },
+  {
+   "t": 22.86,
+   "chord": "Am",
+   "tones": [
+    0,
+    4,
+    9
+   ],
+   "level": -30.8,
+   "notes": "A2 E3 C4"
+  },
+  {
+   "t": 25.73,
+   "chord": "unnamed",
+   "tones": [],
+   "level": -32.6,
+   "notes": "F2 B3"
+  },
+  {
+   "t": 28.58,
+   "chord": "G",
+   "tones": [
+    2,
+    7,
+    11
+   ],
+   "level": -30.6,
+   "notes": "G2 B2 D3"
+  },
+  {
+   "t": 37.15,
+   "chord": "Em",
+   "tones": [
+    4,
+    7,
+    11
+   ],
+   "level": -30.6,
+   "notes": "E2 B2 G3"
+  },
+  {
+   "t": 40.01,
+   "chord": "F",
+   "tones": [
+    0,
+    5,
+    9
+   ],
+   "level": -30.7,
+   "notes": "F2 C3 A3"
+  },
+  {
+   "t": 48.58,
+   "chord": "G",
+   "tones": [
+    2,
+    7,
+    11
+   ],
+   "level": -30.6,
+   "notes": "G2 B2 D3"
+  },
+  {
+   "t": 51.43,
+   "chord": "Am",
+   "tones": [
+    0,
+    4,
+    9
+   ],
+   "level": -30.8,
+   "notes": "A2 E3 C4"
+  },
+  {
+   "t": 54.29,
+   "chord": "unnamed",
+   "tones": [],
+   "level": -27.9,
+   "notes": "F2 F3 B3"
+  },
+  {
+   "t": 57.15,
+   "chord": "G",
+   "tones": [
+    2,
+    7,
+    11
+   ],
+   "level": -30.6,
+   "notes": "G2 B2 D3"
+  },
+  {
+   "t": 65.72,
+   "chord": "Am",
+   "tones": [
+    0,
+    4,
+    9
+   ],
+   "level": -33.9,
+   "notes": "A2 E3 C4"
+  },
+  {
+   "t": 68.57,
+   "chord": "unnamed",
+   "tones": [],
+   "level": -31.0,
+   "notes": "F2 F3 A3 B3"
+  },
+  {
+   "t": 71.43,
+   "chord": "E",
+   "tones": [
+    4,
+    8,
+    11
+   ],
+   "level": -33.6,
+   "notes": "E2 B2 G#3"
+  },
+  {
+   "t": 76.8,
+   "chord": "C7/G",
+   "tones": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "level": -32.7,
+   "notes": "G4 C5 A#5"
+  },
+  {
+   "t": 77.15,
+   "chord": "G",
+   "tones": [
+    2,
+    7,
+    11
+   ],
+   "level": -28.9,
+   "notes": "G2 B2 D3"
+  },
+  {
+   "t": 80.01,
+   "chord": "Am",
+   "tones": [
+    0,
+    4,
+    9
+   ],
+   "level": -27.6,
+   "notes": "A2 E3 C4"
+  },
+  {
+   "t": 82.87,
+   "chord": "unnamed",
+   "tones": [],
+   "level": -23.2,
+   "notes": "F2 F3 B3"
+  },
+  {
+   "t": 85.72,
+   "chord": "G",
+   "tones": [
+    2,
+    7,
+    11
+   ],
+   "level": -24.0,
+   "notes": "G2 B2 D3"
+  }
+ ],
+ "chord_dynamics": [
+  {
+   "kind": "crescendo",
+   "from_s": 76.8,
+   "to_s": 82.87,
+   "change_db": 7.8
+  }
+ ],
+ "chord_returns": [
+  {
+   "kind": "chord progression",
+   "notes": 5,
+   "first": [
+    8.58,
+    28.58
+   ],
+   "again": [
+    37.15,
+    57.15
+   ],
+   "passage": "Em F G Am G"
+  }
+ ],
+ "sounds_list": [
+  {
+   "t": 0.2,
+   "hz": 110.0,
+   "midi": 45,
+   "note": "A2",
+   "cents": -0.0,
+   "db": -41.1,
+   "dur": 0.85,
+   "pan": 0.0,
+   "group": 0,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.757
+   ],
+   "faint": false
+  },
+  {
+   "t": 0.2,
+   "hz": 1471.3,
+   "midi": 90,
+   "note": "F#6",
+   "cents": -10.2,
+   "db": -48.5,
+   "dur": 0.049,
+   "pan": 0.0,
+   "rise": 1.0,
+   "kind": "pure, short",
+   "strength": 0.7,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 0.203,
+   "hz": 976.9,
+   "midi": 83,
+   "note": "B5",
+   "cents": -19.2,
+   "db": -42.5,
+   "dur": 0.084,
+   "pan": 0.0,
+   "rise": 1.01,
+   "kind": "pure, short",
+   "strength": 0.7,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 0.212,
+   "hz": 593.8,
+   "midi": 74,
+   "note": "D5",
+   "cents": 19.1,
+   "db": -61.6,
+   "dur": 0.032,
+   "pan": 0.0,
+   "rise": 1.0,
+   "kind": "pure, short",
+   "strength": 0.33,
+   "group": null,
+   "faint": true
+  },
+  {
+   "t": 0.342,
+   "hz": 4068.8,
+   "midi": 108,
+   "note": "C8",
+   "cents": -49.2,
+   "db": -51.5,
+   "dur": 0.004,
+   "pan": -0.72,
+   "rise": 1.1,
+   "kind": "pure, short",
+   "strength": 0.31,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 1.121,
+   "hz": 2643.9,
+   "midi": 100,
+   "note": "E7",
+   "cents": 4.5,
+   "db": -49.3,
+   "dur": 0.007,
+   "pan": -0.55,
+   "rise": 1.14,
+   "kind": "pure, short",
+   "strength": 0.3,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 1.165,
+   "hz": 2500.7,
+   "midi": 99,
+   "note": "D#7",
+   "cents": 8.1,
+   "db": -42.4,
+   "dur": 0.01,
+   "pan": 0.73,
+   "rise": 1.23,
+   "kind": "pure, short",
+   "strength": 0.44,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 2.009,
+   "hz": 2163.4,
+   "midi": 97,
+   "note": "C#7",
+   "cents": -42.7,
+   "db": -48.9,
+   "dur": 0.009,
+   "pan": -0.95,
+   "rise": 1.11,
+   "kind": "pure, short",
+   "strength": 0.33,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 2.379,
+   "hz": 2171.6,
+   "midi": 97,
+   "note": "C#7",
+   "cents": -36.2,
+   "db": -34.7,
+   "dur": 0.015,
+   "pan": 0.28,
+   "rise": 1.28,
+   "kind": "pure, short",
+   "strength": 0.55,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 2.595,
+   "hz": 4264.3,
+   "midi": 108,
+   "note": "C8",
+   "cents": 32.1,
+   "db": -52.3,
+   "dur": 0.004,
+   "pan": 0.52,
+   "rise": 1.07,
+   "kind": "pure, short",
+   "strength": 0.27,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 2.76,
+   "hz": 1351.5,
+   "midi": 88,
+   "note": "E6",
+   "cents": 42.7,
+   "db": -45.3,
+   "dur": 0.029,
+   "pan": -0.82,
+   "rise": 1.23,
+   "kind": "pure, short",
+   "strength": 0.69,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 2.852,
+   "hz": 2927.9,
+   "midi": 102,
+   "note": "F#7",
+   "cents": -18.9,
+   "db": -47.1,
+   "dur": 0.007,
+   "pan": -0.25,
+   "rise": 1.16,
+   "kind": "pure, short",
+   "strength": 0.33,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 2.856,
+   "hz": 1475.5,
+   "midi": 90,
+   "note": "F#6",
+   "cents": -5.3,
+   "db": -48.6,
+   "dur": 0.029,
+   "pan": -0.0,
+   "rise": 0.99,
+   "kind": "pure, short",
+   "strength": 0.7,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 2.859,
+   "hz": 974.2,
+   "midi": 83,
+   "note": "B5",
+   "cents": -23.9,
+   "db": -42.5,
+   "dur": 0.029,
+   "pan": -0.0,
+   "rise": 1.0,
+   "kind": "pure, short",
+   "strength": 0.49,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 2.86,
+   "hz": 110.0,
+   "midi": 45,
+   "note": "A2",
+   "cents": -0.0,
+   "db": -40.8,
+   "dur": 0.84,
+   "pan": -0.0,
+   "group": 4,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.757
+   ],
+   "faint": false
+  },
+  {
+   "t": 2.868,
+   "hz": 594.0,
+   "midi": 74,
+   "note": "D5",
+   "cents": 19.4,
+   "db": -61.3,
+   "dur": 0.017,
+   "pan": -0.01,
+   "rise": 1.0,
+   "kind": "pure, short",
+   "strength": 0.18,
+   "group": null,
+   "faint": true
+  },
+  {
+   "t": 2.891,
+   "hz": 998.3,
+   "midi": 83,
+   "note": "B5",
+   "cents": 18.4,
+   "db": -39.1,
+   "dur": 0.046,
+   "pan": -0.79,
+   "rise": 1.43,
+   "kind": "pure, short",
+   "strength": 0.7,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 2.917,
+   "hz": 981.7,
+   "midi": 83,
+   "note": "B5",
+   "cents": -10.7,
+   "db": -58.8,
+   "dur": 0.029,
+   "pan": -0.0,
+   "rise": 1.0,
+   "kind": "pure, short",
+   "strength": 0.5,
+   "group": null,
+   "faint": true
+  },
+  {
+   "t": 3.007,
+   "hz": 2164.9,
+   "midi": 97,
+   "note": "C#7",
+   "cents": -41.5,
+   "db": -53.4,
+   "dur": 0.004,
+   "pan": -0.54,
+   "rise": 1.06,
+   "kind": "pure, short",
+   "strength": 0.16,
+   "group": null,
+   "faint": true
+  },
+  {
+   "t": 3.219,
+   "hz": 1293.9,
+   "midi": 88,
+   "note": "E6",
+   "cents": -32.7,
+   "db": -43.9,
+   "dur": 0.032,
+   "pan": 0.35,
+   "rise": 1.26,
+   "kind": "pure, short",
+   "strength": 0.7,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 3.392,
+   "hz": 2162.5,
+   "midi": 97,
+   "note": "C#7",
+   "cents": -43.5,
+   "db": -55.2,
+   "dur": 0.004,
+   "pan": -0.31,
+   "rise": 1.06,
+   "kind": "pure, short",
+   "strength": 0.16,
+   "group": null,
+   "faint": true
+  },
+  {
+   "t": 4.093,
+   "hz": 2410.6,
+   "midi": 98,
+   "note": "D7",
+   "cents": 44.6,
+   "db": -44.0,
+   "dur": 0.01,
+   "pan": 0.24,
+   "rise": 1.22,
+   "kind": "pure, short",
+   "strength": 0.43,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 4.149,
+   "hz": 2463.6,
+   "midi": 99,
+   "note": "D#7",
+   "cents": -17.8,
+   "db": -46.1,
+   "dur": 0.009,
+   "pan": -0.13,
+   "rise": 1.19,
+   "kind": "pure, short",
+   "strength": 0.38,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 4.202,
+   "hz": 5123.6,
+   "midi": 111,
+   "note": "D#8",
+   "cents": 49.9,
+   "db": -46.0,
+   "dur": 0.004,
+   "pan": 0.63,
+   "rise": 1.13,
+   "kind": "pure, short",
+   "strength": 0.39,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 4.887,
+   "hz": 3456.4,
+   "midi": 105,
+   "note": "A7",
+   "cents": -31.6,
+   "db": -40.4,
+   "dur": 0.008,
+   "pan": -0.12,
+   "rise": 1.24,
+   "kind": "pure, short",
+   "strength": 0.48,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 5.1,
+   "hz": 2188.6,
+   "midi": 97,
+   "note": "C#7",
+   "cents": -22.7,
+   "db": -46.4,
+   "dur": 0.01,
+   "pan": 0.21,
+   "rise": 1.19,
+   "kind": "pure, short",
+   "strength": 0.39,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 5.72,
+   "hz": 109.79,
+   "midi": 45,
+   "note": "A2",
+   "cents": -3.3,
+   "db": -32.5,
+   "dur": 8.0,
+   "pan": -0.17,
+   "group": 6,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 5.72,
+   "hz": 261.63,
+   "midi": 60,
+   "note": "C4",
+   "cents": -0.0,
+   "db": -30.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 6,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 5.72,
+   "hz": 164.82,
+   "midi": 52,
+   "note": "E3",
+   "cents": 0.0,
+   "db": -30.8,
+   "dur": 3.67,
+   "pan": -0.15,
+   "group": 6,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 6.43,
+   "hz": 439.99,
+   "midi": 69,
+   "note": "A4",
+   "cents": -0.0,
+   "db": -26.5,
+   "dur": 2.21,
+   "pan": 0.24,
+   "group": 7,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 6.81,
+   "hz": 1540.01,
+   "midi": 91,
+   "note": "G6",
+   "cents": -31.2,
+   "db": -53.9,
+   "dur": 2.03,
+   "pan": -0.15,
+   "group": 8,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.019,
+    1.177,
+    1.214
+   ],
+   "faint": true
+  },
+  {
+   "t": 7.16,
+   "hz": 220.02,
+   "midi": 57,
+   "note": "A3",
+   "cents": 0.1,
+   "db": -27.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 9,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    4.494
+   ],
+   "faint": false
+  },
+  {
+   "t": 7.5,
+   "hz": 493.91,
+   "midi": 71,
+   "note": "B4",
+   "cents": 0.1,
+   "db": -29.2,
+   "dur": 3.99,
+   "pan": 0.38,
+   "group": 10,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 7.86,
+   "hz": 523.25,
+   "midi": 72,
+   "note": "C5",
+   "cents": -0.0,
+   "db": -28.8,
+   "dur": 1.09,
+   "pan": 0.33,
+   "group": 11,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 8.25,
+   "hz": 550.0,
+   "midi": 73,
+   "note": "C#5",
+   "cents": -13.7,
+   "db": -55.4,
+   "dur": 1.24,
+   "pan": -0.15,
+   "group": 12,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": true
+  },
+  {
+   "t": 8.25,
+   "hz": 329.78,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.8,
+   "db": -32.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 12,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 8.58,
+   "hz": 123.46,
+   "midi": 47,
+   "note": "B2",
+   "cents": -0.1,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 13,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 8.58,
+   "hz": 195.99,
+   "midi": 55,
+   "note": "G3",
+   "cents": -0.0,
+   "db": -30.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 13,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 8.58,
+   "hz": 82.22,
+   "midi": 40,
+   "note": "E2",
+   "cents": -3.9,
+   "db": -32.6,
+   "dur": 5.82,
+   "pan": -0.17,
+   "group": 13,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 8.58,
+   "hz": 1481.66,
+   "midi": 90,
+   "note": "F#6",
+   "cents": 2.0,
+   "db": -36.0,
+   "dur": 2.39,
+   "pan": 0.2,
+   "group": 13,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 9.66,
+   "hz": 329.39,
+   "midi": 64,
+   "note": "E4",
+   "cents": -1.2,
+   "db": -28.3,
+   "dur": 4.2,
+   "pan": -0.15,
+   "group": 14,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 9.66,
+   "hz": 164.71,
+   "midi": 52,
+   "note": "E3",
+   "cents": -1.1,
+   "db": -38.6,
+   "dur": 1.28,
+   "pan": -0.15,
+   "group": 14,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 9.66,
+   "hz": 587.88,
+   "midi": 74,
+   "note": "D5",
+   "cents": 1.6,
+   "db": -42.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 14,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 9.66,
+   "hz": 573.62,
+   "midi": 74,
+   "note": "D5",
+   "cents": -40.9,
+   "db": -49.3,
+   "dur": 1.87,
+   "pan": -0.15,
+   "group": 14,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 9.66,
+   "hz": 741.2,
+   "midi": 78,
+   "note": "F#5",
+   "cents": 2.8,
+   "db": -38.6,
+   "dur": 1.87,
+   "pan": -0.15,
+   "group": 14,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 9.86,
+   "hz": 571.31,
+   "midi": 74,
+   "note": "D5",
+   "cents": -47.9,
+   "db": -53.9,
+   "dur": 1.67,
+   "pan": -0.15,
+   "group": 15,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.45
+   ],
+   "faint": true
+  },
+  {
+   "t": 10.01,
+   "hz": 391.99,
+   "midi": 67,
+   "note": "G4",
+   "cents": -0.0,
+   "db": -31.5,
+   "dur": 8.0,
+   "pan": 0.46,
+   "group": 16,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 10.01,
+   "hz": 412.06,
+   "midi": 68,
+   "note": "G#4",
+   "cents": -13.6,
+   "db": -52.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 16,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 10.01,
+   "hz": 576.8,
+   "midi": 74,
+   "note": "D5",
+   "cents": -31.3,
+   "db": -42.0,
+   "dur": 1.51,
+   "pan": -0.15,
+   "group": 16,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.715
+   ],
+   "faint": false
+  },
+  {
+   "t": 10.72,
+   "hz": 329.63,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.0,
+   "db": -26.5,
+   "dur": 3.15,
+   "pan": 0.25,
+   "group": 17,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 11.09,
+   "hz": 576.85,
+   "midi": 74,
+   "note": "D5",
+   "cents": -31.2,
+   "db": -48.3,
+   "dur": 0.45,
+   "pan": -0.15,
+   "group": 18,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 11.09,
+   "hz": 411.66,
+   "midi": 68,
+   "note": "G#4",
+   "cents": -15.3,
+   "db": -54.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 18,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": true
+  },
+  {
+   "t": 11.09,
+   "hz": 164.75,
+   "midi": 52,
+   "note": "E3",
+   "cents": -0.7,
+   "db": -40.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 18,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.569,
+    4.497,
+    6.503,
+    8.328
+   ],
+   "faint": false
+  },
+  {
+   "t": 11.43,
+   "hz": 87.17,
+   "midi": 41,
+   "note": "F2",
+   "cents": -2.7,
+   "db": -32.5,
+   "dur": 2.95,
+   "pan": -0.17,
+   "group": 19,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 11.43,
+   "hz": 130.79,
+   "midi": 48,
+   "note": "C3",
+   "cents": -0.3,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 19,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 11.43,
+   "hz": 220.0,
+   "midi": 57,
+   "note": "A3",
+   "cents": 0.0,
+   "db": -30.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 19,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 11.43,
+   "hz": 1396.93,
+   "midi": 89,
+   "note": "F6",
+   "cents": 0.0,
+   "db": -39.3,
+   "dur": 3.12,
+   "pan": 0.12,
+   "group": 19,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 12.15,
+   "hz": 439.96,
+   "midi": 69,
+   "note": "A4",
+   "cents": -0.1,
+   "db": -28.2,
+   "dur": 2.19,
+   "pan": 0.32,
+   "group": 20,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 12.52,
+   "hz": 1210.02,
+   "midi": 87,
+   "note": "D#6",
+   "cents": -48.7,
+   "db": -50.4,
+   "dur": 2.09,
+   "pan": -0.15,
+   "group": 21,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.189,
+    1.227,
+    1.273,
+    1.297,
+    1.514,
+    1.587,
+    1.622
+   ],
+   "faint": false
+  },
+  {
+   "t": 12.86,
+   "hz": 174.59,
+   "midi": 53,
+   "note": "F3",
+   "cents": -0.3,
+   "db": -29.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 22,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 12.86,
+   "hz": 1569.79,
+   "midi": 91,
+   "note": "G6",
+   "cents": 2.0,
+   "db": -36.7,
+   "dur": 2.09,
+   "pan": 0.21,
+   "group": 22,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 13.58,
+   "hz": 587.33,
+   "midi": 74,
+   "note": "D5",
+   "cents": 0.0,
+   "db": -28.4,
+   "dur": 8.0,
+   "pan": 0.3,
+   "group": 23,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 14.29,
+   "hz": 164.8,
+   "midi": 52,
+   "note": "E3",
+   "cents": -0.2,
+   "db": -30.8,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 24,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 14.29,
+   "hz": 196.01,
+   "midi": 55,
+   "note": "G3",
+   "cents": 0.1,
+   "db": -30.8,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 24,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 14.29,
+   "hz": 523.24,
+   "midi": 72,
+   "note": "C5",
+   "cents": -0.0,
+   "db": -33.5,
+   "dur": 5.78,
+   "pan": -0.15,
+   "group": 24,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 15.37,
+   "hz": 329.66,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.2,
+   "db": -30.1,
+   "dur": 4.71,
+   "pan": -0.15,
+   "group": 25,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.5,
+    3.567,
+    4.162,
+    4.76
+   ],
+   "faint": false
+  },
+  {
+   "t": 15.72,
+   "hz": 587.26,
+   "midi": 74,
+   "note": "D5",
+   "cents": -0.2,
+   "db": -30.8,
+   "dur": 7.21,
+   "pan": 0.43,
+   "group": 26,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 15.72,
+   "hz": 988.89,
+   "midi": 83,
+   "note": "B5",
+   "cents": 2.0,
+   "db": -40.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 26,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.058
+   ],
+   "faint": false
+  },
+  {
+   "t": 16.43,
+   "hz": 523.25,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.0,
+   "db": -28.9,
+   "dur": 3.63,
+   "pan": 0.35,
+   "group": 27,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 16.8,
+   "hz": 329.49,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.7,
+   "db": -30.7,
+   "dur": 3.29,
+   "pan": -0.15,
+   "group": 28,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 16.8,
+   "hz": 494.44,
+   "midi": 71,
+   "note": "B4",
+   "cents": 2.0,
+   "db": -42.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 28,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 17.15,
+   "hz": 392.05,
+   "midi": 67,
+   "note": "G4",
+   "cents": 0.2,
+   "db": -23.0,
+   "dur": 5.78,
+   "pan": 0.1,
+   "group": 29,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 17.15,
+   "hz": 988.89,
+   "midi": 83,
+   "note": "B5",
+   "cents": 2.0,
+   "db": -39.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 29,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 17.86,
+   "hz": 523.25,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.0,
+   "db": -29.1,
+   "dur": 2.21,
+   "pan": 0.35,
+   "group": 30,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 18.23,
+   "hz": 329.49,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.7,
+   "db": -30.1,
+   "dur": 1.86,
+   "pan": -0.15,
+   "group": 31,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 18.23,
+   "hz": 494.44,
+   "midi": 71,
+   "note": "B4",
+   "cents": 2.0,
+   "db": -41.8,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 31,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 18.58,
+   "hz": 659.18,
+   "midi": 76,
+   "note": "E5",
+   "cents": -0.2,
+   "db": -25.7,
+   "dur": 1.61,
+   "pan": 0.17,
+   "group": 32,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 18.58,
+   "hz": 988.89,
+   "midi": 83,
+   "note": "B5",
+   "cents": 2.0,
+   "db": -40.4,
+   "dur": 7.21,
+   "pan": -0.15,
+   "group": 32,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 19.6,
+   "hz": 175.15,
+   "midi": 53,
+   "note": "F3",
+   "cents": 5.3,
+   "db": -35.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 33,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 19.6,
+   "hz": 783.94,
+   "midi": 79,
+   "note": "G5",
+   "cents": -0.1,
+   "db": -37.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 33,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 19.6,
+   "hz": 446.03,
+   "midi": 69,
+   "note": "A4",
+   "cents": 23.6,
+   "db": -51.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 33,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 19.6,
+   "hz": 121.18,
+   "midi": 47,
+   "note": "B2",
+   "cents": -32.5,
+   "db": -40.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 33,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    8.159,
+    9.525,
+    11.321
+   ],
+   "faint": false
+  },
+  {
+   "t": 19.66,
+   "hz": 329.66,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.2,
+   "db": -30.7,
+   "dur": 0.43,
+   "pan": -0.15,
+   "group": 34,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.499,
+    3.567,
+    4.76
+   ],
+   "faint": false
+  },
+  {
+   "t": 20.01,
+   "hz": 97.93,
+   "midi": 43,
+   "note": "G2",
+   "cents": -1.3,
+   "db": -32.5,
+   "dur": 8.0,
+   "pan": -0.17,
+   "group": 35,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 20.01,
+   "hz": 123.48,
+   "midi": 47,
+   "note": "B2",
+   "cents": 0.1,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 35,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 20.01,
+   "hz": 146.82,
+   "midi": 50,
+   "note": "D3",
+   "cents": -0.1,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 35,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 20.72,
+   "hz": 523.25,
+   "midi": 72,
+   "note": "C5",
+   "cents": -0.0,
+   "db": -28.0,
+   "dur": 1.08,
+   "pan": 0.3,
+   "group": 36,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 20.72,
+   "hz": 97.98,
+   "midi": 43,
+   "note": "G2",
+   "cents": -0.4,
+   "db": -37.4,
+   "dur": 8.0,
+   "pan": -0.16,
+   "group": 36,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.78
+   ],
+   "faint": false
+  },
+  {
+   "t": 21.09,
+   "hz": 370.47,
+   "midi": 66,
+   "note": "F#4",
+   "cents": 2.2,
+   "db": -41.3,
+   "dur": 2.17,
+   "pan": -0.15,
+   "group": 37,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 21.09,
+   "hz": 293.79,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.7,
+   "db": -32.8,
+   "dur": 2.58,
+   "pan": -0.15,
+   "group": 37,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.681,
+    3.499,
+    3.669,
+    4.203,
+    4.67
+   ],
+   "faint": false
+  },
+  {
+   "t": 21.44,
+   "hz": 246.92,
+   "midi": 59,
+   "note": "B3",
+   "cents": -0.2,
+   "db": -30.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 38,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 21.44,
+   "hz": 587.68,
+   "midi": 74,
+   "note": "D5",
+   "cents": 1.0,
+   "db": -34.9,
+   "dur": 1.51,
+   "pan": -0.15,
+   "group": 38,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 22.52,
+   "hz": 783.94,
+   "midi": 79,
+   "note": "G5",
+   "cents": -0.1,
+   "db": -39.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 39,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 22.52,
+   "hz": 293.79,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.7,
+   "db": -33.3,
+   "dur": 1.22,
+   "pan": -0.15,
+   "group": 39,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.261,
+    3.499,
+    3.668,
+    4.2,
+    4.622
+   ],
+   "faint": false
+  },
+  {
+   "t": 22.86,
+   "hz": 261.62,
+   "midi": 60,
+   "note": "C4",
+   "cents": -0.0,
+   "db": -30.8,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 40,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 22.86,
+   "hz": 109.82,
+   "midi": 45,
+   "note": "A2",
+   "cents": -2.8,
+   "db": -32.4,
+   "dur": 8.0,
+   "pan": -0.17,
+   "group": 40,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 22.86,
+   "hz": 164.82,
+   "midi": 52,
+   "note": "E3",
+   "cents": 0.1,
+   "db": -30.8,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 40,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 23.58,
+   "hz": 439.99,
+   "midi": 69,
+   "note": "A4",
+   "cents": -0.0,
+   "db": -26.5,
+   "dur": 7.92,
+   "pan": 0.24,
+   "group": 41,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 23.95,
+   "hz": 329.78,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.8,
+   "db": -31.3,
+   "dur": 4.71,
+   "pan": -0.15,
+   "group": 42,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.499
+   ],
+   "faint": false
+  },
+  {
+   "t": 24.29,
+   "hz": 219.72,
+   "midi": 57,
+   "note": "A3",
+   "cents": -2.2,
+   "db": -27.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 43,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 24.29,
+   "hz": 898.89,
+   "midi": 81,
+   "note": "A5",
+   "cents": 36.8,
+   "db": -40.9,
+   "dur": 8.0,
+   "pan": -0.21,
+   "group": 43,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.1
+   ],
+   "faint": false
+  },
+  {
+   "t": 25.37,
+   "hz": 769.97,
+   "midi": 79,
+   "note": "G5",
+   "cents": -31.2,
+   "db": -49.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 44,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 25.37,
+   "hz": 549.98,
+   "midi": 73,
+   "note": "C#5",
+   "cents": -13.8,
+   "db": -55.4,
+   "dur": 3.94,
+   "pan": -0.14,
+   "group": 44,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": true
+  },
+  {
+   "t": 25.37,
+   "hz": 329.61,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.1,
+   "db": -31.9,
+   "dur": 3.3,
+   "pan": -0.15,
+   "group": 44,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.175,
+    3.5
+   ],
+   "faint": false
+  },
+  {
+   "t": 25.73,
+   "hz": 87.12,
+   "midi": 41,
+   "note": "F2",
+   "cents": -3.6,
+   "db": -32.6,
+   "dur": 5.8,
+   "pan": -0.17,
+   "group": 45,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 25.73,
+   "hz": 587.33,
+   "midi": 74,
+   "note": "D5",
+   "cents": 0.0,
+   "db": -28.5,
+   "dur": 2.31,
+   "pan": 0.3,
+   "group": 45,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 25.73,
+   "hz": 240.66,
+   "midi": 59,
+   "note": "B3",
+   "cents": -44.6,
+   "db": -48.1,
+   "dur": 8.0,
+   "pan": 0.0,
+   "group": 45,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 25.73,
+   "hz": 130.82,
+   "midi": 48,
+   "note": "C3",
+   "cents": 0.1,
+   "db": -30.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 45,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.682
+   ],
+   "faint": false
+  },
+  {
+   "t": 26.43,
+   "hz": 1046.55,
+   "midi": 84,
+   "note": "C6",
+   "cents": 0.1,
+   "db": -31.7,
+   "dur": 3.01,
+   "pan": 0.3,
+   "group": 46,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 26.43,
+   "hz": 1569.75,
+   "midi": 91,
+   "note": "G6",
+   "cents": 1.9,
+   "db": -38.7,
+   "dur": 7.11,
+   "pan": 0.32,
+   "group": 46,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 26.8,
+   "hz": 349.35,
+   "midi": 65,
+   "note": "F4",
+   "cents": 0.6,
+   "db": -39.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 47,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.124,
+    3.499,
+    3.746,
+    4.119,
+    4.408,
+    5.244
+   ],
+   "faint": false
+  },
+  {
+   "t": 27.15,
+   "hz": 174.59,
+   "midi": 53,
+   "note": "F3",
+   "cents": -0.3,
+   "db": -29.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 48,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    7.561,
+    10.081
+   ],
+   "faint": false
+  },
+  {
+   "t": 27.86,
+   "hz": 523.27,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.1,
+   "db": -28.5,
+   "dur": 1.08,
+   "pan": 0.3,
+   "group": 49,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 28.23,
+   "hz": 349.22,
+   "midi": 65,
+   "note": "F4",
+   "cents": -0.0,
+   "db": -39.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 50,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 28.23,
+   "hz": 1222.3,
+   "midi": 87,
+   "note": "D#6",
+   "cents": -31.2,
+   "db": -51.0,
+   "dur": 3.3,
+   "pan": -0.15,
+   "group": 50,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.26,
+    1.499
+   ],
+   "faint": false
+  },
+  {
+   "t": 28.58,
+   "hz": 195.84,
+   "midi": 55,
+   "note": "G3",
+   "cents": -1.4,
+   "db": -26.4,
+   "dur": 6.84,
+   "pan": -0.15,
+   "group": 51,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 28.58,
+   "hz": 123.48,
+   "midi": 47,
+   "note": "B2",
+   "cents": 0.1,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 51,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 28.58,
+   "hz": 146.89,
+   "midi": 50,
+   "note": "D3",
+   "cents": 0.7,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 51,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 28.58,
+   "hz": 97.84,
+   "midi": 43,
+   "note": "G2",
+   "cents": -2.8,
+   "db": -32.5,
+   "dur": 2.95,
+   "pan": -0.17,
+   "group": 51,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 29.29,
+   "hz": 659.25,
+   "midi": 76,
+   "note": "E5",
+   "cents": -0.0,
+   "db": -28.5,
+   "dur": 1.08,
+   "pan": 0.3,
+   "group": 52,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 29.29,
+   "hz": 97.98,
+   "midi": 43,
+   "note": "G2",
+   "cents": -0.4,
+   "db": -37.4,
+   "dur": 2.25,
+   "pan": -0.16,
+   "group": 52,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.78
+   ],
+   "faint": false
+  },
+  {
+   "t": 29.67,
+   "hz": 123.47,
+   "midi": 47,
+   "note": "B2",
+   "cents": -0.0,
+   "db": -34.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 53,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 29.67,
+   "hz": 293.79,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.7,
+   "db": -32.9,
+   "dur": 5.45,
+   "pan": -0.15,
+   "group": 53,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.335
+   ],
+   "faint": false
+  },
+  {
+   "t": 30.01,
+   "hz": 587.52,
+   "midi": 74,
+   "note": "D5",
+   "cents": 0.6,
+   "db": -26.0,
+   "dur": 4.33,
+   "pan": 0.2,
+   "group": 54,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 30.01,
+   "hz": 246.95,
+   "midi": 59,
+   "note": "B3",
+   "cents": 0.0,
+   "db": -30.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 54,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 30.72,
+   "hz": 493.89,
+   "midi": 71,
+   "note": "B4",
+   "cents": 0.0,
+   "db": -26.9,
+   "dur": 8.0,
+   "pan": 0.25,
+   "group": 55,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 30.72,
+   "hz": 98.0,
+   "midi": 43,
+   "note": "G2",
+   "cents": 0.0,
+   "db": -38.1,
+   "dur": 0.84,
+   "pan": -0.15,
+   "group": 55,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 31.09,
+   "hz": 123.47,
+   "midi": 47,
+   "note": "B2",
+   "cents": -0.0,
+   "db": -34.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 56,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 31.09,
+   "hz": 783.94,
+   "midi": 79,
+   "note": "G5",
+   "cents": -0.1,
+   "db": -39.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 56,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 31.09,
+   "hz": 293.79,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.7,
+   "db": -33.4,
+   "dur": 4.16,
+   "pan": -0.15,
+   "group": 56,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.498,
+    3.669,
+    4.203,
+    4.67
+   ],
+   "faint": false
+  },
+  {
+   "t": 31.44,
+   "hz": 261.62,
+   "midi": 60,
+   "note": "C4",
+   "cents": -0.0,
+   "db": -26.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 57,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 31.44,
+   "hz": 164.82,
+   "midi": 52,
+   "note": "E3",
+   "cents": 0.0,
+   "db": -30.9,
+   "dur": 6.48,
+   "pan": -0.15,
+   "group": 57,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 32.51,
+   "hz": 329.53,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.5,
+   "db": -30.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 58,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 33.85,
+   "hz": 170.94,
+   "midi": 53,
+   "note": "F3",
+   "cents": -36.8,
+   "db": -39.8,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 59,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 33.85,
+   "hz": 305.3,
+   "midi": 63,
+   "note": "D#4",
+   "cents": -32.7,
+   "db": -47.5,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 59,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.117
+   ],
+   "faint": false
+  },
+  {
+   "t": 33.94,
+   "hz": 329.49,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.7,
+   "db": -30.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 60,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 33.94,
+   "hz": 523.27,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.1,
+   "db": -37.1,
+   "dur": 3.68,
+   "pan": -0.16,
+   "group": 60,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 34.29,
+   "hz": 219.7,
+   "midi": 57,
+   "note": "A3",
+   "cents": -2.4,
+   "db": -26.0,
+   "dur": 2.79,
+   "pan": -0.15,
+   "group": 61,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 34.29,
+   "hz": 109.78,
+   "midi": 45,
+   "note": "A2",
+   "cents": -3.4,
+   "db": -32.5,
+   "dur": 8.0,
+   "pan": -0.17,
+   "group": 61,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 35.0,
+   "hz": 439.96,
+   "midi": 69,
+   "note": "A4",
+   "cents": -0.1,
+   "db": -26.4,
+   "dur": 2.21,
+   "pan": 0.24,
+   "group": 62,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 35.0,
+   "hz": 597.58,
+   "midi": 74,
+   "note": "D5",
+   "cents": 29.9,
+   "db": -40.6,
+   "dur": 8.0,
+   "pan": 0.41,
+   "group": 62,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 35.38,
+   "hz": 1046.52,
+   "midi": 84,
+   "note": "C6",
+   "cents": 0.0,
+   "db": -50.6,
+   "dur": 2.28,
+   "pan": -0.15,
+   "group": 63,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.051,
+    1.102,
+    1.156,
+    1.366,
+    1.472,
+    1.5,
+    1.732
+   ],
+   "faint": false
+  },
+  {
+   "t": 35.73,
+   "hz": 220.01,
+   "midi": 57,
+   "note": "A3",
+   "cents": 0.1,
+   "db": -27.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 64,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    4.495
+   ],
+   "faint": false
+  },
+  {
+   "t": 36.08,
+   "hz": 493.91,
+   "midi": 71,
+   "note": "B4",
+   "cents": 0.1,
+   "db": -29.3,
+   "dur": 3.98,
+   "pan": 0.38,
+   "group": 65,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 36.43,
+   "hz": 1046.49,
+   "midi": 84,
+   "note": "C6",
+   "cents": -0.0,
+   "db": -31.8,
+   "dur": 1.08,
+   "pan": 0.3,
+   "group": 66,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 36.43,
+   "hz": 1569.74,
+   "midi": 91,
+   "note": "G6",
+   "cents": 1.9,
+   "db": -38.7,
+   "dur": 1.35,
+   "pan": 0.32,
+   "group": 66,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 36.81,
+   "hz": 329.78,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.8,
+   "db": -31.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 67,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 37.15,
+   "hz": 123.46,
+   "midi": 47,
+   "note": "B2",
+   "cents": -0.1,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 68,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 37.15,
+   "hz": 195.99,
+   "midi": 55,
+   "note": "G3",
+   "cents": -0.0,
+   "db": -30.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 68,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 37.15,
+   "hz": 82.22,
+   "midi": 40,
+   "note": "E2",
+   "cents": -3.9,
+   "db": -32.6,
+   "dur": 5.82,
+   "pan": -0.17,
+   "group": 68,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 37.15,
+   "hz": 1481.66,
+   "midi": 90,
+   "note": "F#6",
+   "cents": 2.0,
+   "db": -36.0,
+   "dur": 2.37,
+   "pan": 0.19,
+   "group": 68,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 38.23,
+   "hz": 329.59,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.2,
+   "db": -29.8,
+   "dur": 4.2,
+   "pan": -0.15,
+   "group": 69,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 38.23,
+   "hz": 164.75,
+   "midi": 52,
+   "note": "E3",
+   "cents": -0.7,
+   "db": -39.6,
+   "dur": 1.28,
+   "pan": -0.15,
+   "group": 69,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 38.23,
+   "hz": 587.98,
+   "midi": 74,
+   "note": "D5",
+   "cents": 1.9,
+   "db": -42.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 69,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 38.23,
+   "hz": 576.83,
+   "midi": 74,
+   "note": "D5",
+   "cents": -31.2,
+   "db": -47.7,
+   "dur": 1.88,
+   "pan": -0.15,
+   "group": 69,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 38.23,
+   "hz": 411.66,
+   "midi": 68,
+   "note": "G#4",
+   "cents": -15.3,
+   "db": -54.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 69,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": true
+  },
+  {
+   "t": 38.23,
+   "hz": 740.85,
+   "midi": 78,
+   "note": "F#5",
+   "cents": 2.0,
+   "db": -39.5,
+   "dur": 1.87,
+   "pan": -0.15,
+   "group": 69,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 38.58,
+   "hz": 391.99,
+   "midi": 67,
+   "note": "G4",
+   "cents": -0.0,
+   "db": -31.5,
+   "dur": 8.0,
+   "pan": 0.46,
+   "group": 70,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 38.58,
+   "hz": 412.06,
+   "midi": 68,
+   "note": "G#4",
+   "cents": -13.6,
+   "db": -52.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 70,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 38.58,
+   "hz": 989.0,
+   "midi": 83,
+   "note": "B5",
+   "cents": 2.2,
+   "db": -42.0,
+   "dur": 1.86,
+   "pan": -0.14,
+   "group": 70,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 39.29,
+   "hz": 329.63,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.0,
+   "db": -26.6,
+   "dur": 3.15,
+   "pan": 0.25,
+   "group": 71,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 39.67,
+   "hz": 164.8,
+   "midi": 52,
+   "note": "E3",
+   "cents": -0.1,
+   "db": -40.0,
+   "dur": 8.0,
+   "pan": -0.17,
+   "group": 72,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.502,
+    3.5,
+    3.737,
+    4.317,
+    4.389,
+    4.499,
+    4.845
+   ],
+   "faint": false
+  },
+  {
+   "t": 40.01,
+   "hz": 87.17,
+   "midi": 41,
+   "note": "F2",
+   "cents": -2.7,
+   "db": -32.6,
+   "dur": 2.95,
+   "pan": -0.17,
+   "group": 73,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 40.01,
+   "hz": 130.79,
+   "midi": 48,
+   "note": "C3",
+   "cents": -0.3,
+   "db": -30.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 73,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 40.01,
+   "hz": 220.0,
+   "midi": 57,
+   "note": "A3",
+   "cents": 0.0,
+   "db": -30.8,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 73,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 40.01,
+   "hz": 1396.93,
+   "midi": 89,
+   "note": "F6",
+   "cents": 0.0,
+   "db": -39.4,
+   "dur": 3.12,
+   "pan": 0.12,
+   "group": 73,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 40.72,
+   "hz": 439.96,
+   "midi": 69,
+   "note": "A4",
+   "cents": -0.1,
+   "db": -28.1,
+   "dur": 2.21,
+   "pan": 0.32,
+   "group": 74,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 41.09,
+   "hz": 1091.37,
+   "midi": 85,
+   "note": "C#6",
+   "cents": -27.3,
+   "db": -50.5,
+   "dur": 2.09,
+   "pan": -0.15,
+   "group": 75,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.109,
+    1.318,
+    1.36,
+    1.411,
+    1.438,
+    1.679,
+    1.76
+   ],
+   "faint": false
+  },
+  {
+   "t": 41.44,
+   "hz": 174.59,
+   "midi": 53,
+   "note": "F3",
+   "cents": -0.2,
+   "db": -29.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 76,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 41.44,
+   "hz": 784.89,
+   "midi": 79,
+   "note": "G5",
+   "cents": 2.0,
+   "db": -37.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 76,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 42.15,
+   "hz": 587.33,
+   "midi": 74,
+   "note": "D5",
+   "cents": 0.0,
+   "db": -28.3,
+   "dur": 8.0,
+   "pan": 0.3,
+   "group": 77,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 42.87,
+   "hz": 164.8,
+   "midi": 52,
+   "note": "E3",
+   "cents": -0.1,
+   "db": -30.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 78,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 42.87,
+   "hz": 196.01,
+   "midi": 55,
+   "note": "G3",
+   "cents": 0.1,
+   "db": -30.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 78,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 42.87,
+   "hz": 523.24,
+   "midi": 72,
+   "note": "C5",
+   "cents": -0.0,
+   "db": -33.6,
+   "dur": 5.76,
+   "pan": -0.15,
+   "group": 78,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 43.94,
+   "hz": 587.94,
+   "midi": 74,
+   "note": "D5",
+   "cents": 1.8,
+   "db": -25.4,
+   "dur": 7.56,
+   "pan": 0.11,
+   "group": 79,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 43.94,
+   "hz": 576.93,
+   "midi": 74,
+   "note": "D5",
+   "cents": -30.9,
+   "db": -41.4,
+   "dur": 7.56,
+   "pan": -0.42,
+   "group": 79,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 43.94,
+   "hz": 329.66,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.2,
+   "db": -29.9,
+   "dur": 4.71,
+   "pan": -0.16,
+   "group": 79,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 44.29,
+   "hz": 523.25,
+   "midi": 72,
+   "note": "C5",
+   "cents": -0.0,
+   "db": -25.3,
+   "dur": 4.34,
+   "pan": 0.17,
+   "group": 80,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 44.29,
+   "hz": 988.89,
+   "midi": 83,
+   "note": "B5",
+   "cents": 2.0,
+   "db": -40.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 80,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 45.0,
+   "hz": 493.92,
+   "midi": 71,
+   "note": "B4",
+   "cents": 0.1,
+   "db": -27.2,
+   "dur": 8.0,
+   "pan": 0.27,
+   "group": 81,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 45.37,
+   "hz": 457.42,
+   "midi": 70,
+   "note": "A#4",
+   "cents": -32.8,
+   "db": -47.6,
+   "dur": 0.16,
+   "pan": 0.22,
+   "group": 82,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 45.37,
+   "hz": 329.49,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.7,
+   "db": -30.7,
+   "dur": 3.29,
+   "pan": -0.15,
+   "group": 82,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 45.72,
+   "hz": 392.04,
+   "midi": 67,
+   "note": "G4",
+   "cents": 0.2,
+   "db": -23.0,
+   "dur": 5.78,
+   "pan": 0.1,
+   "group": 83,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 46.43,
+   "hz": 523.25,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.0,
+   "db": -29.0,
+   "dur": 2.21,
+   "pan": 0.35,
+   "group": 84,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 46.79,
+   "hz": 329.49,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.7,
+   "db": -30.1,
+   "dur": 1.87,
+   "pan": -0.15,
+   "group": 85,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 46.79,
+   "hz": 494.44,
+   "midi": 71,
+   "note": "B4",
+   "cents": 2.0,
+   "db": -41.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 85,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 47.15,
+   "hz": 659.18,
+   "midi": 76,
+   "note": "E5",
+   "cents": -0.2,
+   "db": -25.7,
+   "dur": 1.61,
+   "pan": 0.17,
+   "group": 86,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 47.15,
+   "hz": 988.89,
+   "midi": 83,
+   "note": "B5",
+   "cents": 2.0,
+   "db": -40.3,
+   "dur": 7.21,
+   "pan": -0.15,
+   "group": 86,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 48.22,
+   "hz": 523.28,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.1,
+   "db": -36.9,
+   "dur": 0.43,
+   "pan": -0.15,
+   "group": 87,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 48.22,
+   "hz": 329.67,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.2,
+   "db": -30.6,
+   "dur": 0.44,
+   "pan": -0.15,
+   "group": 87,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.5,
+    3.567,
+    4.162
+   ],
+   "faint": false
+  },
+  {
+   "t": 48.58,
+   "hz": 97.93,
+   "midi": 43,
+   "note": "G2",
+   "cents": -1.3,
+   "db": -32.5,
+   "dur": 8.0,
+   "pan": -0.17,
+   "group": 88,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 48.58,
+   "hz": 123.48,
+   "midi": 47,
+   "note": "B2",
+   "cents": 0.1,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 88,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 48.58,
+   "hz": 146.82,
+   "midi": 50,
+   "note": "D3",
+   "cents": -0.1,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 88,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 49.29,
+   "hz": 523.25,
+   "midi": 72,
+   "note": "C5",
+   "cents": -0.0,
+   "db": -27.9,
+   "dur": 1.08,
+   "pan": 0.3,
+   "group": 89,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 49.29,
+   "hz": 97.98,
+   "midi": 43,
+   "note": "G2",
+   "cents": -0.4,
+   "db": -37.3,
+   "dur": 8.0,
+   "pan": -0.16,
+   "group": 89,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.78
+   ],
+   "faint": false
+  },
+  {
+   "t": 49.65,
+   "hz": 123.47,
+   "midi": 47,
+   "note": "B2",
+   "cents": -0.0,
+   "db": -34.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 90,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 49.65,
+   "hz": 293.78,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.7,
+   "db": -32.8,
+   "dur": 2.61,
+   "pan": -0.15,
+   "group": 90,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.499,
+    3.669,
+    4.67
+   ],
+   "faint": false
+  },
+  {
+   "t": 50.01,
+   "hz": 246.92,
+   "midi": 59,
+   "note": "B3",
+   "cents": -0.2,
+   "db": -30.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 91,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 50.01,
+   "hz": 587.89,
+   "midi": 74,
+   "note": "D5",
+   "cents": 1.7,
+   "db": -34.9,
+   "dur": 1.51,
+   "pan": -0.15,
+   "group": 91,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 51.08,
+   "hz": 783.93,
+   "midi": 79,
+   "note": "G5",
+   "cents": -0.1,
+   "db": -39.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 92,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 51.08,
+   "hz": 293.78,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.7,
+   "db": -33.3,
+   "dur": 1.23,
+   "pan": -0.15,
+   "group": 92,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.522,
+    3.499,
+    3.669,
+    4.203,
+    4.67
+   ],
+   "faint": false
+  },
+  {
+   "t": 51.43,
+   "hz": 261.62,
+   "midi": 60,
+   "note": "C4",
+   "cents": -0.0,
+   "db": -30.8,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 93,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 51.43,
+   "hz": 109.82,
+   "midi": 45,
+   "note": "A2",
+   "cents": -2.8,
+   "db": -32.4,
+   "dur": 8.0,
+   "pan": -0.17,
+   "group": 93,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 51.43,
+   "hz": 164.82,
+   "midi": 52,
+   "note": "E3",
+   "cents": 0.1,
+   "db": -30.8,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 93,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 52.15,
+   "hz": 439.99,
+   "midi": 69,
+   "note": "A4",
+   "cents": -0.0,
+   "db": -26.6,
+   "dur": 7.92,
+   "pan": 0.24,
+   "group": 94,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 52.86,
+   "hz": 219.72,
+   "midi": 57,
+   "note": "A3",
+   "cents": -2.2,
+   "db": -27.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 95,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 52.86,
+   "hz": 988.84,
+   "midi": 83,
+   "note": "B5",
+   "cents": 1.9,
+   "db": -40.4,
+   "dur": 1.5,
+   "pan": -0.15,
+   "group": 95,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 53.94,
+   "hz": 769.99,
+   "midi": 79,
+   "note": "G5",
+   "cents": -31.2,
+   "db": -49.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 96,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 53.94,
+   "hz": 550.0,
+   "midi": 73,
+   "note": "C#5",
+   "cents": -13.7,
+   "db": -55.2,
+   "dur": 3.94,
+   "pan": -0.15,
+   "group": 96,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": true
+  },
+  {
+   "t": 53.94,
+   "hz": 329.61,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.1,
+   "db": -31.9,
+   "dur": 3.3,
+   "pan": -0.15,
+   "group": 96,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.175,
+    3.5
+   ],
+   "faint": false
+  },
+  {
+   "t": 54.29,
+   "hz": 174.59,
+   "midi": 53,
+   "note": "F3",
+   "cents": -0.2,
+   "db": -27.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 97,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 54.29,
+   "hz": 587.33,
+   "midi": 74,
+   "note": "D5",
+   "cents": 0.0,
+   "db": -28.3,
+   "dur": 2.31,
+   "pan": 0.3,
+   "group": 97,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 54.29,
+   "hz": 87.12,
+   "midi": 41,
+   "note": "F2",
+   "cents": -3.7,
+   "db": -32.5,
+   "dur": 5.82,
+   "pan": -0.17,
+   "group": 97,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 54.29,
+   "hz": 240.63,
+   "midi": 59,
+   "note": "B3",
+   "cents": -44.8,
+   "db": -47.2,
+   "dur": 8.0,
+   "pan": 0.0,
+   "group": 97,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 54.29,
+   "hz": 130.82,
+   "midi": 48,
+   "note": "C3",
+   "cents": 0.2,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 97,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.682
+   ],
+   "faint": false
+  },
+  {
+   "t": 55.01,
+   "hz": 1046.54,
+   "midi": 84,
+   "note": "C6",
+   "cents": 0.1,
+   "db": -31.8,
+   "dur": 3.01,
+   "pan": 0.3,
+   "group": 98,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 55.01,
+   "hz": 1569.75,
+   "midi": 91,
+   "note": "G6",
+   "cents": 1.9,
+   "db": -38.8,
+   "dur": 4.56,
+   "pan": 0.32,
+   "group": 98,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 55.37,
+   "hz": 349.35,
+   "midi": 65,
+   "note": "F4",
+   "cents": 0.6,
+   "db": -39.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 99,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.124,
+    3.499,
+    3.778,
+    4.119,
+    4.408,
+    5.244
+   ],
+   "faint": false
+  },
+  {
+   "t": 55.72,
+   "hz": 174.59,
+   "midi": 53,
+   "note": "F3",
+   "cents": -0.3,
+   "db": -29.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 100,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    7.561,
+    10.081
+   ],
+   "faint": false
+  },
+  {
+   "t": 56.43,
+   "hz": 523.27,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.1,
+   "db": -28.4,
+   "dur": 1.08,
+   "pan": 0.3,
+   "group": 101,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 56.79,
+   "hz": 349.22,
+   "midi": 65,
+   "note": "F4",
+   "cents": -0.0,
+   "db": -39.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 102,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 56.79,
+   "hz": 1222.3,
+   "midi": 87,
+   "note": "D#6",
+   "cents": -31.2,
+   "db": -50.9,
+   "dur": 3.3,
+   "pan": -0.15,
+   "group": 102,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.26,
+    1.499
+   ],
+   "faint": false
+  },
+  {
+   "t": 57.15,
+   "hz": 195.84,
+   "midi": 55,
+   "note": "G3",
+   "cents": -1.4,
+   "db": -26.4,
+   "dur": 6.35,
+   "pan": -0.15,
+   "group": 103,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 57.15,
+   "hz": 123.48,
+   "midi": 47,
+   "note": "B2",
+   "cents": 0.1,
+   "db": -30.6,
+   "dur": 6.54,
+   "pan": -0.15,
+   "group": 103,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 57.15,
+   "hz": 146.89,
+   "midi": 50,
+   "note": "D3",
+   "cents": 0.7,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 103,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 57.15,
+   "hz": 97.84,
+   "midi": 43,
+   "note": "G2",
+   "cents": -2.7,
+   "db": -32.5,
+   "dur": 2.95,
+   "pan": -0.17,
+   "group": 103,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 57.87,
+   "hz": 659.25,
+   "midi": 76,
+   "note": "E5",
+   "cents": -0.0,
+   "db": -28.7,
+   "dur": 1.07,
+   "pan": 0.3,
+   "group": 104,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 57.87,
+   "hz": 370.38,
+   "midi": 66,
+   "note": "F#4",
+   "cents": 1.8,
+   "db": -45.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 104,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 58.58,
+   "hz": 587.52,
+   "midi": 74,
+   "note": "D5",
+   "cents": 0.6,
+   "db": -26.3,
+   "dur": 7.17,
+   "pan": 0.18,
+   "group": 105,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 58.58,
+   "hz": 246.97,
+   "midi": 59,
+   "note": "B3",
+   "cents": 0.2,
+   "db": -30.2,
+   "dur": 4.92,
+   "pan": -0.15,
+   "group": 105,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 59.29,
+   "hz": 493.89,
+   "midi": 71,
+   "note": "B4",
+   "cents": 0.0,
+   "db": -27.0,
+   "dur": 3.63,
+   "pan": 0.25,
+   "group": 106,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 59.29,
+   "hz": 98.0,
+   "midi": 43,
+   "note": "G2",
+   "cents": 0.0,
+   "db": -38.2,
+   "dur": 0.82,
+   "pan": -0.15,
+   "group": 106,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 60.01,
+   "hz": 261.62,
+   "midi": 60,
+   "note": "C4",
+   "cents": -0.0,
+   "db": -26.7,
+   "dur": 2.94,
+   "pan": -0.15,
+   "group": 107,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 60.01,
+   "hz": 164.82,
+   "midi": 52,
+   "note": "E3",
+   "cents": 0.1,
+   "db": -30.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 107,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 61.08,
+   "hz": 329.53,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.5,
+   "db": -30.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 108,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 62.5,
+   "hz": 329.68,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.3,
+   "db": -30.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 109,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 62.5,
+   "hz": 523.29,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.1,
+   "db": -37.0,
+   "dur": 0.43,
+   "pan": -0.16,
+   "group": 109,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 62.86,
+   "hz": 146.84,
+   "midi": 50,
+   "note": "D3",
+   "cents": 0.1,
+   "db": -33.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 110,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 62.86,
+   "hz": 349.23,
+   "midi": 65,
+   "note": "F4",
+   "cents": 0.0,
+   "db": -34.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 110,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 62.86,
+   "hz": 73.42,
+   "midi": 38,
+   "note": "D2",
+   "cents": -0.0,
+   "db": -39.9,
+   "dur": 1.27,
+   "pan": -0.0,
+   "group": 110,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 63.57,
+   "hz": 1027.83,
+   "midi": 84,
+   "note": "C6",
+   "cents": -31.2,
+   "db": -60.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 111,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": true
+  },
+  {
+   "t": 63.95,
+   "hz": 586.98,
+   "midi": 74,
+   "note": "D5",
+   "cents": -1.0,
+   "db": -39.6,
+   "dur": 1.85,
+   "pan": -0.15,
+   "group": 112,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 63.95,
+   "hz": 439.63,
+   "midi": 69,
+   "note": "A4",
+   "cents": -1.4,
+   "db": -46.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 112,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 63.95,
+   "hz": 1027.83,
+   "midi": 84,
+   "note": "C6",
+   "cents": -31.2,
+   "db": -47.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 112,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.019,
+    1.07,
+    1.359,
+    1.498,
+    1.571
+   ],
+   "faint": false
+  },
+  {
+   "t": 64.29,
+   "hz": 440.41,
+   "midi": 69,
+   "note": "A4",
+   "cents": 1.6,
+   "db": -34.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 113,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.334,
+    2.667
+   ],
+   "faint": false
+  },
+  {
+   "t": 65.0,
+   "hz": 1027.83,
+   "midi": 84,
+   "note": "C6",
+   "cents": -31.2,
+   "db": -61.4,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 114,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": true
+  },
+  {
+   "t": 65.37,
+   "hz": 586.98,
+   "midi": 74,
+   "note": "D5",
+   "cents": -1.0,
+   "db": -40.1,
+   "dur": 0.42,
+   "pan": -0.15,
+   "group": 115,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 65.37,
+   "hz": 439.62,
+   "midi": 69,
+   "note": "A4",
+   "cents": -1.5,
+   "db": -46.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 115,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 65.37,
+   "hz": 1027.82,
+   "midi": 84,
+   "note": "C6",
+   "cents": -31.2,
+   "db": -48.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 115,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.019,
+    1.07,
+    1.359,
+    1.498,
+    1.571
+   ],
+   "faint": false
+  },
+  {
+   "t": 65.72,
+   "hz": 110.0,
+   "midi": 45,
+   "note": "A2",
+   "cents": -0.0,
+   "db": -35.6,
+   "dur": 8.0,
+   "pan": -0.17,
+   "group": 116,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 65.72,
+   "hz": 261.63,
+   "midi": 60,
+   "note": "C4",
+   "cents": 0.0,
+   "db": -34.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 116,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 65.72,
+   "hz": 164.82,
+   "midi": 52,
+   "note": "E3",
+   "cents": 0.0,
+   "db": -33.9,
+   "dur": 6.5,
+   "pan": -0.15,
+   "group": 116,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 66.43,
+   "hz": 566.08,
+   "midi": 73,
+   "note": "C#5",
+   "cents": 36.2,
+   "db": -56.9,
+   "dur": 2.22,
+   "pan": -0.4,
+   "group": 117,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.016,
+    1.36
+   ],
+   "faint": true
+  },
+  {
+   "t": 66.8,
+   "hz": 769.99,
+   "midi": 79,
+   "note": "G5",
+   "cents": -31.2,
+   "db": -51.6,
+   "dur": 4.73,
+   "pan": -0.15,
+   "group": 118,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 66.8,
+   "hz": 550.0,
+   "midi": 73,
+   "note": "C#5",
+   "cents": -13.7,
+   "db": -57.8,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 118,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": true
+  },
+  {
+   "t": 66.8,
+   "hz": 329.78,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.8,
+   "db": -34.4,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 118,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 67.15,
+   "hz": 220.01,
+   "midi": 57,
+   "note": "A3",
+   "cents": 0.1,
+   "db": -30.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 119,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    4.495
+   ],
+   "faint": false
+  },
+  {
+   "t": 67.86,
+   "hz": 566.28,
+   "midi": 73,
+   "note": "C#5",
+   "cents": 36.8,
+   "db": -58.0,
+   "dur": 0.79,
+   "pan": -0.4,
+   "group": 120,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.016,
+    1.36
+   ],
+   "faint": true
+  },
+  {
+   "t": 68.23,
+   "hz": 769.99,
+   "midi": 79,
+   "note": "G5",
+   "cents": -31.2,
+   "db": -52.2,
+   "dur": 3.3,
+   "pan": -0.15,
+   "group": 121,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 68.23,
+   "hz": 550.0,
+   "midi": 73,
+   "note": "C#5",
+   "cents": -13.7,
+   "db": -58.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 121,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": true
+  },
+  {
+   "t": 68.23,
+   "hz": 329.78,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.8,
+   "db": -35.0,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 121,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 68.57,
+   "hz": 174.59,
+   "midi": 53,
+   "note": "F3",
+   "cents": -0.3,
+   "db": -31.0,
+   "dur": 3.61,
+   "pan": -0.15,
+   "group": 122,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 68.57,
+   "hz": 220.01,
+   "midi": 57,
+   "note": "A3",
+   "cents": 0.1,
+   "db": -33.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 122,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 68.57,
+   "hz": 87.12,
+   "midi": 41,
+   "note": "F2",
+   "cents": -3.7,
+   "db": -35.6,
+   "dur": 5.83,
+   "pan": -0.17,
+   "group": 122,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 68.57,
+   "hz": 240.63,
+   "midi": 59,
+   "note": "B3",
+   "cents": -44.8,
+   "db": -49.9,
+   "dur": 8.0,
+   "pan": 0.0,
+   "group": 122,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 68.57,
+   "hz": 130.83,
+   "midi": 48,
+   "note": "C3",
+   "cents": 0.2,
+   "db": -33.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 122,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 69.29,
+   "hz": 431.36,
+   "midi": 69,
+   "note": "A4",
+   "cents": -34.3,
+   "db": -76.4,
+   "dur": 7.21,
+   "pan": -0.15,
+   "group": 123,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": true
+  },
+  {
+   "t": 69.66,
+   "hz": 349.12,
+   "midi": 65,
+   "note": "F4",
+   "cents": -0.5,
+   "db": -42.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 124,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 69.66,
+   "hz": 1091.37,
+   "midi": 85,
+   "note": "C#6",
+   "cents": -27.3,
+   "db": -53.5,
+   "dur": 5.13,
+   "pan": -0.15,
+   "group": 124,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.12,
+    1.199,
+    1.318,
+    1.411,
+    1.438,
+    1.679
+   ],
+   "faint": true
+  },
+  {
+   "t": 70.0,
+   "hz": 174.59,
+   "midi": 53,
+   "note": "F3",
+   "cents": -0.3,
+   "db": -32.1,
+   "dur": 2.18,
+   "pan": -0.15,
+   "group": 125,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 70.72,
+   "hz": 431.37,
+   "midi": 69,
+   "note": "A4",
+   "cents": -34.3,
+   "db": -77.5,
+   "dur": 5.83,
+   "pan": -0.15,
+   "group": 126,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": true
+  },
+  {
+   "t": 71.09,
+   "hz": 349.12,
+   "midi": 65,
+   "note": "F4",
+   "cents": -0.5,
+   "db": -42.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 127,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 71.09,
+   "hz": 1222.3,
+   "midi": 87,
+   "note": "D#6",
+   "cents": -31.2,
+   "db": -54.1,
+   "dur": 3.37,
+   "pan": -0.15,
+   "group": 127,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.071
+   ],
+   "faint": true
+  },
+  {
+   "t": 71.43,
+   "hz": 82.15,
+   "midi": 40,
+   "note": "E2",
+   "cents": -5.5,
+   "db": -35.6,
+   "dur": 2.95,
+   "pan": -0.17,
+   "group": 128,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 71.43,
+   "hz": 123.5,
+   "midi": 47,
+   "note": "B2",
+   "cents": 0.4,
+   "db": -33.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 128,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 71.43,
+   "hz": 207.66,
+   "midi": 56,
+   "note": "G#3",
+   "cents": 0.0,
+   "db": -33.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 128,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 72.52,
+   "hz": 164.75,
+   "midi": 52,
+   "note": "E3",
+   "cents": -0.7,
+   "db": -42.7,
+   "dur": 1.24,
+   "pan": -0.15,
+   "group": 130,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 72.52,
+   "hz": 329.59,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.2,
+   "db": -32.9,
+   "dur": 4.71,
+   "pan": -0.15,
+   "group": 130,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.248
+   ],
+   "faint": false
+  },
+  {
+   "t": 72.86,
+   "hz": 988.49,
+   "midi": 83,
+   "note": "B5",
+   "cents": 1.3,
+   "db": -45.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 131,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.499
+   ],
+   "faint": false
+  },
+  {
+   "t": 73.94,
+   "hz": 329.59,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.2,
+   "db": -33.4,
+   "dur": 3.29,
+   "pan": -0.15,
+   "group": 133,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 73.94,
+   "hz": 164.74,
+   "midi": 52,
+   "note": "E3",
+   "cents": -0.8,
+   "db": -43.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 133,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 73.94,
+   "hz": 740.86,
+   "midi": 78,
+   "note": "F#5",
+   "cents": 2.0,
+   "db": -43.1,
+   "dur": 0.6,
+   "pan": -0.15,
+   "group": 133,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 74.29,
+   "hz": 130.68,
+   "midi": 48,
+   "note": "C3",
+   "cents": -1.7,
+   "db": -32.3,
+   "dur": 8.0,
+   "pan": -0.17,
+   "group": 134,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 74.29,
+   "hz": 196.0,
+   "midi": 55,
+   "note": "G3",
+   "cents": 0.0,
+   "db": -30.5,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 134,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 74.29,
+   "hz": 164.84,
+   "midi": 52,
+   "note": "E3",
+   "cents": 0.3,
+   "db": -30.5,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 134,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 75.0,
+   "hz": 523.25,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.0,
+   "db": -28.4,
+   "dur": 2.21,
+   "pan": 0.35,
+   "group": 136,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 75.36,
+   "hz": 329.49,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.7,
+   "db": -29.4,
+   "dur": 1.87,
+   "pan": -0.15,
+   "group": 137,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 75.72,
+   "hz": 659.17,
+   "midi": 76,
+   "note": "E5",
+   "cents": -0.2,
+   "db": -24.5,
+   "dur": 1.61,
+   "pan": 0.17,
+   "group": 138,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 75.72,
+   "hz": 988.91,
+   "midi": 83,
+   "note": "B5",
+   "cents": 2.0,
+   "db": -39.2,
+   "dur": 7.22,
+   "pan": -0.15,
+   "group": 138,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 76.8,
+   "hz": 392.0,
+   "midi": 67,
+   "note": "G4",
+   "cents": 0.0,
+   "db": -32.7,
+   "dur": 3.3,
+   "pan": -0.15,
+   "group": 140,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 76.8,
+   "hz": 523.27,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.1,
+   "db": -35.5,
+   "dur": 0.42,
+   "pan": -0.15,
+   "group": 140,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 76.8,
+   "hz": 906.48,
+   "midi": 82,
+   "note": "A#5",
+   "cents": -48.7,
+   "db": -48.3,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 140,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 76.8,
+   "hz": 329.66,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.1,
+   "db": -29.2,
+   "dur": 0.43,
+   "pan": -0.15,
+   "group": 140,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.5
+   ],
+   "faint": false
+  },
+  {
+   "t": 77.15,
+   "hz": 97.93,
+   "midi": 43,
+   "note": "G2",
+   "cents": -1.3,
+   "db": -30.9,
+   "dur": 8.0,
+   "pan": -0.17,
+   "group": 141,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 77.15,
+   "hz": 123.48,
+   "midi": 47,
+   "note": "B2",
+   "cents": 0.1,
+   "db": -28.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 141,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 77.15,
+   "hz": 146.82,
+   "midi": 50,
+   "note": "D3",
+   "cents": -0.1,
+   "db": -28.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 141,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 77.86,
+   "hz": 523.25,
+   "midi": 72,
+   "note": "C5",
+   "cents": -0.0,
+   "db": -25.8,
+   "dur": 1.09,
+   "pan": 0.3,
+   "group": 142,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 77.86,
+   "hz": 97.98,
+   "midi": 43,
+   "note": "G2",
+   "cents": -0.4,
+   "db": -35.7,
+   "dur": 8.0,
+   "pan": -0.16,
+   "group": 142,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 78.22,
+   "hz": 123.47,
+   "midi": 47,
+   "note": "B2",
+   "cents": -0.0,
+   "db": -31.8,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 143,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 78.22,
+   "hz": 293.78,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.7,
+   "db": -30.5,
+   "dur": 2.72,
+   "pan": -0.15,
+   "group": 143,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.668,
+    3.499,
+    3.669,
+    4.67
+   ],
+   "faint": false
+  },
+  {
+   "t": 78.58,
+   "hz": 246.92,
+   "midi": 59,
+   "note": "B3",
+   "cents": -0.2,
+   "db": -27.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 144,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 78.58,
+   "hz": 587.89,
+   "midi": 74,
+   "note": "D5",
+   "cents": 1.7,
+   "db": -32.4,
+   "dur": 1.52,
+   "pan": -0.15,
+   "group": 144,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 79.66,
+   "hz": 123.47,
+   "midi": 47,
+   "note": "B2",
+   "cents": -0.0,
+   "db": -31.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 145,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 79.66,
+   "hz": 783.94,
+   "midi": 79,
+   "note": "G5",
+   "cents": -0.1,
+   "db": -36.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 145,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 79.66,
+   "hz": 293.79,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.7,
+   "db": -30.3,
+   "dur": 1.23,
+   "pan": -0.15,
+   "group": 145,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.499,
+    3.669,
+    4.67
+   ],
+   "faint": false
+  },
+  {
+   "t": 80.01,
+   "hz": 109.82,
+   "midi": 45,
+   "note": "A2",
+   "cents": -2.8,
+   "db": -29.3,
+   "dur": 8.0,
+   "pan": -0.17,
+   "group": 146,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 80.01,
+   "hz": 261.62,
+   "midi": 60,
+   "note": "C4",
+   "cents": -0.0,
+   "db": -27.7,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 146,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 80.01,
+   "hz": 164.82,
+   "midi": 52,
+   "note": "E3",
+   "cents": 0.1,
+   "db": -27.6,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 146,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 80.72,
+   "hz": 439.99,
+   "midi": 69,
+   "note": "A4",
+   "cents": -0.0,
+   "db": -22.8,
+   "dur": 7.92,
+   "pan": 0.24,
+   "group": 147,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 81.08,
+   "hz": 550.0,
+   "midi": 73,
+   "note": "C#5",
+   "cents": -13.7,
+   "db": -50.8,
+   "dur": 5.76,
+   "pan": -0.15,
+   "group": 148,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 81.08,
+   "hz": 329.78,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.8,
+   "db": -27.5,
+   "dur": 4.74,
+   "pan": -0.15,
+   "group": 148,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 81.44,
+   "hz": 219.72,
+   "midi": 57,
+   "note": "A3",
+   "cents": -2.2,
+   "db": -23.1,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 149,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 81.44,
+   "hz": 988.84,
+   "midi": 83,
+   "note": "B5",
+   "cents": 1.9,
+   "db": -36.5,
+   "dur": 1.49,
+   "pan": -0.15,
+   "group": 149,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 82.51,
+   "hz": 550.0,
+   "midi": 73,
+   "note": "C#5",
+   "cents": -13.7,
+   "db": -50.6,
+   "dur": 4.33,
+   "pan": -0.15,
+   "group": 150,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 82.51,
+   "hz": 329.61,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.1,
+   "db": -27.3,
+   "dur": 3.31,
+   "pan": -0.15,
+   "group": 150,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    3.175,
+    3.5
+   ],
+   "faint": false
+  },
+  {
+   "t": 82.87,
+   "hz": 174.59,
+   "midi": 53,
+   "note": "F3",
+   "cents": -0.2,
+   "db": -23.2,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 151,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 82.87,
+   "hz": 587.33,
+   "midi": 74,
+   "note": "D5",
+   "cents": 0.0,
+   "db": -23.6,
+   "dur": 2.37,
+   "pan": 0.3,
+   "group": 151,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 82.87,
+   "hz": 87.12,
+   "midi": 41,
+   "note": "F2",
+   "cents": -3.6,
+   "db": -27.7,
+   "dur": 5.8,
+   "pan": -0.17,
+   "group": 151,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 82.87,
+   "hz": 240.64,
+   "midi": 59,
+   "note": "B3",
+   "cents": -44.8,
+   "db": -43.1,
+   "dur": 8.0,
+   "pan": 0.0,
+   "group": 151,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 82.87,
+   "hz": 130.82,
+   "midi": 48,
+   "note": "C3",
+   "cents": 0.1,
+   "db": -25.9,
+   "dur": 8.0,
+   "pan": -0.15,
+   "group": 151,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.682
+   ],
+   "faint": false
+  },
+  {
+   "t": 83.58,
+   "hz": 1046.55,
+   "midi": 84,
+   "note": "C6",
+   "cents": 0.1,
+   "db": -26.4,
+   "dur": 3.09,
+   "pan": 0.3,
+   "group": 152,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 83.58,
+   "hz": 1569.75,
+   "midi": 91,
+   "note": "G6",
+   "cents": 1.9,
+   "db": -33.4,
+   "dur": 7.13,
+   "pan": 0.32,
+   "group": 152,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 83.93,
+   "hz": 349.22,
+   "midi": 65,
+   "note": "F4",
+   "cents": -0.0,
+   "db": -33.6,
+   "dur": 7.59,
+   "pan": -0.15,
+   "group": 153,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 83.93,
+   "hz": 610.63,
+   "midi": 75,
+   "note": "D#5",
+   "cents": -32.6,
+   "db": -42.3,
+   "dur": 7.58,
+   "pan": -0.15,
+   "group": 153,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 83.93,
+   "hz": 1308.82,
+   "midi": 88,
+   "note": "E6",
+   "cents": -12.8,
+   "db": -46.1,
+   "dur": 2.36,
+   "pan": -0.15,
+   "group": 153,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.177
+   ],
+   "faint": false
+  },
+  {
+   "t": 84.29,
+   "hz": 174.58,
+   "midi": 53,
+   "note": "F3",
+   "cents": -0.3,
+   "db": -23.3,
+   "dur": 7.22,
+   "pan": -0.15,
+   "group": 154,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    4.496,
+    7.561,
+    10.081
+   ],
+   "faint": false
+  },
+  {
+   "t": 85.01,
+   "hz": 523.27,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.1,
+   "db": -22.4,
+   "dur": 1.08,
+   "pan": 0.31,
+   "group": 156,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 85.36,
+   "hz": 349.22,
+   "midi": 65,
+   "note": "F4",
+   "cents": -0.0,
+   "db": -33.3,
+   "dur": 6.16,
+   "pan": -0.15,
+   "group": 157,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 85.36,
+   "hz": 915.7,
+   "midi": 82,
+   "note": "A#5",
+   "cents": -31.2,
+   "db": -43.4,
+   "dur": 0.45,
+   "pan": -0.15,
+   "group": 157,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.335,
+    1.682
+   ],
+   "faint": false
+  },
+  {
+   "t": 85.72,
+   "hz": 195.84,
+   "midi": 55,
+   "note": "G3",
+   "cents": -1.4,
+   "db": -19.7,
+   "dur": 5.79,
+   "pan": -0.15,
+   "group": 158,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 85.72,
+   "hz": 123.48,
+   "midi": 47,
+   "note": "B2",
+   "cents": 0.2,
+   "db": -24.0,
+   "dur": 6.48,
+   "pan": -0.15,
+   "group": 158,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 85.72,
+   "hz": 146.89,
+   "midi": 50,
+   "note": "D3",
+   "cents": 0.7,
+   "db": -24.0,
+   "dur": 5.8,
+   "pan": -0.15,
+   "group": 158,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 85.72,
+   "hz": 97.86,
+   "midi": 43,
+   "note": "G2",
+   "cents": -2.4,
+   "db": -26.0,
+   "dur": 2.96,
+   "pan": -0.17,
+   "group": 158,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 86.07,
+   "hz": 370.41,
+   "midi": 66,
+   "note": "F#4",
+   "cents": 2.0,
+   "db": -34.9,
+   "dur": 5.45,
+   "pan": -0.15,
+   "group": 159,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.667
+   ],
+   "faint": false
+  },
+  {
+   "t": 86.44,
+   "hz": 659.25,
+   "midi": 76,
+   "note": "E5",
+   "cents": -0.0,
+   "db": -21.6,
+   "dur": 1.08,
+   "pan": 0.3,
+   "group": 160,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 86.44,
+   "hz": 123.47,
+   "midi": 47,
+   "note": "B2",
+   "cents": 0.0,
+   "db": -31.1,
+   "dur": 5.96,
+   "pan": -0.15,
+   "group": 160,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 86.79,
+   "hz": 123.47,
+   "midi": 47,
+   "note": "B2",
+   "cents": -0.0,
+   "db": -27.1,
+   "dur": 5.53,
+   "pan": -0.15,
+   "group": 161,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 86.79,
+   "hz": 783.92,
+   "midi": 79,
+   "note": "G5",
+   "cents": -0.1,
+   "db": -31.5,
+   "dur": 4.71,
+   "pan": -0.15,
+   "group": 161,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 86.79,
+   "hz": 293.78,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.7,
+   "db": -25.7,
+   "dur": 4.91,
+   "pan": -0.15,
+   "group": 161,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.335,
+    3.499,
+    3.669
+   ],
+   "faint": false
+  },
+  {
+   "t": 87.15,
+   "hz": 587.52,
+   "midi": 74,
+   "note": "D5",
+   "cents": 0.6,
+   "db": -19.0,
+   "dur": 4.33,
+   "pan": 0.18,
+   "group": 162,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 87.15,
+   "hz": 246.97,
+   "midi": 59,
+   "note": "B3",
+   "cents": 0.2,
+   "db": -22.9,
+   "dur": 4.37,
+   "pan": -0.15,
+   "group": 162,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 87.86,
+   "hz": 493.89,
+   "midi": 71,
+   "note": "B4",
+   "cents": 0.0,
+   "db": -19.2,
+   "dur": 3.63,
+   "pan": 0.26,
+   "group": 163,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 88.22,
+   "hz": 391.97,
+   "midi": 67,
+   "note": "G4",
+   "cents": -0.1,
+   "db": -22.6,
+   "dur": 3.3,
+   "pan": -0.15,
+   "group": 164,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 88.22,
+   "hz": 123.47,
+   "midi": 47,
+   "note": "B2",
+   "cents": -0.0,
+   "db": -26.8,
+   "dur": 4.1,
+   "pan": -0.15,
+   "group": 164,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 88.22,
+   "hz": 293.78,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.7,
+   "db": -25.5,
+   "dur": 3.48,
+   "pan": -0.15,
+   "group": 164,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 88.58,
+   "hz": 261.62,
+   "midi": 60,
+   "note": "C4",
+   "cents": -0.0,
+   "db": -18.4,
+   "dur": 2.93,
+   "pan": -0.15,
+   "group": 165,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 88.58,
+   "hz": 164.82,
+   "midi": 52,
+   "note": "E3",
+   "cents": 0.1,
+   "db": -22.7,
+   "dur": 2.93,
+   "pan": -0.15,
+   "group": 165,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 88.93,
+   "hz": 494.44,
+   "midi": 71,
+   "note": "B4",
+   "cents": 2.0,
+   "db": -34.4,
+   "dur": 2.59,
+   "pan": -0.15,
+   "group": 166,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": false
+  },
+  {
+   "t": 89.65,
+   "hz": 329.49,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.7,
+   "db": -22.1,
+   "dur": 1.86,
+   "pan": -0.15,
+   "group": 167,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 90.01,
+   "hz": 988.89,
+   "midi": 83,
+   "note": "B5",
+   "cents": 2.0,
+   "db": -32.4,
+   "dur": 1.5,
+   "pan": -0.15,
+   "group": 168,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    1.667
+   ],
+   "faint": false
+  },
+  {
+   "t": 91.08,
+   "hz": 329.65,
+   "midi": 64,
+   "note": "E4",
+   "cents": 0.1,
+   "db": -22.8,
+   "dur": 0.43,
+   "pan": -0.15,
+   "group": 169,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 91.08,
+   "hz": 523.27,
+   "midi": 72,
+   "note": "C5",
+   "cents": 0.1,
+   "db": -29.3,
+   "dur": 0.42,
+   "pan": -0.16,
+   "group": 169,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 92.677,
+   "hz": 1114.6,
+   "midi": 85,
+   "note": "C#6",
+   "cents": 9.1,
+   "db": -30.7,
+   "dur": 0.052,
+   "pan": 0.19,
+   "rise": 1.41,
+   "kind": "pure, short",
+   "strength": 0.7,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 92.68,
+   "hz": 1915.14,
+   "midi": 94,
+   "note": "A#6",
+   "cents": 46.3,
+   "db": -76.6,
+   "dur": 0.74,
+   "pan": 0.27,
+   "group": 171,
+   "kind": "pure, long",
+   "strength": 0.7,
+   "faint": true
+  },
+  {
+   "t": 93.031,
+   "hz": 1150.1,
+   "midi": 86,
+   "note": "D6",
+   "cents": -36.6,
+   "db": -37.6,
+   "dur": 0.041,
+   "pan": -0.38,
+   "rise": 1.32,
+   "kind": "pure, short",
+   "strength": 0.7,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 93.182,
+   "hz": 2365.4,
+   "midi": 98,
+   "note": "D7",
+   "cents": 11.8,
+   "db": -49.9,
+   "dur": 0.007,
+   "pan": -0.13,
+   "rise": 1.14,
+   "kind": "pure, short",
+   "strength": 0.3,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 93.867,
+   "hz": 1311.8,
+   "midi": 88,
+   "note": "E6",
+   "cents": -8.8,
+   "db": -36.9,
+   "dur": 0.035,
+   "pan": -0.37,
+   "rise": 1.3,
+   "kind": "pure, short",
+   "strength": 0.7,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 93.881,
+   "hz": 2921.8,
+   "midi": 102,
+   "note": "F#7",
+   "cents": -22.5,
+   "db": -45.9,
+   "dur": 0.007,
+   "pan": -0.87,
+   "rise": 1.16,
+   "kind": "pure, short",
+   "strength": 0.33,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 94.285,
+   "hz": 1472.3,
+   "midi": 90,
+   "note": "F#6",
+   "cents": -9.0,
+   "db": -41.7,
+   "dur": 0.064,
+   "pan": 0.0,
+   "rise": 1.0,
+   "kind": "pure, short",
+   "strength": 0.7,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 94.288,
+   "hz": 974.9,
+   "midi": 83,
+   "note": "B5",
+   "cents": -22.8,
+   "db": -35.6,
+   "dur": 0.107,
+   "pan": 0.0,
+   "rise": 1.01,
+   "kind": "pure, short",
+   "strength": 0.7,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 94.29,
+   "hz": 110.0,
+   "midi": 45,
+   "note": "A2",
+   "cents": -0.0,
+   "db": -34.4,
+   "dur": 0.84,
+   "pan": -0.0,
+   "group": 175,
+   "kind": "struck",
+   "strength": 0.5,
+   "partial_ratios": [
+    2.757
+   ],
+   "faint": false
+  },
+  {
+   "t": 94.296,
+   "hz": 593.9,
+   "midi": 74,
+   "note": "D5",
+   "cents": 19.4,
+   "db": -54.5,
+   "dur": 0.067,
+   "pan": 0.0,
+   "rise": 1.0,
+   "kind": "pure, short",
+   "strength": 0.69,
+   "group": null,
+   "faint": true
+  },
+  {
+   "t": 94.436,
+   "hz": 1172.4,
+   "midi": 86,
+   "note": "D6",
+   "cents": -3.4,
+   "db": -46.6,
+   "dur": 0.029,
+   "pan": 0.64,
+   "rise": 1.21,
+   "kind": "pure, short",
+   "strength": 0.6,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 95.384,
+   "hz": 2732.1,
+   "midi": 101,
+   "note": "F7",
+   "cents": -38.7,
+   "db": -53.8,
+   "dur": 0.004,
+   "pan": -0.55,
+   "rise": 1.09,
+   "kind": "pure, short",
+   "strength": 0.21,
+   "group": null,
+   "faint": true
+  },
+  {
+   "t": 95.856,
+   "hz": 4048.6,
+   "midi": 107,
+   "note": "B7",
+   "cents": 42.2,
+   "db": -55.0,
+   "dur": 0.004,
+   "pan": 0.88,
+   "rise": 1.06,
+   "kind": "pure, short",
+   "strength": 0.26,
+   "group": null,
+   "faint": true
+  },
+  {
+   "t": 95.972,
+   "hz": 4457.6,
+   "midi": 109,
+   "note": "C#8",
+   "cents": 8.8,
+   "db": -42.2,
+   "dur": 0.006,
+   "pan": 0.25,
+   "rise": 1.19,
+   "kind": "pure, short",
+   "strength": 0.45,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 96.015,
+   "hz": 2167.8,
+   "midi": 97,
+   "note": "C#7",
+   "cents": -39.2,
+   "db": -51.3,
+   "dur": 0.007,
+   "pan": -0.02,
+   "rise": 1.09,
+   "kind": "pure, short",
+   "strength": 0.28,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 96.411,
+   "hz": 3552.3,
+   "midi": 105,
+   "note": "A7",
+   "cents": 15.8,
+   "db": -38.7,
+   "dur": 0.008,
+   "pan": 0.92,
+   "rise": 1.25,
+   "kind": "pure, short",
+   "strength": 0.5,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 96.52,
+   "hz": 2761.8,
+   "midi": 101,
+   "note": "F7",
+   "cents": -19.9,
+   "db": -42.2,
+   "dur": 0.009,
+   "pan": 0.4,
+   "rise": 1.21,
+   "kind": "pure, short",
+   "strength": 0.42,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 97.986,
+   "hz": 3110.1,
+   "midi": 103,
+   "note": "G7",
+   "cents": -14.4,
+   "db": -39.6,
+   "dur": 0.009,
+   "pan": -0.9,
+   "rise": 1.25,
+   "kind": "pure, short",
+   "strength": 0.51,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 98.142,
+   "hz": 659.1,
+   "midi": 76,
+   "note": "E5",
+   "cents": -0.5,
+   "db": -13.2,
+   "dur": 0.131,
+   "pan": -0.0,
+   "rise": 1.13,
+   "kind": "pure, short",
+   "strength": 0.7,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 98.447,
+   "hz": 2244.0,
+   "midi": 97,
+   "note": "C#7",
+   "cents": 20.6,
+   "db": -48.6,
+   "dur": 0.009,
+   "pan": -0.49,
+   "rise": 1.16,
+   "kind": "pure, short",
+   "strength": 0.34,
+   "group": null,
+   "faint": false
+  },
+  {
+   "t": 98.676,
+   "hz": 1511.1,
+   "midi": 90,
+   "note": "F#6",
+   "cents": 36.1,
+   "db": -47.6,
+   "dur": 0.017,
+   "pan": -0.89,
+   "rise": 1.12,
+   "kind": "pure, short",
+   "strength": 0.46,
+   "group": null,
+   "faint": false
+  }
+ ]
+}

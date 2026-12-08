@@ -1,0 +1,10 @@
+# recordings, videos and caches live on the studio page, not here
+*.wav
+*.mp3
+*.mp4
+*.npz
+cache/
+site/
+out/
+__pycache__/
+*.pyc

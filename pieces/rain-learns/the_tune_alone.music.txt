@@ -1,0 +1,23 @@
+MUSIC: the_tune_alone
+Length 102.14 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 83 pitched sounds kept; 83 loud enough to weigh: 83 harmonic.
+Key: C major (r = 0.73), next A minor (0.7). Ambiguous: within 0.05.
+Pulse: every 0.714 s (84.0 per minute); it catches 98% of sound onsets (a random grid would catch 11%).
+
+Lines (sounds that hang together): 2 of 4+ sounds; 2 heard as melody by the rule.
+  Line 1: 65 sounds (65 harmonic), E5 to E6, right 0.3, 0:05.7 to 1:00.0. In key 100%, on the pulse 95%, median step 2 semitones (37 steps, 27 leaps).
+    MELODY.
+    0:05.7 E5  0:06.4 A5  0:07.5 B5  0:07.9 C6  0:08.6 B5  0:10.0 G5  0:10.7 E5  0:11.4 F5  0:12.2 A5  0:12.9 C6  0:13.6 D6  0:14.3 E6  0:15.7 D6  0:16.4 C6  0:17.1 G5  0:17.9 C6  0:18.6 E6  0:20.0 D6  0:20.7 C6  0:21.4 B5  0:22.9 C6  0:23.6 A5  0:24.3 E6  0:25.7 D6  0:26.4 C6  0:27.1 A5  0:27.9 C6  0:28.6 D6  0:29.3 E6  0:30.0 D6  0:30.7 B5  0:31.4 C6  0:34.3 E5  0:35.0 A5  0:36.1 B5  0:36.4 C6  0:37.1 B5  0:38.6 G5  0:39.3 E5  0:40.0 F5 ...
+    crescendo 0:14.3 to 0:17.9, +6.7 dB
+    crescendo 0:42.9 to 0:46.4, +6.7 dB
+    returns (exact): 18 notes at 0:17.1-0:31.4 come back at 0:45.7-1:00.0: G5 C6 E6 D6 C6 B5 C6 A5 E6 D6 C6 A5 C6 D6 E6 D6 B5 C6
+    returns (exact): 14 notes at 0:05.7-0:16.4 come back at 0:34.3-0:44.3: E5 A5 B5 C6 B5 G5 E5 F5 A5 C6 D6 E6 D6 C6
+  Line 2: 18 sounds (18 harmonic), G5 to E6, right 0.3, 1:14.3 to 1:28.6. In key 100%, on the pulse 100%, median step 2 semitones (10 steps, 7 leaps).
+    MELODY.
+    1:14.3 G5  1:15.0 C6  1:15.7 E6  1:17.1 D6  1:17.9 C6  1:18.6 B5  1:20.0 C6  1:20.7 A5  1:21.4 E6  1:22.9 D6  1:23.6 C6  1:24.3 A5  1:25.0 C6  1:25.7 D6  1:26.4 E6  1:27.1 D6  1:27.9 B5  1:28.6 C6
+    crescendo 1:14.3 to 1:28.6, +10.7 dB
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

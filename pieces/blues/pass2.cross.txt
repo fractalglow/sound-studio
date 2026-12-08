@@ -1,0 +1,13 @@
+Call and Response, pass 2: the voice against the guitar
+home key, for the colours: A major, declared by the composer (the ear found G major)
+Offsets are to the nearest half second: the ear hears in moments of 0.5 s.
+
+Where the cross-map is brightest, stretch by stretch: the offset of the guitar after the voice (negative: the guitar ahead).
+stretch                                              peak offset  affinity  on the diagonal
+I. the guitar answers two bars behind                     +7.5 s      0.75             0.04
+II. one bar behind                                        +3.5 s      0.72             0.04
+III. two beats behind: a canon                            +2.0 s      0.66             0.12
+IV. together: they meet                                   +0.0 s      0.87             0.87
+V. the guitar two beats ahead: the voice follows          -2.0 s      0.75             0.26
+VI. the guitar a bar ahead; the last line together        -3.5 s      0.60             0.48
+home                                                      +0.0 s      0.58             0.58

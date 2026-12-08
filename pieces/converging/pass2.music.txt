@@ -1,0 +1,28 @@
+MUSIC: Converging, pass 2
+Length 110.91 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 175 pitched sounds kept; 172 loud enough to weigh: 91 harmonic, 56 pure, short, 17 struck, 8 pure, long; 3 more too faint to weigh (40 dB under the loudest).
+Key: G major (r = 0.95), next E minor (0.61).
+Pulse: every 0.454 s (132.0 per minute); it catches 95% of sound onsets (a random grid would catch 18%).
+
+Lines (sounds that hang together): 9 of 4+ sounds; 2 heard as melody by the rule.
+  Texture: 6 lines of short pure (drop-like) sounds, 39 sounds in all, 51% in key, median steps 8.0, 8.0, 3.0, 11.0, 4.0, 0.0 semitones; none heard as melody.
+  Line 1: 50 sounds (50 harmonic), D4 to D5, centre, 0:37.3 to 1:43.6. In key 100%, on the pulse 14%, median step 2 semitones (27 steps, 13 leaps).
+    MELODY.
+    0:37.3 B4  0:40.0 C5  0:40.9 B4  0:41.8 A4  0:43.6 B4  0:44.5 A4  0:46.4 F#4  0:49.1 G4  0:50.9 G4  0:51.8 B4  0:52.7 D5  0:54.5 C5  0:55.5 B4  0:56.4 A4  0:58.2 B4  0:59.1 A4  1:00.0 G4  1:00.9 E4  1:01.8 D4  1:03.6 G4  1:05.5 G4  1:06.4 B4  1:07.3 D5  1:09.1 C5  1:10.0 B4  1:10.9 A4  1:12.7 B4  1:13.6 A4  1:14.5 G4  1:15.5 E4  1:16.4 D4  1:18.2 G4  1:20.0 G4  1:20.9 B4  1:21.8 D5  1:23.6 C5  1:24.5 B4  1:25.5 A4  1:27.3 B4  1:28.2 A4 ...
+    crescendo 0:50.9 to 0:54.5, +7.7 dB
+    diminuendo 1:00.0 to 1:03.6, -7.4 dB
+    crescendo 1:06.4 to 1:20.9, +6.0 dB
+    diminuendo 1:30.0 to 1:36.4, -17.9 dB
+    returns (exact): 14 notes at 0:49.1-1:05.5 come back at 1:18.2-1:34.5: G4 G4 B4 D5 C5 B4 A4 B4 A4 G4 E4 D4 G4 G4
+    returns (exact): 5 notes at 0:40.0-0:44.5 come back at 1:09.1-1:13.6: C5 B4 A4 B4 A4
+  Line 2: 33 sounds (33 harmonic), D4 to E5, centre, 0:07.3 to 0:47.3. In key 100%, on the pulse 91%, median step 2 semitones (19 steps, 11 leaps).
+    MELODY.
+    0:07.3 G4  0:08.2 B4  0:09.1 D5  0:10.9 C5  0:11.8 B4  0:12.7 A4  0:14.6 B4  0:15.5 A4  0:16.4 G4  0:17.3 E4  0:18.2 D4  0:20.0 G4  0:21.8 G4  0:22.7 A4  0:23.6 D5  0:25.4 E5  0:26.4 D5  0:27.3 C5  0:29.1 B4  0:30.0 C5  0:30.9 A4  0:31.8 F#4  0:32.7 G4  0:36.4 G4  0:37.3 B4  0:38.2 D5  0:40.0 E5  0:40.9 D5  0:43.6 B4  0:44.5 A4  0:45.5 G4  0:46.4 E4  0:47.3 D4
+    returns (exact): 5 notes at 0:14.6-0:18.2 come back at 0:43.6-0:47.3: B4 A4 G4 E4 D4
+  Line 3: 5 sounds (5 struck), G2 to G2, centre, 0:00.1 to 0:14.6. In key 100%, on the pulse 100%, regular every 3.635 s, median step 0 semitones (0 steps, 0 leaps).
+    Not melody: only 1 pitch class(es) carry 8%+; 100% in key, no more than chance (58%) would give for 5 sounds (p = 0.07).
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

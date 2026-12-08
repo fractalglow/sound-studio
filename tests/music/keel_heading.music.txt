@@ -1,0 +1,13 @@
+MUSIC: Keel: The Heading Song
+Length 63.0 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 48 pitched sounds kept; 48 loud enough to weigh: 37 pure, short, 10 harmonic, 1 struck.
+Key: A minor (r = 0.87), next C major (0.68).
+Pulse: every 0.287 s (208.9 per minute); it catches 56% of sound onsets (a random grid would catch 28%). Weak.
+
+Lines (sounds that hang together): 2 of 4+ sounds; 0 heard as melody by the rule.
+  Texture: 2 lines of short pure (drop-like) sounds, 32 sounds in all, 87% in key, median steps 1.0, 0.5 semitones; none heard as melody.
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

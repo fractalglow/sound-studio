@@ -1,0 +1,142 @@
+{
+ "folds": [
+  {
+   "a": [
+    32.5,
+    54.5
+   ],
+   "b": [
+    39.0,
+    61.0
+   ],
+   "lag_s": 6.5,
+   "affinity": 0.87,
+   "len": 39
+  },
+  {
+   "a": [
+    40.0,
+    45.5
+   ],
+   "b": [
+    86.5,
+    92.0
+   ],
+   "lag_s": 46.5,
+   "affinity": 0.81,
+   "len": 6
+  },
+  {
+   "a": [
+    46.5,
+    52.5
+   ],
+   "b": [
+    86.5,
+    92.5
+   ],
+   "lag_s": 40.0,
+   "affinity": 0.94,
+   "len": 7
+  }
+ ],
+ "mirror_folds": [],
+ "uniform": 0.23156324582338902,
+ "direction": [
+  {
+   "kind": "outbound",
+   "from_s": 7.0,
+   "to_s": 9.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 11.5,
+   "to_s": 14.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 14.0,
+   "to_s": 16.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 18.0,
+   "to_s": 20.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 20.5,
+   "to_s": 23.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 25.5,
+   "to_s": 27.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 29.5,
+   "to_s": 32.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 35.0,
+   "to_s": 38.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 38.0,
+   "to_s": 40.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 44.5,
+   "to_s": 46.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 48.5,
+   "to_s": 51.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 51.0,
+   "to_s": 53.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 55.0,
+   "to_s": 57.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 58.0,
+   "to_s": 60.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 67.0,
+   "to_s": 69.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 74.5,
+   "to_s": 78.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 81.0,
+   "to_s": 84.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 88.5,
+   "to_s": 92.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 92.0,
+   "to_s": 94.5
+  }
+ ]
+}

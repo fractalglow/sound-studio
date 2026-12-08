@@ -1,0 +1,19 @@
+RAYS: Sing Us the Song, pass 1
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 274 sounds (272 pure, short, 2 struck), G#4 to F#7, 92% in key, median step 0. MELODY.
+  0:00.6 A4  0:00.6 D5  0:02.4 A6  0:04.2 D#5  0:05.1 F5  0:06.5 G#5  0:07.9 F#5  0:08.8 A6  0:12.4 F#5  0:16.1 A4  0:18.8 A4  0:19.7 C#6  0:26.0 D6  0:29.4 C#5  0:50.2 D5  0:50.5 D5 ...
+From below: 7 sounds (4 struck, 3 harmonic), A1 to E3, 71% in key, median step 5.5. Not melody: 71% in key, no more than chance would give (p = 0.38); median step 5.5 semitones.
+  0:00.6 D#3  0:26.1 E3  0:29.6 B2  0:37.0 B2  1:25.2 B1  2:07.8 F2  2:21.8 A1
+From the left: 93 sounds (90 pure, short, 2 harmonic, 1 pure, long), E4 to F#5, 92% in key, median step 0. MELODY.
+  0:00.6 A4  0:00.6 D5  0:02.4 A4  0:04.2 D#5  0:07.9 F#5  0:08.8 A4  0:11.4 A4  0:13.3 E4  0:16.1 A4  0:18.8 A4  0:29.4 C#5  0:50.5 D5  0:50.7 D5  0:51.0 D5  0:51.2 D5  0:51.5 D5 ...
+From the right: 101 sounds (96 pure, short, 5 harmonic), D4 to A5, 97% in key, median step 0. MELODY.
+  0:00.6 A4  0:00.6 D5  0:02.4 A4  0:04.2 D#5  0:07.9 F#5  0:08.7 A5  0:08.8 A4  0:11.4 A4  0:12.4 F#4  0:22.4 D5  0:26.1 D5  0:29.4 C#5  0:50.2 D5  0:50.5 D5  0:50.7 D5  0:51.0 D5 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 20%
+  from above / from the right: 15%
+  from below / from the left: 0%
+  from below / from the right: 0%
+  from the left / from the right: 52%

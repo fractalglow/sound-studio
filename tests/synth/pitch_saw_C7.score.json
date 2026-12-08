@@ -1,0 +1,1 @@
+{"title": "pitch_saw_C7", "length": 3, "events": [{"t": 0.05, "src": "synth", "patch": "saw", "note": "C7", "len": 2}], "gain_db": 0, "patches": {"saw": {"osc": [{"wave": "saw"}], "amp": {"a": 0.01, "d": 1, "s": 1, "r": 0.5}}}}

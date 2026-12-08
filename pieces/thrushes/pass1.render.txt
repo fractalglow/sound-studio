@@ -1,0 +1,3 @@
+rendered 286.03 s: 0 string plucks, 0 stones, 0 drops, 0 raindrops, 79 bird songs
+rendered 286.03 s: 0 string plucks, 0 stones, 0 drops, 0 raindrops, 70 bird songs
+in the forest, heard from [0,0,1.6]: a source at 18.5 m (1234 paths), a source at 37.7 m (1233 paths)

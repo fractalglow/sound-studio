@@ -1,0 +1,19 @@
+MUSIC: x
+Length 20.55 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 60 pitched sounds kept; 60 loud enough to weigh: 39 harmonic, 19 pure, short, 2 pure, long.
+Key: C major (r = 0.93), next A minor (0.57).
+Pulse: every 0.395 s (151.7 per minute); it catches 100% of sound onsets (a random grid would catch 20%).
+
+Lines (sounds that hang together): 5 of 4+ sounds; 1 heard as melody by the rule.
+  Texture: 4 lines of short pure (drop-like) sounds, 17 sounds in all, 82% in key, median steps 0.5, 0.0, 0.0, 0.0 semitones; none heard as melody.
+  Line 1: 20 sounds (20 harmonic), F5 to G6, right 0.3, 0:00.4 to 0:17.8. In key 90%, on the pulse 100%, median step 2 semitones (10 steps, 7 leaps).
+    MELODY. 40% of its notes are tones of the chord beneath.
+    0:00.4 F5  0:01.2 G5  0:01.6 A5  0:02.0 A#5  0:02.8 C6  0:04.3 E6  0:04.8 F6  0:05.1 E6  0:07.5 G6  0:08.3 G6  0:09.1 F6  0:11.5 F6  0:13.0 A5  0:13.8 C6  0:14.2 A#5  0:14.6 A5  0:15.4 C6  0:16.2 A5  0:17.0 F5  0:17.8 G5
+
+Chords: 6 named: 0:00.4 C  0:03.6 F  0:06.7 C  0:09.9 Gm  0:13.0 C  0:16.2 C
+
+Roles (relational constitution: the same pitch made different things by what sounds with it):
+  F: outside the chord of C (0:00.4); root of F (0:04.8); outside the chord of Gm (0:11.5)
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

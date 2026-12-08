@@ -1,0 +1,130 @@
+[
+ {
+  "test": "pitch, melody key G4",
+  "want": "0 \u00b1 3",
+  "got": 0.27,
+  "unit": "cents",
+  "ok": true,
+  "note": "bowed pitch moves a little with wheel speed"
+ },
+ {
+  "test": "pitch, melody key A4",
+  "want": "0 \u00b1 3",
+  "got": 0.0,
+  "unit": "cents",
+  "ok": true,
+  "note": "bowed pitch moves a little with wheel speed"
+ },
+ {
+  "test": "pitch, melody key B4",
+  "want": "0 \u00b1 3",
+  "got": -5.49,
+  "unit": "cents",
+  "ok": false,
+  "note": "bowed pitch moves a little with wheel speed"
+ },
+ {
+  "test": "pitch, melody key C5",
+  "want": "0 \u00b1 3",
+  "got": -0.76,
+  "unit": "cents",
+  "ok": true,
+  "note": "bowed pitch moves a little with wheel speed"
+ },
+ {
+  "test": "pitch, melody key D5",
+  "want": "0 \u00b1 3",
+  "got": -0.63,
+  "unit": "cents",
+  "ok": true,
+  "note": "bowed pitch moves a little with wheel speed"
+ },
+ {
+  "test": "pitch, melody key E5",
+  "want": "0 \u00b1 3",
+  "got": -1.02,
+  "unit": "cents",
+  "ok": true,
+  "note": "bowed pitch moves a little with wheel speed"
+ },
+ {
+  "test": "pitch, melody key G5",
+  "want": "0 \u00b1 3",
+  "got": 0.27,
+  "unit": "cents",
+  "ok": true,
+  "note": "bowed pitch moves a little with wheel speed"
+ },
+ {
+  "test": "pitch, drone gros (G2)",
+  "want": "0 \u00b1 3",
+  "got": -0.85,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, drone petit (C3)",
+  "want": "0 \u00b1 3",
+  "got": -0.76,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, drone mouche (G3)",
+  "want": "0 \u00b1 3",
+  "got": -0.11,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, drone trompette (C4)",
+  "want": "0 \u00b1 3",
+  "got": -0.2,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "bow position: harmonic 9 below the mean of harmonics 8 and 10",
+  "want": "at most -10",
+  "got": -21.3,
+  "unit": "dB",
+  "ok": true,
+  "note": "the wheel at 0.11 of the string: harmonics near multiples of 1/0.11 vanish"
+ },
+ {
+  "test": "wheel speed: 1.5 times faster",
+  "want": "3.5218251811136247 \u00b1 1.5",
+  "got": 2.89,
+  "unit": "dB louder",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "sustain: level spread while cranking steadily",
+  "want": "at most 1.5",
+  "got": 2.14,
+  "unit": "dB",
+  "ok": false,
+  "note": ""
+ },
+ {
+  "test": "chien: high band (1.8-5 kHz) steady without coups",
+  "want": "at most 3",
+  "got": 0.86,
+  "unit": "dB spread",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "chien: the high band rises at every coup (smallest rise)",
+  "want": "at least 6",
+  "got": 2.1,
+  "unit": "dB",
+  "ok": false,
+  "note": "the buzz"
+ }
+]

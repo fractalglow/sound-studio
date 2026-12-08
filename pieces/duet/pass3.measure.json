@@ -1,0 +1,13 @@
+{
+ "flute over cello, 4. together": {
+  "median_db": 4.7,
+  "min": -3.9,
+  "max": 9.5
+ },
+ "flute over cello, against each other, then home": {
+  "median_db": 2.4,
+  "min": -2.1,
+  "max": 7.3
+ },
+ "the ending: flute D5 against 8 x the cello D2, cents": 9.67
+}

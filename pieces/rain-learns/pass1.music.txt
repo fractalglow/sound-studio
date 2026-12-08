@@ -1,0 +1,47 @@
+MUSIC: Rain Learns the Tune, pass 1
+Length 102.14 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 373 pitched sounds kept; 347 loud enough to weigh: 213 harmonic, 55 struck, 44 pure, long, 35 pure, short; 26 more too faint to weigh (40 dB under the loudest).
+Key: E minor (r = 0.77), next G major (0.75). Ambiguous: within 0.05.
+Pulse: every 0.714 s (84.0 per minute); it catches 67% of sound onsets (a random grid would catch 11%).
+
+Lines (sounds that hang together): 17 of 4+ sounds; 5 heard as melody by the rule.
+  Texture: 4 lines of short pure (drop-like) sounds, 31 sounds in all, 74% in key, median steps 5.0, 8.0, 8.0, 6.0 semitones; none heard as melody.
+  Line 1: 35 sounds (35 harmonic), B2 to D5, left 0.15, 0:31.4 to 1:28.6. In key 89%, on the pulse 54%, median step 3 semitones (9 steps, 18 leaps).
+    MELODY. 92% of its notes are tones of the chord beneath.
+    0:31.4 C4  0:32.5 E4  0:33.9 E4  0:38.2 E4  0:38.6 G4  0:39.3 E4  0:40.7 A4  0:42.1 D5  0:43.9 D5  0:44.3 C5  0:45.0 B4  0:45.4 A#4  0:45.7 G4  0:46.4 C5  0:46.8 E4  0:50.0 B3  0:52.9 A3  0:57.1 G3  1:00.0 C4  1:01.1 E4  1:02.5 E4  1:02.9 F4  1:04.0 A4  1:05.4 A4  1:09.7 F4  1:11.1 F4  1:13.9 E4  1:14.3 G3  1:15.4 E4  1:18.6 B3  1:21.4 A3  1:25.7 G3  1:26.8 B2  1:28.2 B2  1:28.6 E3
+    diminuendo 1:00.0 to 1:05.4, -22.2 dB
+    crescendo 1:11.1 to 1:15.4, +13.8 dB
+    returns (exact): 4 notes at 0:46.8-0:57.1 come back at 1:15.4-1:25.7: E4 B3 A3 G3
+  Line 2: 20 sounds (20 harmonic), B2 to D5, left 0.15, 0:09.7 to 0:34.3. In key 95%, on the pulse 65%, median step 3 semitones (5 steps, 12 leaps).
+    MELODY. 80% of its notes are tones of the chord beneath.
+    0:09.7 E4  0:10.0 G4  0:10.7 E4  0:12.2 A4  0:13.6 D5  0:15.7 D5  0:16.4 C5  0:16.8 E4  0:17.1 G4  0:17.9 C5  0:18.2 E4  0:21.1 F#4  0:21.4 B3  0:24.3 A3  0:28.6 G3  0:29.7 B2  0:31.1 B2  0:31.4 E3  0:33.9 F3  0:34.3 A3
+    diminuendo 0:17.1 to 0:21.1, -17.1 dB
+    diminuendo 0:28.6 to 0:33.9, -10.9 dB
+  Line 3: 17 sounds (17 harmonic), C4 to G5, left 0.15, 1:15.0 to 1:31.1. In key 88%, on the pulse 53%, median step 4 semitones (2 steps, 12 leaps).
+    MELODY. 57% of its notes are tones of the chord beneath.
+    1:15.0 C5  1:15.7 E5  1:17.9 C5  1:18.6 D5  1:19.7 G5  1:21.1 C#5  1:22.5 C#5  1:23.9 D#5  1:25.0 C5  1:26.4 E5  1:26.8 G5  1:27.2 D5  1:27.9 B4  1:28.2 G4  1:28.6 C4  1:29.7 E4  1:31.1 E4
+    diminuendo 1:17.9 to 1:21.1, -23.9 dB
+    crescendo 1:22.5 to 1:26.4, +32.0 dB
+  Line 4: 16 sounds (16 harmonic), A4 to G5, left 0.15, 0:29.3 to 0:53.9. In key 100%, on the pulse 50%, median step 3 semitones (4 steps, 9 leaps).
+    MELODY. 43% of its notes are tones of the chord beneath.
+    0:29.3 E5  0:30.0 D5  0:30.7 B4  0:33.9 C5  0:35.0 A4  0:36.1 B4  0:38.2 D5  0:41.4 G5  0:43.9 D5  0:46.8 B4  0:47.1 E5  0:48.2 C5  0:49.3 C5  0:50.0 D5  0:51.1 G5  0:53.9 G5
+    diminuendo 0:29.3 to 0:33.9, -10.4 dB
+    diminuendo 0:35.0 to 0:43.9, -13.4 dB
+    diminuendo 0:49.3 to 0:53.9, -19.7 dB
+  Line 5: 8 sounds (8 harmonic), B4 to G5, left 0.15, 0:57.9 to 1:08.2. In key 100%, on the pulse 38%, median step 2 semitones (3 steps, 2 leaps).
+    MELODY. 50% of its notes are tones of the chord beneath.
+    0:57.9 E5  0:58.6 D5  0:59.3 B4  1:02.5 C5  1:04.0 D5  1:05.4 D5  1:06.8 G5  1:08.2 G5
+    diminuendo 0:58.6 to 1:08.2, -26.7 dB
+  Line 6: 7 sounds (7 harmonic), B4 to G5, left 0.15, 0:16.8 to 0:31.1. In key 100%, on the pulse 14%, median step 0 semitones (0 steps, 2 leaps).
+    Not melody: 100% in key, no more than chance (67%) would give for 7 sounds (p = 0.06).
+  Line 7: 5 sounds (5 harmonic), A4 to D5, right 0.24, 0:06.4 to 0:11.1. In key 100%, on the pulse 40%, median step 1.5 semitones (3 steps, 0 leaps).
+    Not melody: 100% in key, no more than chance (67%) would give for 5 sounds (p = 0.13).
+  Line 8: 10 sounds (10 struck), D4 to F4, left 0.15, 0:15.4 to 0:33.9. In key 90%, on the pulse 0%, median step 1 semitones (4 steps, 1 leaps).
+    Not melody: 90% in key, no more than chance (67%) would give for 10 sounds (p = 0.10).
+
+Chords: 17 named, 5 unnamed: 0:05.7 Am  0:08.6 Em  0:11.4 F  0:20.0 G  0:22.9 Am  0:28.6 G  0:37.1 Em  0:40.0 F  0:48.6 G  0:51.4 Am  0:57.1 G  1:05.7 Am  1:11.4 E  1:16.8 C7/G  1:17.2 G  1:20.0 Am  1:25.7 G
+  chords: crescendo 1:16.8 to 1:22.9, +7.8 dB
+  returns: 5 chords at 0:08.6-0:28.6 come back at 0:37.1-0:57.1: Em F G Am G
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

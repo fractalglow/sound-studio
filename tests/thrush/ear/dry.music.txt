@@ -1,0 +1,13 @@
+MUSIC: thrush model, dry
+Length 60.46 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 571 pitched sounds kept; 304 loud enough to weigh: 304 pure, short; 267 more too faint to weigh (40 dB under the loudest).
+Key: D minor (r = 0.52), next D major (0.43). Weak: below 0.7, treat as no clear key.
+Pulse: none (no grid catches clearly more onsets than chance).
+
+Lines (sounds that hang together): 8 of 4+ sounds; 0 heard as melody by the rule.
+  Texture: 8 lines of short pure (drop-like) sounds, 303 sounds in all, 58% in key, median steps 3.0, 3.0, 3.0, 3.0, 3.0, 3.0... semitones; none heard as melody.
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

@@ -1,0 +1,130 @@
+[
+ {
+  "test": "pitch of the first partial, A1",
+  "want": "0 \u00b1 1.5",
+  "got": -0.1586,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch of the first partial, C2",
+  "want": "0 \u00b1 1.5",
+  "got": -0.1388,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch of the first partial, C4",
+  "want": "0 \u00b1 1.5",
+  "got": 0.003095,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch of the first partial, C6",
+  "want": "0 \u00b1 1.5",
+  "got": 0.07162,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch of the first partial, C7",
+  "want": "0 \u00b1 1.5",
+  "got": 0.1839,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "inharmonicity B from 16 partials of C2",
+  "want": "0.0002 \u00b1 3e-05",
+  "got": 0.0002,
+  "unit": "",
+  "ok": true,
+  "note": "the ear finds the partials without being told B"
+ },
+ {
+  "test": "inharmonicity B from 12 partials of C4",
+  "want": "0.001061 \u00b1 0.000159",
+  "got": 0.001057,
+  "unit": "",
+  "ok": true,
+  "note": "the ear finds the partials without being told B"
+ },
+ {
+  "test": "inharmonicity B from 4 partials of C6",
+  "want": "0.005632 \u00b1 0.000845",
+  "got": 0.005597,
+  "unit": "",
+  "ok": true,
+  "note": "the ear finds the partials without being told B"
+ },
+ {
+  "test": "striking point: partial levels 4-13 of C2 follow |sin(n pi alpha)|",
+  "want": "at least 0.7",
+  "got": 0.2612,
+  "unit": "correlation",
+  "ok": false,
+  "note": "alpha = 0.117, so partials 8 and 9 nearly vanish"
+ },
+ {
+  "test": "double decay, C4 three strings: early decay rate over late (first partial)",
+  "want": "at least 2",
+  "got": 7.824,
+  "unit": "times",
+  "ok": true,
+  "note": "the prompt sound, then the aftersound"
+ },
+ {
+  "test": "one string alone: early over late decay rate",
+  "want": "at most 1.3",
+  "got": 0.9997,
+  "unit": "times",
+  "ok": true,
+  "note": "no unison, no double decay"
+ },
+ {
+  "test": "pp (hammer 0.66 m/s) to ff (4.4 m/s): level",
+  "want": "at least 15",
+  "got": 18.4,
+  "unit": "dB louder",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pp to ff: spectral centre (power, below 10 kHz)",
+  "want": "at least 1.25",
+  "got": 1.224,
+  "unit": "times higher",
+  "ok": false,
+  "note": "felt hardens as it is squeezed"
+ },
+ {
+  "test": "damper: key let go, level 0.3 s later",
+  "want": "at least 30",
+  "got": 209.0,
+  "unit": "dB down",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pedal down: key let go, level 0.3 s later",
+  "want": "at most 6",
+  "got": 5.478,
+  "unit": "dB down",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "C7 has no damper: key let go at 0.3 s, level 0.3 s later",
+  "want": "at most 12",
+  "got": 5.465,
+  "unit": "dB down",
+  "ok": true,
+  "note": ""
+ }
+]

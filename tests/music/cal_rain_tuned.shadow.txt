@@ -1,0 +1,8 @@
+SHADOWMAP: tuned
+0:09.5 in 19 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 7% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds: none (no stretch of 3 s returns with affinity >= 0.75 standing 0.15 above its surroundings).
+Most compressed time (resembles most of the rest): 0:04.0-0:04.5
+Most open time (resembles least): 0:02.5-0:03.0
+Direction, relative to A minor's tonic triad: outbound 0:00.0-0:02.5; inbound 0:03.0-0:05.0; inbound 0:06.5-0:08.5

@@ -1,0 +1,2 @@
+rendered 50 s: 0 string plucks, 0 stones, 0 drops, 50 raindrops, 13 synth notes
+turned down x1.00 to avoid clipping (raw peak 0.89)

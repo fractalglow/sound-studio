@@ -1,0 +1,8 @@
+SHADOWMAP: p3_folded
+0:17.6 in 36 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 15% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds: none (no stretch of 3 s returns with affinity >= 0.75 standing 0.15 above its surroundings).
+Most compressed time (resembles most of the rest): 0:00.5-0:01.0, 0:04.5-0:05.0, 0:06.0-0:06.5
+Most open time (resembles least): 0:14.5-0:15.5, 0:16.0-0:16.5
+Direction, relative to A minor's tonic triad: inbound 0:08.0-0:10.0; inbound 0:14.5-0:16.5

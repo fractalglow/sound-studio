@@ -1,0 +1,37 @@
+MUSIC: Held, pass 2
+Length 50.0 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 430 pitched sounds kept; 354 loud enough to weigh: 337 pure, short, 7 harmonic, 7 pure, long, 3 struck; 76 more too faint to weigh (40 dB under the loudest).
+Key: D major (r = 0.75), next D minor (0.69).
+Pulse: none (no grid catches clearly more onsets than chance).
+
+Lines (sounds that hang together): 12 of 4+ sounds; 5 heard as melody by the rule.
+  Texture: 7 lines of short pure (drop-like) sounds, 63 sounds in all, 94% in key, median steps 0.0, 0.0, 0.0, 0.0, 0.0, 0.0... semitones; none heard as melody.
+  Line 1: 70 sounds (70 pure, short), C#5 to D#7, centre, 0:08.2 to 0:31.3. In key 96%, on the pulse 0%, median step 0 semitones (3 steps, 26 leaps).
+    MELODY.
+    0:08.2 C#5  0:08.3 C#5  0:08.4 C#5  0:09.0 C#5  0:09.1 C#5  0:09.4 C#5  0:10.2 C#5  0:12.1 D6  0:12.2 A6  0:12.2 A6  0:12.3 D6  0:12.4 D6  0:12.6 D6  0:12.8 D6  0:13.0 D6  0:13.5 D6  0:13.8 D6  0:14.1 C#5  0:14.2 D6  0:14.4 D5  0:14.6 D5  0:14.7 C#6  0:14.8 D6  0:14.9 D5  0:15.1 D#5  0:15.2 D6  0:15.3 D6  0:15.4 D5  0:15.7 D5  0:15.9 D5  0:16.5 D5  0:16.9 D5  0:17.2 D5  0:17.5 D5  0:17.9 D5  0:18.6 D6  0:19.0 D6  0:19.1 D5  0:19.5 D5  0:19.9 D5 ...
+    diminuendo 0:08.3 to 0:12.2, -17.3 dB
+    diminuendo 0:15.9 to 0:19.0, -10.1 dB
+    diminuendo 0:20.9 to 0:24.5, -17.3 dB
+    diminuendo 0:26.8 to 0:30.5, -18.3 dB
+  Line 2: 57 sounds (57 pure, short), D6 to F8, centre, 0:12.3 to 0:18.3. In key 89%, on the pulse 0%, median step 0 semitones (20 steps, 7 leaps).
+    MELODY.
+    0:12.3 A6  0:12.5 A6  0:12.7 A6  0:12.7 A6  0:12.8 A6  0:13.1 A6  0:14.0 C#7  0:14.1 C#7  0:14.1 D7  0:14.2 D7  0:14.3 C#7  0:14.3 C#7  0:14.4 D7  0:14.4 D7  0:14.5 D7  0:14.6 D7  0:14.6 D7  0:14.7 D7  0:14.8 D7  0:14.8 D7  0:14.9 D7  0:14.9 D7  0:15.0 C#7  0:15.1 D7  0:15.1 D7  0:15.2 D7  0:15.3 D7  0:15.3 D7  0:15.4 D7  0:15.5 C#7  0:15.5 D7  0:15.6 D7  0:15.7 C#7  0:15.8 D7  0:15.8 D7  0:15.9 D#7  0:16.0 D7  0:16.0 D7  0:16.1 D7  0:16.2 C#7 ...
+    diminuendo 0:12.3 to 0:15.8, -9.5 dB
+  Line 3: 57 sounds (57 pure, short), C#5 to D#7, centre, 0:16.4 to 0:24.8. In key 98%, on the pulse 0%, median step 0 semitones (10 steps, 16 leaps).
+    MELODY.
+    0:16.4 D7  0:16.5 C#7  0:16.6 D7  0:16.7 D7  0:16.7 D7  0:16.8 D7  0:16.9 C#7  0:17.0 C#7  0:17.1 C#7  0:17.1 D7  0:17.2 C#7  0:17.3 A6  0:17.4 D6  0:17.6 D6  0:18.0 D6  0:18.2 D7  0:18.3 D7  0:18.7 D7  0:18.7 D7  0:18.8 D7  0:18.9 D7  0:19.0 D7  0:19.2 D7  0:19.3 D7  0:19.4 D7  0:19.5 C#7  0:19.7 D7  0:19.8 D7  0:19.9 A6  0:20.0 C#7  0:20.1 D7  0:20.2 D7  0:20.4 D7  0:20.5 D7  0:20.6 A6  0:20.7 A6  0:20.8 D6  0:21.0 D6  0:21.6 D6  0:21.9 D6 ...
+    crescendo 0:18.9 to 0:22.2, +23.3 dB
+    returns (exact): 5 notes at 0:20.4-0:20.8 come back at 0:22.5-0:23.1: D7 D7 A6 A6 D6
+  Line 4: 51 sounds (51 pure, short), D6 to D8, centre, 0:18.3 to 0:25.1. In key 88%, on the pulse 0%, median step 1 semitones (9 steps, 17 leaps).
+    MELODY.
+    0:18.3 D7  0:18.4 D7  0:18.5 D7  0:18.6 D7  0:18.6 D7  0:18.7 A6  0:18.9 A6  0:19.0 D7  0:19.1 D7  0:19.2 A6  0:19.4 D6  0:19.8 A6  0:19.8 D6  0:20.1 D6  0:20.2 A6  0:20.3 D6  0:20.5 D6  0:20.6 D7  0:20.7 D7  0:20.9 D7  0:21.0 D7  0:21.1 C#7  0:21.2 D7  0:21.4 C#7  0:21.5 D7  0:21.7 C#7  0:21.8 C#7  0:21.9 D7  0:22.1 D7  0:22.2 A6  0:22.4 A6  0:22.5 D6  0:22.8 D6  0:22.9 D7  0:23.0 D7  0:23.2 D7  0:23.3 A6  0:23.4 C#7  0:23.5 D7  0:23.7 D7 ...
+    returns (exact): 6 notes at 0:20.2-0:20.9 come back at 0:22.4-0:23.2: A6 D6 D6 D7 D7 D7
+  Line 5: 29 sounds (29 pure, short), A6 to E7, centre, 0:24.2 to 0:31.2. In key 83%, on the pulse 0%, median step 1 semitones (6 steps, 12 leaps).
+    MELODY.
+    0:24.2 E7  0:24.4 D#7  0:24.5 D#7  0:24.6 D7  0:24.8 D7  0:24.9 D#7  0:25.0 D7  0:26.4 D7  0:26.5 A6  0:26.7 D7  0:26.9 A6  0:27.2 A6  0:27.6 A6  0:27.7 D7  0:28.0 A6  0:28.3 D7  0:28.4 A6  0:28.8 A6  0:29.2 A6  0:29.7 D7  0:29.7 A6  0:30.1 D7  0:30.2 A6  0:30.2 D7  0:30.3 D7  0:30.3 D#7  0:30.4 D#7  0:30.8 D7  0:31.2 D7
+    crescendo 0:24.9 to 0:28.0, +18.3 dB
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

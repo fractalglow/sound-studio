@@ -1,0 +1,37 @@
+{
+ "slug": "four",
+ "title": "Truth, Expression, Pleasure, Beauty",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-05",
+ "aim": "Every instrument in the studio, alone and in unison, in four movements built on what human ears prefer. The premise: one preference at four time scales, regularity with some play in it. Harmonicity (the waveform repeats: milliseconds); a pulse with medium syncopation (a second); a melody of steps and arches (a breath); repetition with variation and a surprise that lands well (the whole piece). At each scale the middle is preferred: neither rigid nor random. I, Truth: each instrument alone sounds one D; all of them in octaves; the harmonic chord built from the series; one rough clash that resolves; the theme sung in unison. II, Expression: the theme passed from voice to voice, each in its own manner; then cello and flute together. III, Pleasure of listening: a groove of wood, water and strings, a little off the beat; the hurdy-gurdy dancing; the theme played with; a B flat where it is not expected. IV, Beauty: everyone in unison on the theme, then in harmony, and a cadence the hall keeps.",
+ "idea": "Colin asked for a piece using all the instruments, alone and in unison, built on what is most attuned to beauty for human ears and why: the qualities human ears prefer, how they relate, the shape of their relation; Beauty, truth, expression and pleasure of listening as the movements. The research behind the premise: harmonicity predicts preference for consonance (McDermott, Lehr and Oxenham 2010); medium syncopation is the most pleasurable and makes people most want to move (Witek et al. 2014: an inverted U); pleasure depends jointly on uncertainty and surprise (Cheung et al. 2019).",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "The nine single Ds of Truth were 23 dB apart: the flute at -31.2 dB, the stone bar at -54.0, the synthesizer -48.0, the hurdy-gurdy -44.4. In Expression the voice sat about 8 dB over the other voices. The ear found no pulse anywhere. Testing the groove apart: rendered dry, the ear finds a pulse every 0.418 s, the eighth note at 72 per minute, though weakly (53% of onsets against 19% by chance); in the hall it finds none, as with the Resultant (ear 036); in the hall without the hurdy-gurdy it finds a wrong one (0.304 s). The hall blurs the groove for the ear. 3:44 long.",
+   "decided": "The quiet Ds raised (the stone struck three times, the bell twice and louder, the piano and hurdy-gurdy up); the voice softer; each voice in Expression given the whole theme; a fifth groove cycle."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "Even Ds, more time for expression.",
+   "heard": "The single Ds now within 11.4 dB (-29.4 to -40.8); the six voices of Expression within 3.8 dB (-24.4 to -28.2). But the last movement, rendered family by family: in the unison the voice sat 1.0 dB over all the other families together, and in the harmony 6.2 dB over; the hurdy-gurdy 19.8 and 34.3 dB under the rest, the water and stones 22.7 and 36.3 under. \"Everyone in unison\" was the voice with an accompaniment. 4:37 long.",
+   "decided": "In IV the voice 8 dB softer in the unison and 12 in the harmony; the hurdy-gurdy 7 dB louder in the unison, 6 in the harmony; the water louder."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "Everyone heard in the unison.",
+   "heard": "Each family against all the others together, in the unison: guitar -4.0, cello -5.2, flute -6.3, voice -7.4, piano -7.6, hurdy-gurdy -10.2, water and stones -16.2 dB (an equal share of seven would be about -7.8). In the harmony: piano -2.8, voice -5.8, flute and cello -6.0, guitar -13.5, the hurdy-gurdy a faint drone at -22.0. Keys: D major through I, II and III; IV reads A major (0.88), D major next (0.80): its harmony leans on A and its last chord holds the voice on A. The shadowmap's folds: the cello's theme in II returns 80 s later when cello and flute play it together; a stretch of II returns 135.5 s later in IV. Still no pulse in the hall.",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_groove_with_no_room.score.json",
+  "the_last_movement_everyone.score.json",
+  "the_whole_piece_with_no_room.score.json"
+ ],
+ "reading": "My reading, not a measurement. The premise held up in making the piece more than I expected: every fix was a fix of proportion, never of kind. Too quiet, too loud, buried, dominant: the middle again. The thing I can't make the ear agree with is the groove: dry, it finds the eighth note; in the hall, the stone room that gives the piece its depth also takes the beat's edges off, for the ear at least. Whether a person's body still finds it in the hall is a question only a person can answer. That one is yours, and theirs on X."
+}

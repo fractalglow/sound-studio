@@ -1,0 +1,19 @@
+SHADOWMAP: Phase and Mirror, pass 4
+4:41.7 in 564 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 9% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (4): stretches that return.
+  0:00.5-0:08.0 folds onto 0:06.5-0:14.0 (6 s later, affinity 0.96)
+  0:05.5-0:11.5 folds onto 4:20.5-4:26.5 (255 s later, affinity 0.83)
+  3:12.5-3:18.5 folds onto 3:24.5-3:30.5 (12 s later, affinity 0.85)
+  4:07.5-4:13.0 folds onto 4:19.5-4:25.0 (12 s later, affinity 0.86)
+Mirror folds (10): stretches that return reversed.
+  0:44.5-0:47.5 mirrors 3:29.0-3:32.0 (affinity 0.84)
+  1:06.5-1:10.0 mirrors 1:12.5-1:16.0 (affinity 0.86)
+  1:34.0-1:38.5 mirrors 1:40.5-1:45.0 (affinity 0.94)
+  1:41.5-1:44.5 mirrors 1:47.5-1:50.5 (affinity 0.94)
+  1:42.5-1:47.0 mirrors 2:29.5-2:34.0 (affinity 0.78)
+  2:49.5-2:53.0 mirrors 2:55.5-2:59.0 (affinity 0.89)
+Most compressed time (resembles most of the rest): 0:36.5-0:37.5, 0:46.5-0:47.5, 1:23.0-1:24.0, 1:42.5-1:48.0, 2:21.5-2:24.5, 2:38.5-2:40.5
+Most open time (resembles least): 0:06.0-0:06.5, 0:14.5-0:15.0, 0:54.0-0:56.0, 1:09.5-1:11.5, 1:12.5-1:15.5, 1:20.0-1:21.0
+Direction, relative to F# minor's tonic triad: balanced 0:00.5-0:02.5; balanced 0:04.0-0:06.0; balanced 0:08.5-0:11.0; inbound 0:11.0-0:14.0; inbound 0:17.0-0:19.5; inbound 0:25.5-0:28.0; inbound 0:35.5-0:38.0; outbound 0:38.0-0:41.0; inbound 0:41.0-0:44.0; inbound 0:51.0-0:53.5; outbound 0:53.5-0:56.0; inbound 0:56.5-0:58.5; outbound 1:05.5-1:08.0; outbound 1:08.5-1:11.0

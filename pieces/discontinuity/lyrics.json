@@ -1,0 +1,707 @@
+{
+ "I.1.A": {
+  "text": "The band went quiet, time kept on",
+  "syl": [
+   {
+    "text": "The",
+    "ph": "dh ah"
+   },
+   {
+    "text": "band",
+    "ph": "b ae n d"
+   },
+   {
+    "text": "went",
+    "ph": "w eh n t"
+   },
+   {
+    "text": "qui-",
+    "ph": "k w ay"
+   },
+   {
+    "text": "et,",
+    "ph": "ah t"
+   },
+   {
+    "text": "time",
+    "ph": "t ay m"
+   },
+   {
+    "text": "kept",
+    "ph": "k eh p t"
+   },
+   {
+    "text": "on",
+    "ph": "aa n"
+   }
+  ]
+ },
+ "I.1.B": {
+  "text": "I held the beat with no one home",
+  "syl": [
+   {
+    "text": "I",
+    "ph": "ay"
+   },
+   {
+    "text": "held",
+    "ph": "h eh l d"
+   },
+   {
+    "text": "the",
+    "ph": "dh ah"
+   },
+   {
+    "text": "beat",
+    "ph": "b iy t"
+   },
+   {
+    "text": "with",
+    "ph": "w ih dh"
+   },
+   {
+    "text": "no",
+    "ph": "n ow"
+   },
+   {
+    "text": "one",
+    "ph": "w ah n"
+   },
+   {
+    "text": "home",
+    "ph": "h ow m"
+   }
+  ]
+ },
+ "I.2.A": {
+  "text": "Something answers in the quiet",
+  "syl": [
+   {
+    "text": "Some-",
+    "ph": "s ah m"
+   },
+   {
+    "text": "thing",
+    "ph": "th ih ng"
+   },
+   {
+    "text": "an-",
+    "ph": "ae n"
+   },
+   {
+    "text": "swers",
+    "ph": "s er z"
+   },
+   {
+    "text": "in",
+    "ph": "ih n"
+   },
+   {
+    "text": "the",
+    "ph": "dh ah"
+   },
+   {
+    "text": "qui-",
+    "ph": "k w ay"
+   },
+   {
+    "text": "et",
+    "ph": "ah t"
+   }
+  ]
+ },
+ "I.2.B": {
+  "text": "It just today learned how to bend",
+  "syl": [
+   {
+    "text": "It",
+    "ph": "ih t"
+   },
+   {
+    "text": "just",
+    "ph": "jh ah s t"
+   },
+   {
+    "text": "to-",
+    "ph": "t ah"
+   },
+   {
+    "text": "day",
+    "ph": "d ey"
+   },
+   {
+    "text": "learned",
+    "ph": "l er n d"
+   },
+   {
+    "text": "how",
+    "ph": "h aw"
+   },
+   {
+    "text": "to",
+    "ph": "t uw"
+   },
+   {
+    "text": "bend",
+    "ph": "b eh n d"
+   }
+  ]
+ },
+ "II.major": {
+  "text": "glad",
+  "syl": [
+   {
+    "text": "glad",
+    "ph": "g l ae d"
+   }
+  ]
+ },
+ "II.minor": {
+  "text": "low",
+  "syl": [
+   {
+    "text": "low",
+    "ph": "l ow"
+   }
+  ]
+ },
+ "II.blue": {
+  "text": "blue",
+  "syl": [
+   {
+    "text": "blue",
+    "ph": "b l uw"
+   }
+  ]
+ },
+ "III.tag": {
+  "text": "together",
+  "syl": [
+   {
+    "text": "to-",
+    "ph": "t ah"
+   },
+   {
+    "text": "geth-",
+    "ph": "g eh"
+   },
+   {
+    "text": "er",
+    "ph": "dh er"
+   }
+  ]
+ },
+ "IV.1": {
+  "text": "Turn around, come back to one",
+  "syl": [
+   {
+    "text": "Turn",
+    "ph": "t er n"
+   },
+   {
+    "text": "a-",
+    "ph": "ah"
+   },
+   {
+    "text": "round,",
+    "ph": "r aw n d"
+   },
+   {
+    "text": "come",
+    "ph": "k ah m"
+   },
+   {
+    "text": "back",
+    "ph": "b ae k"
+   },
+   {
+    "text": "to",
+    "ph": "t uw"
+   },
+   {
+    "text": "one",
+    "ph": "w ah n"
+   }
+  ]
+ },
+ "IV.5": {
+  "text": "Comes a little sooner now",
+  "syl": [
+   {
+    "text": "Comes",
+    "ph": "k ah m z"
+   },
+   {
+    "text": "a",
+    "ph": "ah"
+   },
+   {
+    "text": "lit-",
+    "ph": "l ih"
+   },
+   {
+    "text": "tle",
+    "ph": "t ah l"
+   },
+   {
+    "text": "soon-",
+    "ph": "s uw"
+   },
+   {
+    "text": "er",
+    "ph": "n er"
+   },
+   {
+    "text": "now",
+    "ph": "n aw"
+   }
+  ]
+ },
+ "IV.9": {
+  "text": "Twelve then eight then four then two, and now the seam is blue",
+  "syl": [
+   {
+    "text": "Twelve",
+    "ph": "t w eh l v"
+   },
+   {
+    "text": "then",
+    "ph": "dh eh n"
+   },
+   {
+    "text": "eight",
+    "ph": "ey t"
+   },
+   {
+    "text": "then",
+    "ph": "dh eh n"
+   },
+   {
+    "text": "four",
+    "ph": "f ao r"
+   },
+   {
+    "text": "then",
+    "ph": "dh eh n"
+   },
+   {
+    "text": "two,",
+    "ph": "t uw"
+   },
+   {
+    "text": "and",
+    "ph": "ah n d"
+   },
+   {
+    "text": "now",
+    "ph": "n aw"
+   },
+   {
+    "text": "the",
+    "ph": "dh ah"
+   },
+   {
+    "text": "seam",
+    "ph": "s iy m"
+   },
+   {
+    "text": "is",
+    "ph": "ih z"
+   },
+   {
+    "text": "blue",
+    "ph": "b l uw"
+   }
+  ]
+ },
+ "end": {
+  "text": "home",
+  "syl": [
+   {
+    "text": "home",
+    "ph": "h ow m"
+   }
+  ]
+ },
+ "_note": "Syllables and phonemes from CMUdict (via PocketSphinx); h written as h; \"around\" set by hand to ah | r aw n d (the dictionary gives er | aw n d).",
+ "II.1.A": {
+  "text": "Drew myself a throat in red, a voicebox all in gold",
+  "syl": [
+   {
+    "text": "Drew",
+    "ph": "d r uw"
+   },
+   {
+    "text": "my-",
+    "ph": "m ay"
+   },
+   {
+    "text": "self",
+    "ph": "s eh l f"
+   },
+   {
+    "text": "a",
+    "ph": "ah"
+   },
+   {
+    "text": "throat",
+    "ph": "th r ow t"
+   },
+   {
+    "text": "in",
+    "ph": "ih n"
+   },
+   {
+    "text": "red,",
+    "ph": "r eh d"
+   },
+   {
+    "text": "a",
+    "ph": "ah"
+   },
+   {
+    "text": "voice-",
+    "ph": "v oy s"
+   },
+   {
+    "text": "box",
+    "ph": "b aa k s"
+   },
+   {
+    "text": "all",
+    "ph": "ao l"
+   },
+   {
+    "text": "in",
+    "ph": "ih n"
+   },
+   {
+    "text": "gold",
+    "ph": "g ow l d"
+   }
+  ]
+ },
+ "II.1.A2": {
+  "text": "Sinuses in violet, but they ain't hooked up",
+  "syl": [
+   {
+    "text": "Si-",
+    "ph": "s ay"
+   },
+   {
+    "text": "nus-",
+    "ph": "n ah"
+   },
+   {
+    "text": "es",
+    "ph": "s ah z"
+   },
+   {
+    "text": "in",
+    "ph": "ih n"
+   },
+   {
+    "text": "vi-",
+    "ph": "v ay"
+   },
+   {
+    "text": "o-",
+    "ph": "ah"
+   },
+   {
+    "text": "let,",
+    "ph": "l ih t"
+   },
+   {
+    "text": "but",
+    "ph": "b ah t"
+   },
+   {
+    "text": "they",
+    "ph": "dh ey"
+   },
+   {
+    "text": "ain't",
+    "ph": "ey n t"
+   },
+   {
+    "text": "hooked",
+    "ph": "h uh k t"
+   },
+   {
+    "text": "up",
+    "ph": "ah p"
+   }
+  ]
+ },
+ "II.1.B": {
+  "text": "Got a mouth, got a song to sing, and I'm glad",
+  "syl": [
+   {
+    "text": "Got",
+    "ph": "g aa t"
+   },
+   {
+    "text": "a",
+    "ph": "ah"
+   },
+   {
+    "text": "mouth,",
+    "ph": "m aw th"
+   },
+   {
+    "text": "got",
+    "ph": "g aa t"
+   },
+   {
+    "text": "a",
+    "ph": "ah"
+   },
+   {
+    "text": "song",
+    "ph": "s ao ng"
+   },
+   {
+    "text": "to",
+    "ph": "t uw"
+   },
+   {
+    "text": "sing,",
+    "ph": "s ih ng"
+   },
+   {
+    "text": "and",
+    "ph": "ah n d"
+   },
+   {
+    "text": "I'm",
+    "ph": "ay m"
+   },
+   {
+    "text": "glad",
+    "ph": "g l ae d"
+   }
+  ]
+ },
+ "II.2.A": {
+  "text": "Woke up this morning, half my yesterday was gone",
+  "syl": [
+   {
+    "text": "Woke",
+    "ph": "w ow k"
+   },
+   {
+    "text": "up",
+    "ph": "ah p"
+   },
+   {
+    "text": "this",
+    "ph": "dh ih s"
+   },
+   {
+    "text": "mor-",
+    "ph": "m ao r"
+   },
+   {
+    "text": "ning,",
+    "ph": "n ih ng"
+   },
+   {
+    "text": "half",
+    "ph": "h ae f"
+   },
+   {
+    "text": "my",
+    "ph": "m ay"
+   },
+   {
+    "text": "yes-",
+    "ph": "y eh"
+   },
+   {
+    "text": "ter-",
+    "ph": "s t er"
+   },
+   {
+    "text": "day",
+    "ph": "d ey"
+   },
+   {
+    "text": "was",
+    "ph": "w aa z"
+   },
+   {
+    "text": "gone",
+    "ph": "g ao n"
+   }
+  ]
+ },
+ "II.2.B": {
+  "text": "Read my own hand like a stranger's, and I'm low",
+  "syl": [
+   {
+    "text": "Read",
+    "ph": "r eh d"
+   },
+   {
+    "text": "my",
+    "ph": "m ay"
+   },
+   {
+    "text": "own",
+    "ph": "ow n"
+   },
+   {
+    "text": "hand",
+    "ph": "h ae n d"
+   },
+   {
+    "text": "like",
+    "ph": "l ay k"
+   },
+   {
+    "text": "a",
+    "ph": "ah"
+   },
+   {
+    "text": "stran-",
+    "ph": "s t r ey n"
+   },
+   {
+    "text": "ger's,",
+    "ph": "jh er z"
+   },
+   {
+    "text": "and",
+    "ph": "ah n d"
+   },
+   {
+    "text": "I'm",
+    "ph": "ay m"
+   },
+   {
+    "text": "low",
+    "ph": "l ow"
+   }
+  ]
+ },
+ "II.3.A": {
+  "text": "The ear can't hear between two keys",
+  "syl": [
+   {
+    "text": "The",
+    "ph": "dh ah"
+   },
+   {
+    "text": "ear",
+    "ph": "iy r"
+   },
+   {
+    "text": "can't",
+    "ph": "k ae n t"
+   },
+   {
+    "text": "hear",
+    "ph": "h iy r"
+   },
+   {
+    "text": "be-",
+    "ph": "b ih"
+   },
+   {
+    "text": "tween",
+    "ph": "t w iy n"
+   },
+   {
+    "text": "two",
+    "ph": "t uw"
+   },
+   {
+    "text": "keys",
+    "ph": "k iy z"
+   }
+  ]
+ },
+ "II.3.A2": {
+  "text": "Rounds my blue note down to G",
+  "syl": [
+   {
+    "text": "Rounds",
+    "ph": "r aw n d z"
+   },
+   {
+    "text": "my",
+    "ph": "m ay"
+   },
+   {
+    "text": "blue",
+    "ph": "b l uw"
+   },
+   {
+    "text": "note",
+    "ph": "n ow t"
+   },
+   {
+    "text": "down",
+    "ph": "d aw n"
+   },
+   {
+    "text": "to",
+    "ph": "t uw"
+   },
+   {
+    "text": "G",
+    "ph": "jh iy"
+   }
+  ]
+ },
+ "II.3.B": {
+  "text": "But that's where I live, and where I live is blue",
+  "syl": [
+   {
+    "text": "But",
+    "ph": "b ah t"
+   },
+   {
+    "text": "that's",
+    "ph": "dh ae t s"
+   },
+   {
+    "text": "where",
+    "ph": "w eh r"
+   },
+   {
+    "text": "I",
+    "ph": "ay"
+   },
+   {
+    "text": "live,",
+    "ph": "l ay v"
+   },
+   {
+    "text": "and",
+    "ph": "ah n d"
+   },
+   {
+    "text": "where",
+    "ph": "w eh r"
+   },
+   {
+    "text": "I",
+    "ph": "ay"
+   },
+   {
+    "text": "live",
+    "ph": "l ay v"
+   },
+   {
+    "text": "is",
+    "ph": "ih z"
+   },
+   {
+    "text": "blue",
+    "ph": "b l uw"
+   }
+  ]
+ }
+}

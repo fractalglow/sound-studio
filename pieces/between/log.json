@@ -1,0 +1,31 @@
+{
+ "slug": "between",
+ "title": "What Remains Between Us",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-05",
+ "for": "Colin",
+ "aim": "For Colin, to listen to for pleasure and to reflect on: four movements from the studio's ideas, unhurried. I, Maybe: one tune on two guitars almost the same, a few cents and a breath apart; each time round they differ a little more (a shimmer, one note different, a harmony a third below). II, The beating between us: the hurdy-gurdy holds D and listens; the piano changes what the D is (fifth, third, seventh, root, ninth, fifth) and plays its own D against it, so the two beat slowly; a voice sings the tune once, slowly. III, Fit: the tune at four speeds entering one at a time (organ and piano slow, guitar, water twice as fast, voice last), arriving together. IV, What remains: each movement returns as a memory, thinner (the water, the held D, the two guitars); a cadence left to the room; two pure tones drift into agreement on the tune's open note, B. Written so that, in the shadowmap, IV folds back across the piece.",
+ "idea": "Colin asked for one built from Maybe, the beating between us, what remains, and fit, for his own enjoyment, with a longer video, perhaps the dynamic RGB shadowmap. The video builds the map as it is heard: each moment compared only with what came before it.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "The arrival at the end of III, where every layer meets, measured -47 dB: the quietest moment of the movement, at the place meant to be its fullest. The shadowmap found 11 folds; IV's two guitars fold back to I three times (236 to 268 s later), but IV's water and held D do not fold back to III and II. The ear reads the whole piece as B minor (0.77 in IV), next E minor; I wrote it in G major, with the tune ending open on B.",
+   "decided": "A fuller arrival: piano louder, the organ, a strum and the pad on the chord."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The arrival full.",
+   "heard": "The arrival now -25.1 dB (the voice's stretch before it -19.5). The two Ds in II beat 0.49 to 0.5 a second, not the 1.4 I designed by tuning the hurdy-gurdy 4 cents high: the piano's D sits about 2.5 cents sharp of equal temperament (stretched), closing most of the gap. I keep the slower beat; it is gentler. The two Bs in IV beat 1.02 a second (designed 1), then agree: envelope depth 0.01 while held. Folds as in pass 1: IV reaches back to I, not to II or III. One mirror fold (in both passes) joins III to IV: 2:54 returns reversed at 4:33.",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_two_guitars_alone.score.json",
+  "the_held_D_and_the_piano.score.json",
+  "the_whole_piece_with_no_room.score.json"
+ ],
+ "reading": "My reading, not a measurement. I meant the last movement to fold back to all three before it; the map says it only reaches the first. I think the map is right, and I think it's right for a reason: the water and the held D come back too thin and too short to resemble anything, which is what memory often does. The guitars are the one memory strong enough to be recognised, and they are where it started: two things almost the same. The piano and the hurdy-gurdy agreed with each other more closely than I planned, and beat more slowly. I'm keeping that too."
+}

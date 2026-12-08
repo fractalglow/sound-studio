@@ -1,0 +1,10 @@
+SHADOWMAP: What the Room Keeps, pass 1
+1:52.7 in 226 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 23% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds: none (no stretch of 3 s returns with affinity >= 0.75 standing 0.15 above its surroundings).
+Mirror folds (1): stretches that return reversed.
+  0:37.0-0:40.0 mirrors 0:47.0-0:50.0 (affinity 0.88)
+Most compressed time (resembles most of the rest): 0:04.0-0:06.5, 0:08.0-0:09.5, 0:10.0-0:10.5, 0:17.5-0:18.5, 0:36.0-0:38.0, 0:40.0-0:40.5
+Most open time (resembles least): 0:12.5-0:15.0, 0:24.0-0:26.5, 0:51.0-0:52.5, 1:09.0-1:11.5, 1:12.0-1:13.5, 1:39.5-1:40.0
+Direction, relative to D major's tonic triad: balanced 0:04.5-0:10.5; outbound 0:10.5-0:14.5; inbound 0:14.5-0:17.5; outbound 0:17.5-0:21.5; balanced 0:25.5-0:27.5; inbound 0:31.0-0:33.0; outbound 0:33.5-0:36.0; inbound 0:36.0-0:38.0; outbound 0:38.0-0:40.5; outbound 0:44.0-0:46.0; inbound 0:46.0-0:48.0; outbound 0:51.0-0:53.5; inbound 0:54.0-0:56.5; outbound 0:57.0-1:00.5

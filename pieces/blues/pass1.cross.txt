@@ -1,0 +1,12 @@
+Call and Response, pass 1: the voice against the guitar
+home key (from the whole piece): A minor
+
+Where the cross-map is brightest, stretch by stretch: the offset of the guitar after the voice (negative: the guitar ahead).
+stretch                                              peak offset  affinity  on the diagonal
+I. the guitar answers two bars behind                     +7.0 s      0.52             0.12
+II. one bar behind                                        +3.5 s      0.59             0.04
+III. two beats behind: a canon                            +1.5 s      0.33             0.10
+IV. together: they meet                                   +0.0 s      0.51             0.51
+V. the guitar two beats ahead: the voice follows          -2.0 s      0.53             0.18
+VI. the guitar a bar ahead; the last line together        -0.5 s      0.49             0.47
+home                                                      -1.0 s      0.58             0.58

@@ -1,0 +1,408 @@
+{
+ "from above": {
+  "sounds": 292,
+  "kinds": {
+   "struck": 1,
+   "pure, short": 291
+  },
+  "range": [
+   "D5",
+   "F#7"
+  ],
+  "in_key": 0.79,
+  "median_step": 0.0,
+  "melody": true,
+  "why_not": [],
+  "first": [
+   {
+    "t": 0.67,
+    "note": "A5",
+    "kind": "struck"
+   },
+   {
+    "t": 0.81,
+    "note": "F6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 0.906,
+    "note": "E5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 2.316,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 4.005,
+    "note": "E6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 6.502,
+    "note": "D6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 7.326,
+    "note": "E6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 8.705,
+    "note": "C#7",
+    "kind": "pure, short"
+   },
+   {
+    "t": 8.779,
+    "note": "C#7",
+    "kind": "pure, short"
+   },
+   {
+    "t": 8.879,
+    "note": "A6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 8.993,
+    "note": "C#7",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.029,
+    "note": "C#7",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.148,
+    "note": "C#7",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.202,
+    "note": "C#7",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.279,
+    "note": "C#7",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.331,
+    "note": "C#7",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.433,
+    "note": "E6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.628,
+    "note": "E6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.66,
+    "note": "C#7",
+    "kind": "pure, short"
+   },
+   {
+    "t": 10.606,
+    "note": "A6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 12.309,
+    "note": "E6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 18.701,
+    "note": "A#5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 18.898,
+    "note": "A#5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 19.09,
+    "note": "A#5",
+    "kind": "pure, short"
+   }
+  ]
+ },
+ "from below": {
+  "sounds": 4,
+  "kinds": {
+   "harmonic": 3,
+   "struck": 1
+  },
+  "range": [
+   "D2",
+   "G2"
+  ],
+  "in_key": 1.0,
+  "median_step": 2.0,
+  "melody": false,
+  "why_not": [
+   "100% in key, no more than chance would give (p = 0.12)"
+  ],
+  "first": [
+   {
+    "t": 0.67,
+    "note": "G2",
+    "kind": "harmonic"
+   },
+   {
+    "t": 10.64,
+    "note": "E2",
+    "kind": "harmonic"
+   },
+   {
+    "t": 11.19,
+    "note": "E2",
+    "kind": "struck"
+   },
+   {
+    "t": 120.56,
+    "note": "D2",
+    "kind": "harmonic"
+   }
+  ]
+ },
+ "from the left": {
+  "sounds": 21,
+  "kinds": {
+   "pure, short": 21
+  },
+  "range": [
+   "A4",
+   "G5"
+  ],
+  "in_key": 0.76,
+  "median_step": 1.0,
+  "melody": false,
+  "why_not": [
+   "76% in key, no more than chance would give (p = 0.07)"
+  ],
+  "first": [
+   {
+    "t": 0.906,
+    "note": "E5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 2.316,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 8.699,
+    "note": "A4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 8.911,
+    "note": "A4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.03,
+    "note": "A4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.105,
+    "note": "A4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.215,
+    "note": "A4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 59.04,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 70.885,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 70.949,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 70.989,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 71.1,
+    "note": "D#5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 71.221,
+    "note": "E5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 71.303,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 71.398,
+    "note": "D#5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 71.494,
+    "note": "D#5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 72.588,
+    "note": "A#4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 72.928,
+    "note": "B4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 100.113,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 120.143,
+    "note": "G5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 134.104,
+    "note": "D#5",
+    "kind": "pure, short"
+   }
+  ]
+ },
+ "from the right": {
+  "sounds": 18,
+  "kinds": {
+   "pure, short": 17,
+   "harmonic": 1
+  },
+  "range": [
+   "A4",
+   "G5"
+  ],
+  "in_key": 0.89,
+  "median_step": 0.0,
+  "melody": true,
+  "why_not": [],
+  "first": [
+   {
+    "t": 0.906,
+    "note": "E5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 2.316,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 8.699,
+    "note": "A4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 8.911,
+    "note": "A4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.03,
+    "note": "A4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.105,
+    "note": "A4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 9.215,
+    "note": "A4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 10.617,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 10.64,
+    "note": "D5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 59.04,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 70.885,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 70.949,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 70.989,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 71.082,
+    "note": "D5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 71.166,
+    "note": "D#5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 71.398,
+    "note": "D#5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 72.603,
+    "note": "A4",
+    "kind": "pure, short"
+   },
+   {
+    "t": 120.369,
+    "note": "G5",
+    "kind": "pure, short"
+   }
+  ]
+ }
+}

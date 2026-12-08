@@ -1,0 +1,2 @@
+rendered 281.67 s: 134 string plucks, 0 stones, 0 drops, 0 raindrops, 130 synth notes, 1041 piano notes
+turned down x0.93 to avoid clipping (raw peak 0.96)

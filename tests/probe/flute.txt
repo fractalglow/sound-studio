@@ -1,0 +1,6 @@
+D4   cents   -0.6  H1   -7.3 H2-H1  -4.1 H3-H1 +33.6 sub(f/2)-H1  -6.7  rms  -24.1
+G4   cents   -0.9  H1   -8.9 H2-H1  +2.6 H3-H1 +36.5 sub(f/2)-H1  +0.2  rms  -24.2
+D5   cents  +10.9  H1   -9.1 H2-H1  +0.2 H3-H1 +38.8 sub(f/2)-H1  +7.2  rms  -24.5
+A5   cents   +1.5  H1   -5.8 H2-H1  -2.1 H3-H1 +37.5 sub(f/2)-H1  +4.4  rms  -25.1
+D6   cents  -10.7  H1   -5.5 H2-H1  -0.2 H3-H1 +38.6 sub(f/2)-H1  +3.1  rms  -26.0
+A6   cents   -2.8  H1   -2.5 H2-H1  -2.0 H3-H1 +37.7 sub(f/2)-H1  +4.2  rms  -28.0

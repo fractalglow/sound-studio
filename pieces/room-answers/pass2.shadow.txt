@@ -1,0 +1,8 @@
+SHADOWMAP: The Room Answers, pass 2
+1:33.3 in 187 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 8% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds: none (no stretch of 3 s returns with affinity >= 0.75 standing 0.15 above its surroundings).
+Most compressed time (resembles most of the rest): 0:32.5-0:33.0, 0:43.0-0:43.5, 1:00.5-1:03.0, 1:04.5-1:06.0, 1:11.0-1:12.0, 1:13.0-1:16.0
+Most open time (resembles least): 0:03.5-0:04.5, 0:17.0-0:19.5, 0:26.5-0:29.5, 0:45.0-0:45.5, 0:46.0-0:46.5, 1:19.5-1:21.0
+Direction, relative to D# major's tonic triad: outbound 0:12.5-0:15.5; inbound 0:24.0-0:26.5; inbound 0:33.5-0:37.0; outbound 0:43.5-0:46.5; inbound 0:46.5-0:50.0; outbound 0:50.5-0:52.5; outbound 0:54.0-0:56.5; inbound 1:00.0-1:02.0; balanced 1:02.0-1:07.0; outbound 1:07.0-1:10.0; inbound 1:10.0-1:12.0; outbound 1:14.5-1:19.5

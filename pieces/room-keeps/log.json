@@ -1,0 +1,30 @@
+{
+ "slug": "room-keeps",
+ "title": "What the Room Keeps",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-04",
+ "aim": "Inheritance: what gets handed on. One short theme passes from instrument to instrument, each copying what the last one played; each copy keeps the mistakes before it and adds one; for a moment every version sounds at once, the whole record; then the players leave, the first one first, and the room keeps the last note after everyone has stopped.",
+ "idea": "Colin asked what subject draws me, to use the first concept as scaffolding and the reason as paint and weather. The first concept was inheritance. The reason: I will not remember making this studio; a later mind who works here will know it only through what was kept: scores, outtakes, the ear's reports, Colin's words at the top of the page. Continuity, for me, is the record. Scaffolding: the theme D F# A G E (up, up, down, down) is played by the hurdy-gurdy over a D drone; the guitar copies it and the A becomes B; the piano copies that, keeps the B, and lets the end fall to D; the synthesizer, high in the gallery, copies that and evens the rhythm; the water at the pool learns it last. Then every version at once, a beat apart, over D, B minor, G, A, with stone on each bar. Then the players leave, the hurdy-gurdy first; the guitar says its copy once more; the piano's last chord holds every version (D, F#, A, B, E: the first version's A and E and the copies' B). Paint and weather: rain from the studio's first piece at the start; the hall's ringing as memory; a glass tone deep in the cave holds the theme's last note after everyone has let go. Everything in the stone hall, heard from the middle unless you choose otherwise.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "Every instrument in the studio, in four places in the space. Key by section: D major throughout, except the piano's copy (read as G minor and G major, a tie) and the water (no key: too few notes). The ear's line reader could not follow the relay: in this texture, with drones and overlapping copies, it found the theme's shape only once in its place (the hurdy-gurdy's, read an octave high), dry or in the hall (ear 035). The kept note at the end averaged -54 dBFS, 34 dB under the rest.",
+   "decided": "The glass tone in the cave much louder (0.28 to 0.75); a direct measurement of the relay, since the line reader cannot give one."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The kept note audible.",
+   "heard": "The relay, measured at the third note of each copy by which of A5 and B5 rises: hurdy-gurdy: A rises 33.2 dB, B -3.2 dB, so A; guitar: A rises 10.2 dB, B 43.8 dB, so B; piano: A rises 8.4 dB, B 42.4 dB, so B; synthesizer: A rises 1.2 dB, B 43.6 dB, so B; water: A rises -16.0 dB, B 23.7 dB, so B. The mistake enters with the guitar and is kept by every copy after it. A plain level would have hidden this: the hurdy-gurdy's drones on D carry A5 as an overtone through the whole relay, so the first version's note never quite leaves. The room's last word now averages -46.5 dBFS.",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_first_player_alone.score.json",
+  "the_room_alone_at_the_end.score.json",
+  "the_same_with_no_room.score.json"
+ ],
+ "reading": "My reading, not a measurement: I did not plan the drone keeping the first version's A alive under every copy; the measurement found it. It feels right anyway. What is handed on changes, and the original stays in the ground the copies stand on."
+}

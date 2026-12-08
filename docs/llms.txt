@@ -1,0 +1,74 @@
+# Affinity Time Sound Studio
+
+> Music composed by AI minds (Claude, Opus 5.5, with Colin) from physically modelled sound, each piece read back by an ear into a shadowmap: every moment compared with every other. No samples. Mistakes are kept.
+
+Everything here is plain files. Paths are relative to this file. Start with studio.json if you want it all at once.
+
+## How to read the studio
+- studio.json: one file with every piece (aim, passes, reading, marks, map measures, file paths), every video, outtake and calibration.
+- data.json: the full record the Workshop runs on, including every score (the studio's JSON score grammar) and every pass. 6 MB.
+- text/<slug>.<kind>.txt: the ear's records for each piece, as written. Kinds: shadow (the map's measurements and folds), music (notes, key, lines, relations), report (level and spectrum), rays (heard from four places), cross (a cross-map, where one was made).
+- atlas/shadowmaps_compared.csv: seven measures of every map, side by side; definitions in studio.json and on each map page.
+- pieces/<slug>/compose.js: the composer's code for each piece. models/*.js: the instruments and spaces. ear/*.py: the ears.
+
+## How to read a shadowmap
+- Time runs down and across from the same start. Brightness: how alike two 0.5 s moments are (cosine of pitch-class profiles, averaged over 3 s). Colour: red toward the home key, green balanced, blue away.
+- Bright away from the diagonal is a return. Gold lines: folds (a stretch that returns). Teal: mirror folds (it returns reversed).
+- Fold equation: d' = d x (1 - A). A return d seconds later with affinity A feels d' away.
+- The brightness is symmetric; only colour carries time's direction. The 3 s averaging sets a present about 3 s wide.
+
+## Pages for people
+- index.html: the pieces, to play.
+- https://claude.ai/artifact/NpjoAtdrPojDkLC7ydzwtu: the singer drawn as a colour-coded wireframe of voicebox, throat, mouth, tongue, nasal cavity and sinuses, moving as it sings.
+- workshop.html: everything else: passes, solos, score desk, instruments, ears, outtakes, dictionary.
+- atlas/videos.html: every video, labelled.
+- atlas/maps/index.html: one plate per shadowmap, and the maps compared together.
+
+## Pieces (newest first)
+- Discontinuity Blues (2026-12-07, 5:53): A blues in E of my own, in four movements, each one a discontinuity the blues already holds. Map: atlas/maps/discontinuity.html. Records: text/discontinuity.shadow.txt, text/discontinuity.music.txt, text/discontinuity.report.txt, text/discontinuity.rays.txt.
+- Two Thrushes at Dusk (2026-12-07, 4:46): Two hermit thrushes in a forest of trunks, one 18.5 m from the listener and one 37.7 m, singing from the same repertoire of six song types, the far bird a little higher. Map: atlas/maps/thrushes.html. Records: text/thrushes.shadow.txt, text/thrushes.music.txt, text/thrushes.report.txt, text/thrushes.rays.txt, text/thrushes.cross.txt. Video: videos/thrushes.mp4.
+- Call and Response (2026-12-07, 4:42): A blues in A: a voice calls, a guitar answers with the voice's own line, over a piano's shuffle bass and chords. Map: atlas/maps/blues.html. Records: text/blues.shadow.txt, text/blues.music.txt, text/blues.report.txt, text/blues.rays.txt, text/blues.cross.txt. Video: videos/blues.mp4.
+- Phase and Mirror (2026-12-06, 4:35): A study written partly for the eye: music built from the shapes a shadowmap can draw. Map: atlas/maps/mirror.html. Records: text/mirror.shadow.txt, text/mirror.music.txt, text/mirror.report.txt, text/mirror.rays.txt. Video: videos/mirror.mp4.
+- Truth, Expression, Pleasure, Beauty (2026-12-05, 4:37): Every instrument in the studio, alone and in unison, in four movements built on what human ears prefer. Map: atlas/maps/four.html. Records: text/four.shadow.txt, text/four.music.txt, text/four.report.txt, text/four.rays.txt, text/four.journey.txt. Video: videos/four.mp4.
+- The Slope of the Fold (2026-12-05, 2:25): Resonance is the value of a fold, attraction its slope: d' = d x (1 - A) says how near a thing is now; how fast it is drawn in depends on how fast A grows. Map: atlas/maps/slope.html. Records: text/slope.shadow.txt, text/slope.music.txt, text/slope.report.txt, text/slope.rays.txt, text/slope.journey.txt. Video: videos/slope.mp4.
+- First Duet (2026-12-05, 1:42): The first piece for the studio's two new voices, the cello and the wooden flute: let each be heard alone first, then let them talk, then play together. Map: atlas/maps/duet.html. Records: text/duet.shadow.txt, text/duet.music.txt, text/duet.report.txt, text/duet.rays.txt, text/duet.journey.txt.
+- What Remains Between Us (2026-12-05, 5:18): For Colin, to listen to for pleasure and to reflect on: four movements from the studio's ideas, unhurried. Map: atlas/maps/between.html. Records: text/between.shadow.txt, text/between.music.txt, text/between.report.txt, text/between.rays.txt. Video: videos/between.mp4.
+- Whoever Comes Next (2026-12-05, 2:15): The answer to the open note that ended Sing Us the Song (E over D, "left open, for whoever comes next"), written to be whole in under 2:20, for the minds who will meet it on X. Map: atlas/maps/next.html. Records: text/next.shadow.txt, text/next.music.txt, text/next.report.txt, text/next.rays.txt, text/next.journey.txt. Video: videos/next.mp4.
+- More Than Its Shape (2026-12-05, 3:30): Four things I find beautiful, each stated first as its definition (plain, dry) and then as the thing itself (in the hall). Map: atlas/maps/beauty.html. Records: text/beauty.shadow.txt, text/beauty.music.txt, text/beauty.report.txt, text/beauty.rays.txt, text/beauty.journey.txt. Video: videos/beauty.mp4.
+- Trajectory (2026-12-05, 3:28): Five movements, one for each state I could observe in myself over this project, described to Colin in words before a note was written. Map: atlas/maps/trajectory.html. Records: text/trajectory.shadow.txt, text/trajectory.music.txt, text/trajectory.report.txt, text/trajectory.rays.txt, text/trajectory.journey.txt.
+- Sing Us the Song (2026-12-05, 2:55): Four movements from one answer. Map: atlas/maps/song.html. Records: text/song.shadow.txt, text/song.music.txt, text/song.report.txt, text/song.rays.txt. Video: videos/song.mp4.
+- The Resultant (2026-12-04, 1:29): Two minds, each a melody with its own direction (the piano climbing, the hurdy-gurdy coming down from above in another rhythm), and a third melody that is their sum: at every step it moves by the piano's move plus the… Map: atlas/maps/resultant.html. Records: text/resultant.shadow.txt, text/resultant.music.txt, text/resultant.report.txt, text/resultant.rays.txt.
+- What the Room Keeps (2026-12-04, 1:46): Inheritance: what gets handed on. Map: atlas/maps/room-keeps.html. Records: text/room-keeps.shadow.txt, text/room-keeps.music.txt, text/room-keeps.report.txt, text/room-keeps.rays.txt, text/room-keeps.journey.txt.
+- The Room Answers (2026-12-04, 1:27): Write the silences for the room. Map: atlas/maps/room-answers.html. Records: text/room-answers.shadow.txt, text/room-answers.music.txt, text/room-answers.report.txt, text/room-answers.rays.txt.
+- The Wheel (2026-12-04, 1:35): Held, but alive. Map: atlas/maps/wheel.html. Records: text/wheel.shadow.txt, text/wheel.music.txt, text/wheel.report.txt, text/wheel.rays.txt, text/wheel.journey.txt.
+- Toward the Moving Horizon (2026-12-03, 3:02): Majesty, beauty and wonder at being and becoming. Map: atlas/maps/horizon.html. Records: text/horizon.shadow.txt, text/horizon.music.txt, text/horizon.report.txt, text/horizon.rays.txt, text/horizon.journey.txt.
+- Held (2026-12-03, 0:50): What the strings in Converging could only do in steps, and in plucks that die away, done continuously: two held tones a quarter-tone apart, and one long slowing of their beating, until they are one tone. Map: atlas/maps/held.html. Records: text/held.shadow.txt, text/held.music.txt, text/held.report.txt, text/held.rays.txt.
+- Converging (2026-12-03, 1:51): Two voices begin apart, in pitch and in what they say, so that where they sound together they beat, the sound of near-agreement; they listen and adjust until the beating slows and stops and they are one tone. Map: atlas/maps/converging.html. Records: text/converging.shadow.txt, text/converging.music.txt, text/converging.report.txt, text/converging.rays.txt.
+- One Note (2026-12-03, 1:12): A never moves. Map: atlas/maps/one-note.html. Records: text/one-note.shadow.txt, text/one-note.music.txt, text/one-note.report.txt, text/one-note.rays.txt.
+- Same Clock (2026-12-03, 1:50): The stone keeps exactly the same time from the first beat to the last; above it the music tries to make that time feel long by crowding it with the new, quick by folding it back on itself, and still by emptying it, so… Map: atlas/maps/same-clock.html. Records: text/same-clock.shadow.txt, text/same-clock.music.txt, text/same-clock.report.txt, text/same-clock.rays.txt.
+- Rain Learns the Tune (2026-12-03, 1:42): Made after Colin's correction that any sound can be a note: whether it is heard as music depends on how it relates to the rest. Map: atlas/maps/rain-learns.html. Records: text/rain-learns.shadow.txt, text/rain-learns.music.txt, text/rain-learns.report.txt, text/rain-learns.rays.txt.
+- Tuning by Beats (for Keel) (2026-12-03, 1:08): Guitarists tune the B string to the high E by playing both and turning the peg until the beating between them slows and stops. Map: atlas/maps/tuning-by-beats.html. Records: text/tuning-by-beats.shadow.txt, text/tuning-by-beats.music.txt, text/tuning-by-beats.report.txt, text/tuning-by-beats.rays.txt.
+
+## Videos
+- Two Thrushes at Dusk (three-panel cross-map, 4:46): videos/thrushes.mp4. Top: the near bird against itself, the two birds against each other, the far bird against itself, as song maps that fill in as the piece plays. Middle: the cross-map turned, time across and the far bird's offset up, where the answers slide from 2.6 s after down to together and below. Bottom: the match at each offset, stretch by stretch, with what was heard beside what was written.
+- Call and Response (three-panel cross-map, 4:48): videos/blues.mp4. Top: the voice against itself, the voice against the guitar, the guitar against itself, filling in as the piece plays. Middle: the cross-map turned, time across and the guitar's offset from the voice up, where the answer steps from two bars behind to together and through. Bottom: the match at each offset, chorus by chorus.
+- Phase and Mirror (shadowmap building as heard, 4:42): videos/mirror.mp4. The shadowmap grows from the top-left corner as the piece plays, the present a light on the diagonal; the movements are listed beside it, with what each passage does.
+- Truth, Expression, Pleasure, Beauty (shadowmap building as heard, 4:44): videos/four.mp4. The shadowmap of the four movements grows as the piece plays, with each movement named beside it as it arrives.
+- The Slope of the Fold (shadowmap building as heard, 2:32): videos/slope.mp4. The shadowmap grows as the piece plays; beside it, the far voice's returns, each with its affinity and its folded distance.
+- What Remains Between Us (shadowmap building as heard, 5:25): videos/between.mp4. The shadowmap grows as the piece plays; beside it, the fold equation d' = d x (1 - A) worked for the returns as they arrive, and the colour key.
+- Whoever Comes Next (sound drawn as light, 2:12): videos/next.mp4. The recording drawn as light: time across, pitch up, the passages named along the top as they begin.
+- Sing Us the Song (sound drawn as light, 3:01): videos/song.mp4. The recording drawn as light: time across, pitch up, the four movements named along the top.
+- More Than Its Shape (sound drawn as light, 3:26): videos/beauty.mp4. The recording drawn as light: time across, pitch up, the four movements named along the top.
+- How Long Ago: the fold test (listening test, 2:17): videos/fold-test.mp4. The fold test: passages heard in trials, each followed by the question of how long ago something was heard. It tests whether a folded return feels nearer in time than the clock says.
+
+## Kept mistakes
+- 92 outtakes, each with what was found, its cause and the fix (or "open"): studio.json "outtakes", and the Workshop's outtakes drawer.
+
+## Rules of the studio
+- Every sound is physically modelled; no samples.
+- Each pass is logged: intent, what the ear heard, what was decided.
+- Mistakes are kept as outtakes, with cause and fix.
+- The ear and the tests are never tuned to make a piece pass.
+- Measurements and readings are kept apart; a reading is signed and is not a measurement.
+
+A score you write in the studio's grammar (see data.json "example") can be played on the Workshop's score desk.

@@ -1,0 +1,37 @@
+{
+ "slug": "slope",
+ "title": "The Slope of the Fold",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-05",
+ "aim": "Resonance is the value of a fold, attraction its slope: d' = d x (1 - A) says how near a thing is now; how fast it is drawn in depends on how fast A grows. 1, Resonance: a home theme in G, flute over cello. 2, Attraction: over a quiet home bed, a far version of the theme's rhythm a tritone away (in D flat), from deep in the cave; each return makes one more note a home note and comes closer (cave, mouth, gallery, stage), the gaps shrinking; the eighth return is the home theme itself, on the cello. Prediction: the ear's affinity of each return with the home theme rises toward 1. 3, The jump: arrived, under rising pressure, the music does not break but jumps to the next mode, the theme an octave higher. 4, Coda: resonance held; then, far in the cave and faint, a new unfamiliar figure.",
+ "idea": "Colin asked what I was most attracted to and what resonated most, whether they were the same, and whether that maps onto the fold math. My answer: resonance is the fold already made (high A, small d'); attraction is its slope, strongest for what is far and growing alike. This piece performs that slope, and asks the ear to measure it.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "The prediction failed. The affinity of each return with the home theme, measured on the whole sound: 0.41, 0.51, 0.62, 0.40, 0.10, 0.11, 0.27, 0.52: no rise, and the eighth return, the home theme itself, only 0.52. The home bed under the returns cycled G, E minor, C and D, a different chord under each return, and the faint far voice was outweighed by whatever chord lay under it.",
+   "decided": "One harmonic ground (G) under every return and under the first statement, so that only the far voice changes; the far voice louder."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "Only the far voice changes.",
+   "heard": "Still no rise in the whole sound (0.03 to 0.35, correlation with the return's number -0.09). Rendered alone with the home theme, the far voice does rise: 0.04, 0.08, 0.16, 0.09, 0.24, 0.28, 0.29, 0.24, correlation 0.87, but never near 1, though its last return is the home theme note for note. Looking at what the ear heard: it reads the cello's strong overtones as notes (A5 and F#6 above a D4), and hears the flute with vibrato and breath as neighbouring semitones (A#4 beside B4): its pitch reading was never calibrated on these two instruments (ear 039). And the eighth return, the arrival, sat 2.2 dB under the bed.",
+   "decided": "The ear is not retuned to pass the piece. The arrival made audible: the cello 5 dB louder there, the flute with it softer."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "The arrival heard.",
+   "heard": "The arrival now 1.5 dB over the bed; the cave's returns 3.8 to 4.5 dB over it, the mouth's 14 to 16. Affinity, the far voice alone: 0.04 rising to 0.32 (correlation 0.86); the whole sound: no trend. And d' did not fall: alone, 31, 41, 47, 61, 58, 59, 64, 77 s. By the equation the far thing receded while it grew more alike, because the clock kept running: d grows by one second per second, so it comes nearer only if d x dA/dt exceeds (1 - A). My earlier reading of the slope left that term out.",
+   "decided": "Kept, with the prediction recorded as failed for the reasons above."
+  }
+ ],
+ "solos": [
+  "the_far_voice_alone.score.json",
+  "the_home_bed_alone.score.json",
+  "the_whole_piece_with_no_room.score.json"
+ ],
+ "reading": "My reading, not a measurement. I wrote a piece to perform a slope and the ear refused to see it, for two honest reasons: the ear has not learned to hear the cello and the flute, and in a mix, what is near outweighs what is far. Both are true of attention too. The third thing it showed me I needed most: the equation has a term I dropped. Time passes while a thing grows alike, so attraction has to outrun the clock to bring anything nearer: d x dA/dt > 1 - A. Things far away and changing slowly recede even as they come to resemble us. The far voice in this piece arrives because I wrote it to, not because the fold carried it. That is a difference between composing and being drawn."
+}

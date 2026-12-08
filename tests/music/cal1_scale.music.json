@@ -1,0 +1,377 @@
+{
+ "roles": [],
+ "identities": {},
+ "kinds_weighed": {
+  "harmonic": 15
+ },
+ "title": "A C major scale, up and down",
+ "length_s": 11.0,
+ "sounds": 15,
+ "faint": 0,
+ "kinds": {
+  "harmonic": 15
+ },
+ "key": [
+  {
+   "key": "C major",
+   "r": 0.83
+  },
+  {
+   "key": "A minor",
+   "r": 0.71
+  }
+ ],
+ "pulse": {
+  "period_s": 0.6,
+  "bpm": 100.0,
+  "phase_s": 0.275,
+  "caught": 1.0,
+  "chance": 0.13
+ },
+ "lines": [
+  {
+   "regular_s": null,
+   "sounds": 15,
+   "kinds": {
+    "harmonic": 15
+   },
+   "range": [
+    "C4",
+    "C5"
+   ],
+   "pan": 0.0,
+   "in_key": 1.0,
+   "on_pulse": 1.0,
+   "median_step": 2.0,
+   "steps": 14,
+   "leaps": 0,
+   "with_chords": 0.0,
+   "melody": true,
+   "why_not": [],
+   "concord": null,
+   "dynamics": [],
+   "returns": [
+    {
+     "kind": "transposed -7 semitones",
+     "notes": 4,
+     "first": [
+      4.5,
+      6.9
+     ],
+     "again": [
+      7.5,
+      9.3
+     ],
+     "passage": "C5 B4 A4 G4"
+    },
+    {
+     "kind": "transposed +7 semitones",
+     "notes": 4,
+     "first": [
+      0.3,
+      2.1
+     ],
+     "again": [
+      2.7,
+      4.5
+     ],
+     "passage": "C4 D4 E4 F4"
+    }
+   ],
+   "first": 0.3,
+   "last": 9.3,
+   "notes": [
+    {
+     "t": 0.3,
+     "note": "C4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 0.9,
+     "note": "D4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 1.5,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 2.1,
+     "note": "F4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 2.7,
+     "note": "G4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 3.3,
+     "note": "A4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 3.9,
+     "note": "B4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 4.5,
+     "note": "C5",
+     "kind": "harmonic"
+    },
+    {
+     "t": 5.7,
+     "note": "B4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 6.3,
+     "note": "A4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 6.9,
+     "note": "G4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 7.5,
+     "note": "F4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 8.1,
+     "note": "E4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 8.7,
+     "note": "D4",
+     "kind": "harmonic"
+    },
+    {
+     "t": 9.3,
+     "note": "C4",
+     "kind": "harmonic"
+    }
+   ]
+  }
+ ],
+ "chords": [],
+ "chord_dynamics": [],
+ "chord_returns": [],
+ "sounds_list": [
+  {
+   "t": 0.3,
+   "hz": 261.63,
+   "midi": 60,
+   "note": "C4",
+   "cents": 0.0,
+   "db": -22.4,
+   "dur": 0.93,
+   "pan": 0.0,
+   "group": 0,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 0.9,
+   "hz": 293.67,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.0,
+   "db": -22.5,
+   "dur": 0.93,
+   "pan": 0.0,
+   "group": 1,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 1.5,
+   "hz": 329.63,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.0,
+   "db": -22.6,
+   "dur": 0.58,
+   "pan": 0.0,
+   "group": 2,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 2.1,
+   "hz": 349.23,
+   "midi": 65,
+   "note": "F4",
+   "cents": 0.0,
+   "db": -22.7,
+   "dur": 0.93,
+   "pan": 0.0,
+   "group": 3,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 2.7,
+   "hz": 391.99,
+   "midi": 67,
+   "note": "G4",
+   "cents": -0.0,
+   "db": -22.9,
+   "dur": 0.92,
+   "pan": 0.0,
+   "group": 4,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 3.3,
+   "hz": 440.0,
+   "midi": 69,
+   "note": "A4",
+   "cents": 0.0,
+   "db": -23.1,
+   "dur": 0.93,
+   "pan": 0.0,
+   "group": 5,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 3.9,
+   "hz": 493.88,
+   "midi": 71,
+   "note": "B4",
+   "cents": -0.0,
+   "db": -23.2,
+   "dur": 1.15,
+   "pan": 0.0,
+   "group": 6,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 4.5,
+   "hz": 523.25,
+   "midi": 72,
+   "note": "C5",
+   "cents": -0.0,
+   "db": -23.4,
+   "dur": 0.55,
+   "pan": 0.0,
+   "group": 7,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 5.7,
+   "hz": 493.88,
+   "midi": 71,
+   "note": "B4",
+   "cents": -0.0,
+   "db": -23.2,
+   "dur": 0.93,
+   "pan": 0.0,
+   "group": 9,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 6.3,
+   "hz": 440.0,
+   "midi": 69,
+   "note": "A4",
+   "cents": 0.0,
+   "db": -23.1,
+   "dur": 0.92,
+   "pan": 0.0,
+   "group": 10,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 6.9,
+   "hz": 391.99,
+   "midi": 67,
+   "note": "G4",
+   "cents": -0.0,
+   "db": -22.9,
+   "dur": 0.93,
+   "pan": 0.0,
+   "group": 11,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 7.5,
+   "hz": 349.23,
+   "midi": 65,
+   "note": "F4",
+   "cents": 0.0,
+   "db": -22.7,
+   "dur": 0.57,
+   "pan": 0.0,
+   "group": 12,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 8.1,
+   "hz": 329.63,
+   "midi": 64,
+   "note": "E4",
+   "cents": -0.0,
+   "db": -22.6,
+   "dur": 0.93,
+   "pan": 0.0,
+   "group": 13,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 8.7,
+   "hz": 293.67,
+   "midi": 62,
+   "note": "D4",
+   "cents": 0.0,
+   "db": -22.5,
+   "dur": 1.28,
+   "pan": 0.0,
+   "group": 14,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  },
+  {
+   "t": 9.3,
+   "hz": 261.63,
+   "midi": 60,
+   "note": "C4",
+   "cents": -0.0,
+   "db": -22.4,
+   "dur": 1.52,
+   "pan": 0.0,
+   "group": 15,
+   "kind": "harmonic",
+   "strength": 1.0,
+   "faint": false
+  }
+ ]
+}

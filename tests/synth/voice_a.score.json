@@ -1,0 +1,1 @@
+{"title": "voice_a", "length": 3, "events": [{"t": 0.05, "src": "synth", "patch": "voice", "note": "A3", "len": 2.5, "vowel": "a", "lfo": {"vib": 0}}], "gain_db": 0}

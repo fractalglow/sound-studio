@@ -1,0 +1,18 @@
+RAYS: What the Room Keeps, pass 2
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 248 sounds (248 pure, short), D5 to D7, 87% in key, median step 0. MELODY.
+  0:02.3 G6  0:02.3 F#6  0:02.4 G6  0:02.4 G6  0:02.5 G6  0:02.6 G6  0:02.6 G6  0:02.6 F#6  0:04.2 D6  0:04.3 A6  0:08.8 D6  0:09.1 F#6  0:10.1 A6  0:12.3 G6  0:12.4 G6  0:12.4 G6 ...
+From below: 3 sounds; too few to read.
+From the left: 132 sounds (132 pure, short), A4 to G5, 97% in key, median step 0. Not melody: only 2 pitch class(es) carry 8%+.
+  0:04.2 D5  0:12.3 G5  0:13.9 G5  0:14.0 G5  0:14.0 G5  0:16.1 D#5  0:17.8 D5  0:18.2 D5  0:18.3 D5  0:18.8 D5  0:19.0 D5  0:19.0 D5  0:19.1 D5  0:19.5 D5  0:19.6 D5  0:20.2 D5 ...
+From the right: 122 sounds (121 pure, short, 1 harmonic), C#5 to F#5, 98% in key, median step 0. Not melody: only 2 pitch class(es) carry 8%+.
+  0:04.2 D5  0:13.9 E5  0:13.9 E5  0:14.4 E5  0:15.4 E5  0:15.5 E5  0:15.5 E5  0:15.5 E5  0:15.6 E5  0:16.0 E5  0:16.1 D#5  0:16.3 D5  0:21.7 D5  0:23.6 D5  0:23.7 D5  0:29.1 D5 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 6%
+  from above / from the right: 6%
+  from below / from the left: 1%
+  from below / from the right: 1%
+  from the left / from the right: 49%

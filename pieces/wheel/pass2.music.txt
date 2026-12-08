@@ -1,0 +1,25 @@
+MUSIC: The Wheel, pass 2
+Length 95.48 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 1618 pitched sounds kept; 1454 loud enough to weigh: 1381 pure, short, 62 harmonic, 9 pure, long, 2 struck; 164 more too faint to weigh (40 dB under the loudest).
+Key: C major (r = 0.83), next G major (0.73).
+Pulse: every 0.454 s (132.0 per minute); it catches 50% of sound onsets (a random grid would catch 18%). Weak.
+
+Lines (sounds that hang together): 21 of 4+ sounds; 3 heard as melody by the rule.
+  Texture: 18 lines of short pure (drop-like) sounds, 1364 sounds in all, 57% in key, median steps 2.0, 2.0, 2.0, 2.0, 2.0, 2.0... semitones; none heard as melody.
+  Line 1: 44 sounds (44 harmonic), G4 to C6, centre, 0:52.1 to 1:30.8. In key 100%, on the pulse 0%, median step 2 semitones (22 steps, 21 leaps).
+    MELODY. 67% of its notes are tones of the chord beneath.
+    0:52.1 E5  0:52.6 D5  0:53.5 C5  0:54.0 B4  0:54.9 D5  0:56.7 A4  0:57.6 C5  0:58.0 D5  0:59.0 F5  0:59.4 E5  1:00.3 D5  1:00.8 C5  1:02.1 G4  1:03.0 E5  1:03.5 D5  1:04.4 C5  1:04.9 B4  1:05.8 D5  1:06.2 G4  1:07.6 A4  1:09.0 D5  1:09.9 F5  1:10.3 E5  1:11.2 D5  1:11.7 C5  1:13.0 E5  1:14.0 G5  1:15.3 E5  1:16.7 D5  1:17.1 E5  1:18.5 D5  1:19.4 B4  1:19.9 C6  1:20.8 E5  1:21.2 D5  1:22.1 B4  1:22.6 C5  1:24.0 G4  1:24.9 E5  1:25.3 D5 ...
+    crescendo 0:53.5 to 0:56.7, +6.6 dB
+    diminuendo 1:16.7 to 1:19.9, -10.5 dB
+    returns (exact): 8 notes at 1:00.8-1:06.2 come back at 1:22.6-1:30.8: C5 G4 E5 D5 C5 B4 D5 G4
+  Line 2: 16 sounds (16 pure, short), C8 to F#8, centre, 0:37.3 to 0:39.9. In key 81%, on the pulse 25%, median step 0 semitones (5 steps, 2 leaps).
+    MELODY.
+    0:37.3 D8  0:37.4 D8  0:37.6 D8  0:37.6 D8  0:37.7 F8  0:37.9 E8  0:38.8 E8  0:38.9 F#8  0:39.0 E8  0:39.1 E8  0:39.3 E8  0:39.4 F#8  0:39.6 F#8  0:39.7 E8  0:39.8 E8  0:39.9 C8
+  Line 3: 7 sounds (7 harmonic), A4 to F5, centre, 1:29.4 to 1:33.5. In key 100%, on the pulse 0%, median step 2 semitones (4 steps, 2 leaps).
+    MELODY.
+    1:29.4 A4  1:30.3 C5  1:30.8 D5  1:31.7 F5  1:32.1 E5  1:33.0 D5  1:33.5 C5
+
+Chords: 1 named: 0:51.2 Cmaj7/G
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

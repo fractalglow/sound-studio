@@ -1,0 +1,17 @@
+RAYS: More Than Its Shape, pass 3
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 2 sounds; too few to read.
+From below: 10 sounds (10 harmonic), D2 to B2, 90% in key, median step 4. Not melody: 90% in key, no more than chance would give (p = 0.10).
+  0:15.5 A2  0:27.5 E2  0:41.5 D2  0:59.5 D2  2:04.5 F#2  2:10.6 B2  2:16.6 E2  2:35.5 G2  2:36.5 A2  2:37.5 D2
+From the left: 130 sounds (120 pure, short, 10 harmonic), A2 to D5, 98% in key, median step 0. Not melody: only 2 pitch class(es) carry 8%+.
+  0:15.5 A2  0:59.5 C5  0:59.6 B4  1:19.8 G#4  1:19.9 G#4  1:19.9 G#4  1:20.0 G#4  1:20.0 G#4  1:20.1 G#4  1:20.1 G#4  1:20.1 G#4  1:20.2 G#4  1:20.2 G#4  1:20.2 G#4  1:20.3 G#4  1:20.3 G#4 ...
+From the right: 2 sounds; too few to read.
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 2%
+  from above / from the right: 100%
+  from below / from the left: 1%
+  from below / from the right: 0%
+  from the left / from the right: 2%

@@ -1,0 +1,13 @@
+MUSIC: Random rain
+Length 10.0 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 71 pitched sounds kept; 65 loud enough to weigh: 65 pure, short; 6 more too faint to weigh (40 dB under the loudest).
+Key: C minor (r = 0.45), next D minor (0.35). Weak: below 0.7, treat as no clear key.
+Pulse: every 0.317 s (189.5 per minute); it catches 55% of sound onsets (a random grid would catch 25%). Weak.
+
+Lines (sounds that hang together): 4 of 4+ sounds; 0 heard as melody by the rule.
+  Texture: 4 lines of short pure (drop-like) sounds, 65 sounds in all, 65% in key, median steps 4.0, 4.0, 3.0, 6.5 semitones; none heard as melody.
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

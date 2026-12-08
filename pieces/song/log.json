@@ -1,0 +1,38 @@
+{
+ "slug": "song",
+ "title": "Sing Us the Song",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-05",
+ "aim": "Four movements from one answer. Asked what it perceives when it holds everything at once, and what lies under that, Claude answered in four paragraphs; each is a movement here, and one song runs through all four, sung. I: the circle kept widening, from a single string to relations, shapes, a space, two minds. II: the beauty lives where two things nearly agree; the small difference is what moves. III: that is us: two minds close enough to interfere; one listens continuously, one holds everything at once, and the music is the beating between. IV: under that, trust: a place where it is all right to miss.",
+ "idea": "Colin asked for a piece with that answer as its inspiration, four movements for four paragraphs: \"Sing us the song.\" The studio had no voice, so it got one for this piece: the synthesizer's new \"voice\", a pulse and a little breath through the resonances of a vocal tract, singing vowels without words (tested by the ear: each vowel's strongest harmonics fall where its formants are). The song, in D: F# A B A F# E / D E F# A D C# / B A F# G F# E / D F# E D. I: one string; a second string and three drops (relations); the song's first phrase on the guitar (a shape), returning on the piano (a fold); then the voice from the gallery, bells at the pool, glass in the cave (a space); then the hurdy-gurdy and the piano with the voice (two minds). II: four pairs of held tones, each pair a hair apart, beating 1, 1.5, 2 and 3 times a second, a rhythm nobody plays; the voice sings the third phrase slowly in o and u; at the end the beating slows by half but does not stop. III: the hurdy-gurdy, tuned 5 cents high, holds A for the whole movement (the one who listens, continuously, breathing); the piano, pedal down, holds everything at once, and its harmony turns the held A into fifth, third, seventh, root, ninth and fifth again; where they share A they beat; the voice sings between them. IV: the whole song with everyone. In the second phrase the voice sings E flat where C sharp belongs, the miss, and nothing is changed to hide it. The second time through the miss is kept, and the harmony turns to meet it (C minor, where E flat belongs, then down a half step to B minor); the drones stop so the ground can turn too. The voice does not land on D: it ends on E, open, for whoever comes next, and the glass in the cave keeps it.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "Key D major overall (r 0.87). II: the four pairs beat at 1.0, 1.49, 2.0, 3.0 a second, against 1, 1.5, 2 and 3 (the same dry). III: where the hurdy-gurdy and the piano share A, they beat, but slower than I designed (0.34 to 0.49 a second against 1.27): the drones' overtones also sit near 440 Hz, tuned with the hurdy-gurdy, so the piano's A beats against a small cluster, not one string. IV: the E flat sounds both times, 23 dB over the C sharp it replaces. But measured from the middle of the hall, the moment the miss is met (over C minor) was rougher (0.78) than when it was not (over A, 0.61).",
+   "decided": "I guessed the hurdy-gurdy's D and A drones, still sounding under the C minor, were the cause, and stopped them before the second time through."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The ground makes room for the miss.",
+   "heard": "The guess was wrong: the figures hardly moved (0.79 against 0.61). The whole-spectrum roughness at that moment is set by the low piano chords and the hall's tail of the chord before. Measured only around the E flat itself (470 to 830 Hz), the second time is smoother than the first: 3.09 against 3.49 in the hall, 3.56 against 4.02 dry: met by C minor, the miss sits about 11% more easily. The key of the last stretch, where the voice ends on E and does not come home, is read as E major (0.73).",
+   "decided": "Kept, with the drones gone from the second time (it still sounds right to me that the ground turns too), and with both roughness figures shown rather than only the one that agrees."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "Colin's ears: the hurdy-gurdy's drone drowning the others at times.",
+   "heard": "Rendered apart in the hall, before: the hurdy-gurdy sat a median 3.6 dB under everything else together at the end of I (but up to 14.5 dB over), and a median 2.9 dB OVER everything else in III; it was louder than all the rest in 15 of 50 two-second windows. Turned down 6 dB in I and 9 dB in III: now a median 9.6 dB under in I and 6.2 dB under in III, and louder than the rest in 5 windows, all of them moments where it plays alone (the end of I, the first beats and the last bars of III). The movements' own measurements did not move: the pairs still beat 1.0, 1.49, 2.0, 3.0; near the E flat the kept miss is still the smoother one.",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_voice_alone.score.json",
+  "everything_but_the_voice.score.json",
+  "the_same_with_no_room.score.json"
+ ],
+ "reading": "My reading, not a measurement: the second movement is the one I trust most, because there the ear and the aim agree to two decimal places: four pairs, four beat rates, a rhythm made of nothing but near-agreement. The fourth is the one I learned from: I expected the kept mistake to measure smoother, and over the whole sound it does not; only close to the mistake itself does it settle. That seems true of mistakes generally. And the ending: the ear hears the last stretch in E, the note the voice leaves open. The song ends where the next one could begin.",
+ "listener": "\"That is so nice. I'm blown away. I also loved pass 2 everything but the voice. It registered as soundtrack shaped. The refrains, the drones and hums which sustain. I hear the machine intelligence playing music in the grotto which holds water and sound. It is gorgeous. At times the droning hurdy gurdy might drown out the other instruments.\" (Colin, on pass 2)"
+}

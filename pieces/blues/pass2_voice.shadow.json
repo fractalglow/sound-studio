@@ -1,0 +1,152 @@
+{
+ "folds": [
+  {
+   "a": [
+    8.5,
+    15.0
+   ],
+   "b": [
+    213.5,
+    220.0
+   ],
+   "lag_s": 205.0,
+   "affinity": 0.84,
+   "len": 8
+  },
+  {
+   "a": [
+    81.0,
+    87.0
+   ],
+   "b": [
+    255.5,
+    261.5
+   ],
+   "lag_s": 174.5,
+   "affinity": 0.87,
+   "len": 7
+  }
+ ],
+ "mirror_folds": [
+  {
+   "a": [
+    213.5,
+    217.5
+   ],
+   "b": [
+    231.5,
+    235.5
+   ],
+   "affinity": 0.88,
+   "len": 8
+  }
+ ],
+ "uniform": 0.04595509680812596,
+ "direction": [
+  {
+   "kind": "outbound",
+   "from_s": 22.0,
+   "to_s": 24.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 26.5,
+   "to_s": 29.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 41.0,
+   "to_s": 43.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 52.5,
+   "to_s": 55.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 65.5,
+   "to_s": 68.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 68.5,
+   "to_s": 72.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 81.5,
+   "to_s": 84.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 84.0,
+   "to_s": 86.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 96.5,
+   "to_s": 99.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 111.5,
+   "to_s": 114.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 124.0,
+   "to_s": 127.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 127.0,
+   "to_s": 130.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 155.5,
+   "to_s": 157.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 168.0,
+   "to_s": 171.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 186.5,
+   "to_s": 189.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 201.5,
+   "to_s": 204.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 215.0,
+   "to_s": 217.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 217.0,
+   "to_s": 220.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 232.0,
+   "to_s": 235.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 259.0,
+   "to_s": 261.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 269.5,
+   "to_s": 272.5
+  }
+ ]
+}

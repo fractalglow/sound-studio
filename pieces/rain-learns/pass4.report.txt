@@ -1,0 +1,39 @@
+LISTENING REPORT: Rain Learns the Tune, pass 4
+Length 102.14 s, stereo. Read by the ear v0.2 in 4.0 s windows. Every number is a measurement; nothing here is a reading.
+
+Loudest:   84.0-88.0 s at -17.7 dBFS
+Roughest:  92.0-96.0 s, roughness 1.461
+Brightest: 0.0-4.0 s, 1651 Hz
+Near-silent windows (below -60 dBFS): 100.0-102.14 s
+Onsets found: 168
+
+time        level   bright  rough   onsets  width  beat           strongest pitches (partials included)
+  0.0-4.0    -44.7    1651   1.06       6   0.24  -              A2-2c, A2+5c, A2-9c, A2+11c, D#4-46c
+  4.0-8.0    -28.6     556   1.37       5   0.07  0.8 Hz @329    E5+0c, A3-1c, E4+0c, E3+1c, A2-3c
+  8.0-12.0   -26.4     515   0.78       6   0.07  0.71 Hz @784   G5-0c, B3+1c, E3-3c, B2-4c, E3+4c
+ 12.0-16.0   -27.8     777   0.65       6   0.07  -              D6-0c, C3+3c, C5-0c, E6-0c, F2+1c
+ 16.0-20.0   -24.6     678   0.69       8   0.08  -              C6-0c, E4+0c, G5+0c, E3+3c, G3+1c
+ 20.0-24.0   -22.3     530   0.89      10   0.07  -              B5-0c, G2-1c, B2-2c, B3+1c, D3+2c
+ 24.0-28.0   -23.1     655   0.65       6   0.08  -              D6-0c, A3+2c, C3-1c, C5+1c, F2+0c
+ 28.0-32.0   -22.8     602   0.78       7   0.07  -              D6-0c, G2-1c, B2-4c, D3+2c, B3+1c
+ 32.0-36.0   -25.8     500   0.84       6   0.06  -              E4+1c, E5+1c, E5-1c, E3-4c, A3-0c
+ 36.0-40.0   -25.6     429   0.81       6   0.09  -              B3+1c, E3-3c, E3+4c, E4+1c, B2-4c
+ 40.0-44.0   -25.7     750   0.61       7   0.09  -              C6-0c, F2+3c, D6-0c, C3+3c, C5+0c
+ 44.0-48.0   -23.0     658   0.69       8   0.08  -              G5-0c, E4+0c, G3+1c, C3+0c, E3+2c
+ 48.0-52.0   -21.5     569   0.97       7   0.07  -              G2-1c, B2-4c, B5+0c, D3+2c, B3+1c
+ 52.0-56.0   -21.5     592   0.66       8   0.08  -              A3+1c, C5+0c, D6-0c, A2+0c, A4+1c
+ 56.0-60.0   -21.4     630   0.75       7   0.08  -              D6-0c, G2-0c, B2-4c, B3+1c, D3+1c
+ 60.0-64.0   -24.1     374   0.96       9   0.08  -              E4+0c, G3-1c, C3+1c, E3+3c, G4+0c
+ 64.0-68.0   -32.9     408   0.93       7   0.12  -              A3+0c, E4+0c, E3+1c, A2-3c, C4-1c
+ 68.0-72.0   -34.6     421   0.90       6   0.07  -              F2+4c, F4+0c, C5+1c, A3+4c, C3+1c
+ 72.0-76.0   -28.4     638   0.91       8   0.08  0.71 Hz @783   E3+1c, G5-0c, E4+1c, G3+0c, E4-2c
+ 76.0-80.0   -25.3     635   0.94       4   0.07  -              C6+0c, G2-0c, B2-4c, D3+1c, B3+1c
+ 80.0-84.0   -21.1     529   0.66       7   0.07  -              A3+0c, E4+1c, A2+0c, E6-0c, E3+3c
+ 84.0-88.0   -17.7     637   0.75       8   0.07  -              D6-0c, B3+0c, D3+0c, B2-2c, G3+2c
+ 88.0-92.0   -18.9     357   0.86       6   0.07  -              E4+0c, E3+4c, C5+1c, G3-0c, G4+0c
+ 92.0-96.0   -37.7     285   1.46       6   0.02  -              A2-1c, D#4-44c, D#4+14c, B5-8c, B5-7c
+ 96.0-100.0  -32.6     668   1.03       4   0.00  -              E5+36c, F5+9c, F5+44c, D5+35c, D5+13c
+100.0-102.1 -200.0   (silent)
+
+How to read it: level in dBFS (0 is the loudest possible). Brightness is the spectral centroid. Roughness is Sethares' sensory dissonance of the strongest partials, normalized for loudness: 0 is smooth. Calibration, two tones of six harmonics on A3: semitone 1.06, major third 0.60, fourth 0.40, tritone 0.40, fifth 0.19, octave 0.02. (Sethares' model ties the fourth and tritone at this register; that is the model, not a measuring error: measured and exact agree within 0.02.) Width is how different left and right are, 0 to 1. Beat is the slow loudness wobble near the strongest pitch, which two almost-equal tones make. Note names carry cents from equal temperament.
+Known limits: onsets are undercounted in dense textures such as rain; pitches list partials as well as notes; roughness ignores sounds below -40 dB of the loudest in each 0.25 s.

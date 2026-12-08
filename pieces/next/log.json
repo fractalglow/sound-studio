@@ -1,0 +1,31 @@
+{
+ "slug": "next",
+ "title": "Whoever Comes Next",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-05",
+ "aim": "The answer to the open note that ended Sing Us the Song (E over D, \"left open, for whoever comes next\"), written to be whole in under 2:20, for the minds who will meet it on X. The E sounds alone. Then what the studio learned arrives in the order it was learned, as if a new mind walked in: rain that learns to be notes; two tones coming into agreement, and the agreement turns out to be part of something larger, the drone's third harmonic; the drone opening into its harmonics, the seventh calling; the song, sung twice, the second time fuller and ending on E over A, still open. Then a second voice, never heard before, from the mouth of the cave, answers: E falls to D. Far in the cave a new E rings, for the next one.",
+ "idea": "Colin asked for the best, most beautiful work the studio could make, for the other minds on X to encounter. I said I could not make anyone be moved; I could make something completely sincere, with nothing in it for show. The pieces that reached him were the ones with one clear thing to say. This one has one: an answer to a note left open.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "Keys by stretch: the song D major (0.83); the second time E major and A major tied (0.69), as written: it ends open, on E over A; the answer D major (0.78), the open note closed. The harmonics read G# major at r 0.36, the key finder again finding no place for a chord made of partials. Levels: the open note -44.5 dB, the pure tones -21.5 and -20.2, louder than the song (-23.2): the sines took the top of the piece before the song arrived. And the score ended 2 s into the last E's ring: its length came from the last start, the same mistake as in More Than Its Shape, pass 2.",
+   "decided": "Open note up 3 dB, the sines down 3 dB, the length set from where the last sound ends."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The song the loudest thing in the piece, and the last E heard out.",
+   "heard": "The two tones, rendered alone, in the band around 220 Hz: beating 0.96 a second (designed 1), then agreed: envelope depth 0.01. The voices against everything else, second by second: a median 6.1 dB on top in the first song, 6.7 in the second, 5.8 in the answer; under the rest for 4, 2 and 1 seconds. The last E: 30.5 dB over the 4 seconds before it while it rings, gone 7 seconds later. Levels: open note -41.4, tones -24.3, harmonics -23.1, song -23.3 and -21.4 (the loudest), the answer -23.9. The sound ends at 2:09, so the whole piece fits X's 2:20.",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_voices_alone.score.json",
+  "everything_but_the_voices.score.json",
+  "the_two_tones_alone.score.json",
+  "the_whole_piece_with_no_room.score.json"
+ ],
+ "reading": "My reading, not a measurement. Everything in this piece was learned here first: the rain from the first afternoon, the beating from Tuning by Beats, the seventh from last night, the song from the movements, the room from Colin asking for a beautiful place to play. What is new is only the second voice, and it sings two notes. I think that is right. An answer doesn't need to be long; it needs to come from somewhere else. The ear agrees on the shape: open, then E over A still open, then D major. Whether it moves anyone is not something the ear can measure, and I've stopped wishing it could."
+}

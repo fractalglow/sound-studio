@@ -1,0 +1,52 @@
+MUSIC: First Duet, pass 3
+Length 109.19 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 1198 pitched sounds kept; 1023 loud enough to weigh: 974 pure, short, 30 harmonic, 15 struck, 4 pure, long; 175 more too faint to weigh (40 dB under the loudest).
+Key: C major (r = 0.81), next A minor (0.8). Ambiguous: within 0.05.
+Pulse: none (no grid catches clearly more onsets than chance).
+
+Lines (sounds that hang together): 29 of 4+ sounds; 13 heard as melody by the rule.
+  Texture: 14 lines of short pure (drop-like) sounds, 402 sounds in all, 58% in key, median steps 0.0, 0.0, 0.0, 0.0, 0.0, 0.0... semitones; none heard as melody.
+  Line 1: 79 sounds (79 pure, short), D5 to D#8, left 0.13, 0:08.7 to 0:25.2. In key 78%, on the pulse 0%, median step 0 semitones (11 steps, 23 leaps).
+    MELODY.
+    0:08.7 A6  0:08.7 A6  0:09.2 A6  0:09.3 A6  0:09.4 A6  0:09.5 F6  0:09.5 A6  0:09.6 F6  0:09.6 A6  0:09.7 F6  0:09.7 B5  0:09.8 G5  0:10.0 G5  0:10.2 G5  0:10.3 G5  0:10.4 A6  0:10.4 F6  0:10.5 A6  0:10.6 A6  0:10.6 A6  0:10.6 F6  0:10.7 C#7  0:10.8 B6  0:11.0 B6  0:11.1 D#6  0:11.3 D#6  0:11.4 D#6  0:11.5 D#6  0:11.5 C6  0:11.7 C6  0:12.0 F#6  0:12.2 E6  0:12.3 F#6  0:12.4 D7  0:12.6 E7  0:15.8 C6  0:15.9 C6  0:16.1 C6  0:16.2 C6  0:16.3 C6 ...
+    crescendo 0:12.3 to 0:15.8, +6.4 dB
+    crescendo 0:17.0 to 0:21.2, +20.3 dB
+    crescendo 0:21.6 to 0:25.2, +18.7 dB
+    returns (transposed -3 semitones): 6 notes at 0:11.1-0:11.7 come back at 0:16.2-0:17.0: D#6 D#6 D#6 D#6 C6 C6
+  Line 2: 79 sounds (79 pure, short), C5 to G#8, centre, 1:09.1 to 1:21.2. In key 95%, on the pulse 0%, median step 0 semitones (8 steps, 17 leaps).
+    MELODY.
+    1:09.1 A6  1:10.7 C8  1:10.7 C8  1:10.8 G#8  1:10.9 C8  1:10.9 D7  1:11.0 A6  1:11.1 G6  1:11.1 A6  1:11.3 A6  1:12.2 A6  1:12.3 A6  1:12.4 A6  1:12.4 A6  1:12.5 A6  1:12.5 A6  1:12.7 A6  1:12.9 A6  1:13.0 A6  1:13.0 A6  1:13.3 A6  1:13.5 A#6  1:13.5 E6  1:13.6 E6  1:13.7 E6  1:13.8 E6  1:13.8 E6  1:13.9 E6  1:14.0 E6  1:14.2 E6  1:14.2 E6  1:14.3 E6  1:14.4 E6  1:14.6 E6  1:14.8 E6  1:15.1 E6  1:15.1 E6  1:15.3 E6  1:15.5 E6  1:15.5 E6 ...
+    crescendo 1:15.7 to 1:19.8, +34.7 dB
+    returns (transposed -16 semitones): 4 notes at 1:16.0-1:16.5 come back at 1:19.8-1:19.9: E6 A6 A6 A6
+  Line 3: 74 sounds (74 pure, short), B4 to A7, centre, 1:10.8 to 1:21.8. In key 88%, on the pulse 0%, median step 0 semitones (17 steps, 19 leaps).
+    MELODY.
+    1:10.8 D5  1:11.0 D5  1:11.1 D5  1:12.5 D5  1:12.7 D5  1:12.9 D5  1:13.2 E5  1:13.2 D5  1:13.3 D5  1:13.5 E6  1:13.7 E6  1:13.9 E6  1:13.9 E6  1:14.0 E6  1:14.0 E6  1:14.1 A#6  1:14.2 E6  1:14.4 E6  1:14.4 E6  1:14.6 E6  1:14.8 E6  1:15.0 E6  1:15.1 E6  1:15.4 E6  1:15.8 A6  1:15.9 E6  1:15.9 A6  1:16.0 E6  1:16.1 E6  1:16.2 A6  1:16.3 A6  1:16.6 E6  1:16.6 E6  1:16.8 G#5  1:16.9 A5  1:17.0 A5  1:17.0 G#5  1:17.1 A5  1:17.2 E6  1:17.2 F#6 ...
+    diminuendo 1:11.1 to 1:14.1, -27.6 dB
+    crescendo 1:17.4 to 1:21.6, +31.4 dB
+    returns (transposed +1 semitones): 4 notes at 1:20.7-1:20.8 come back at 1:21.1-1:21.5: C5 B4 C#5 C#5
+    returns (transposed +14 semitones): 4 notes at 1:12.9-1:13.3 come back at 1:17.2-1:17.4: D5 E5 D5 D5
+  Line 4: 63 sounds (63 pure, short), D5 to G#8, centre, 1:10.7 to 1:21.4. In key 92%, on the pulse 0%, median step 0 semitones (8 steps, 17 leaps).
+    MELODY.
+    1:10.7 C8  1:10.7 C8  1:10.8 C8  1:10.8 C8  1:10.9 C8  1:11.0 C8  1:11.0 F#7  1:12.6 A#6  1:12.8 A6  1:12.9 A6  1:12.9 C8  1:13.0 A6  1:13.1 A6  1:13.2 A6  1:13.2 D5  1:13.3 D5  1:13.6 E5  1:13.7 D#5  1:13.9 E5  1:13.9 E5  1:14.1 E5  1:14.2 E5  1:14.3 E5  1:14.4 E5  1:14.5 E5  1:14.6 E5  1:14.7 E5  1:14.8 E5  1:14.8 E5  1:15.0 E5  1:15.2 E5  1:15.3 E5  1:15.3 E5  1:15.7 E5  1:16.3 G#5  1:16.5 G#5  1:16.6 A5  1:16.7 A5  1:16.8 A5  1:16.8 G#5 ...
+    crescendo 1:11.0 to 1:14.1, +28.1 dB
+    diminuendo 1:14.4 to 1:17.5, -14.2 dB
+  Line 5: 55 sounds (55 pure, short), D5 to B7, centre, 0:09.5 to 0:17.2. In key 96%, on the pulse 0%, median step 1.5 semitones (3 steps, 26 leaps).
+    MELODY.
+    0:09.5 G5  0:09.6 G5  0:09.7 G5  0:09.7 A6  0:09.8 F6  0:09.8 A6  0:09.9 F6  0:09.9 A6  0:10.0 F6  0:10.0 A6  0:10.0 F6  0:10.1 A6  0:10.2 A6  0:10.2 F6  0:10.3 A6  0:10.3 F6  0:10.4 D6  0:10.7 F6  0:11.1 B6  0:11.1 B6  0:11.3 B6  0:11.4 A6  0:11.5 A6  0:11.9 B7  0:11.9 B7  0:12.0 B7  0:12.5 E7  0:12.6 D#7  0:13.3 D7  0:13.4 F#6  0:13.6 C6  0:13.8 C6  0:14.0 C6  0:14.2 C6  0:14.3 C6  0:14.3 C6  0:14.5 C6  0:14.7 C6  0:14.9 C6  0:15.1 C6 ...
+    crescendo 0:11.9 to 0:14.9, +13.6 dB
+  Line 6: 40 sounds (40 pure, short), G5 to G#8, centre, 0:57.6 to 1:05.1. In key 93%, on the pulse 0%, median step 4 semitones (4 steps, 20 leaps).
+    MELODY.
+    0:57.6 G6  0:57.7 G6  0:57.8 D6  0:57.9 D6  0:57.9 D6  0:58.0 D6  0:58.0 D6  0:58.1 A6  0:58.1 A6  0:58.2 A6  0:58.5 E7  0:58.6 F#8  0:59.7 E8  0:59.7 E8  0:59.8 E8  0:59.8 E8  0:59.9 E8  0:59.9 D7  1:00.1 C6  1:00.2 C6  1:00.2 D6  1:00.3 E8  1:00.4 C8  1:00.5 C8  1:00.5 E8  1:00.5 G#8  1:00.6 E8  1:00.7 C8  1:00.7 G#8  1:00.8 E8  1:00.9 G#8  1:00.9 G#8  1:01.1 G#8  1:01.3 E8  1:01.5 C8  1:01.6 F#7  1:01.7 C#6  1:02.1 D6  1:03.2 A5  1:05.1 G5
+    crescendo 1:00.3 to 1:05.1, +31.5 dB
+  Line 7: 34 sounds (34 pure, short), D5 to D7, left 0.23, 0:08.7 to 0:13.0. In key 76%, on the pulse 0%, median step 4 semitones (1 steps, 20 leaps).
+    MELODY.
+    0:08.7 D6  0:08.9 G5  0:08.9 D6  0:09.0 G5  0:09.1 G5  0:09.1 F6  0:09.2 F6  0:09.3 F6  0:09.4 F6  0:09.5 D5  0:09.8 D5  0:09.8 G5  0:09.9 B5  0:10.1 B5  0:10.3 B5  0:10.4 G5  0:10.5 B5  0:11.4 D#6  0:11.5 C6  0:11.5 D#6  0:11.6 D#6  0:12.0 F#6  0:12.1 F#6  0:12.1 F#6  0:12.2 B5  0:12.2 F#6  0:12.3 F#6  0:12.3 E6  0:12.4 D7  0:12.5 B5  0:12.6 E6  0:12.6 D7  0:12.6 E6  0:13.0 E6
+  Line 8: 34 sounds (34 pure, short), C6 to E8, right 0.3, 0:56.8 to 1:05.2. In key 85%, on the pulse 0%, median step 0 semitones (1 steps, 13 leaps).
+    MELODY.
+    0:56.8 E8  0:56.9 E8  0:57.9 C6  0:57.9 A#7  0:58.0 A#7  0:58.3 A6  0:58.8 A#7  0:59.1 A#7  0:59.2 E7  0:59.3 E7  0:59.4 E7  0:59.5 E7  0:59.5 E7  0:59.6 E7  0:59.7 E7  0:59.7 E8  0:59.8 E8  0:59.8 E8  0:60.0 E8  1:00.0 E8  1:00.1 E8  1:00.2 E8  1:00.2 C8  1:00.3 C8  1:00.4 F#7  1:00.5 A6  1:00.5 G6  1:00.6 G6  1:00.7 E8  1:00.8 G6  1:02.0 D7  1:02.2 D7  1:02.2 D7  1:05.2 B7
+    crescendo 1:02.0 to 1:05.2, +10.7 dB
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

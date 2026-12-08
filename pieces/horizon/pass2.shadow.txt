@@ -1,0 +1,16 @@
+SHADOWMAP: Toward the Moving Horizon, pass 2
+3:02.2 in 365 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 7% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (4): stretches that return.
+  0:03.5-0:09.5 folds onto 0:29.0-0:35.0 (25.5 s later, affinity 0.89)
+  0:37.0-0:43.5 folds onto 1:07.5-1:14.0 (30.5 s later, affinity 0.89)
+  0:57.5-1:03.0 folds onto 1:53.0-1:58.5 (55.5 s later, affinity 0.79)
+  1:54.5-2:02.5 folds onto 2:01.5-2:09.5 (7 s later, affinity 0.85)
+Mirror folds (3): stretches that return reversed.
+  1:12.5-1:15.5 mirrors 1:19.5-1:22.5 (affinity 0.83)
+  1:34.5-1:38.0 mirrors 2:40.0-2:43.5 (affinity 0.83)
+  1:55.0-1:59.0 mirrors 2:01.5-2:05.5 (affinity 0.83)
+Most compressed time (resembles most of the rest): 1:12.0-1:14.0, 1:33.5-1:35.0, 1:43.5-1:50.5, 1:53.5-1:57.0, 2:01.5-2:03.5, 2:16.0-2:18.0
+Most open time (resembles least): 0:00.0-0:00.5, 0:01.5-0:02.0, 0:03.5-0:04.0, 0:08.0-0:09.0, 0:10.5-0:11.0, 0:20.0-0:22.5
+Direction, relative to C# major's tonic triad: balanced 0:03.5-0:06.0; balanced 0:06.5-0:08.5; balanced 0:14.5-0:22.5; balanced 0:30.0-0:42.0; inbound 0:56.5-1:01.5; outbound 1:03.5-1:08.5; balanced 1:08.5-1:11.0; inbound 1:11.0-1:13.5; balanced 1:19.5-1:26.0; inbound 1:26.0-1:29.0; inbound 1:31.0-1:33.5; outbound 1:33.5-1:36.0; inbound 1:42.0-1:44.5; inbound 1:45.5-1:48.5

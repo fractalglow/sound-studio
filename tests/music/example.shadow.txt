@@ -1,0 +1,11 @@
+SHADOWMAP: example
+0:22.0 in 44 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 15% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (1): stretches that return.
+  0:00.0-0:10.5 folds onto 0:09.0-0:19.5 (9 s later, affinity 0.96)
+Mirror folds (1): stretches that return reversed.
+  0:00.5-0:03.5 mirrors 0:12.0-0:15.0 (affinity 0.83)
+Most compressed time (resembles most of the rest): 0:00.5-0:01.0, 0:09.0-0:10.5
+Most open time (resembles least): 0:19.0-0:21.0
+Direction, relative to A minor's tonic triad: inbound 0:00.0-0:02.0; outbound 0:02.0-0:04.0; outbound 0:04.5-0:08.0; inbound 0:08.0-0:11.0; outbound 0:11.0-0:13.0; outbound 0:13.5-0:17.0; inbound 0:17.5-0:19.5

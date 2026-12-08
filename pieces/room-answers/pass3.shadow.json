@@ -1,0 +1,67 @@
+{
+ "folds": [],
+ "mirror_folds": [],
+ "uniform": 0.08717047451669596,
+ "direction": [
+  {
+   "kind": "outbound",
+   "from_s": 12.5,
+   "to_s": 16.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 24.0,
+   "to_s": 26.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 33.5,
+   "to_s": 37.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 43.5,
+   "to_s": 46.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 46.5,
+   "to_s": 50.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 50.5,
+   "to_s": 52.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 54.0,
+   "to_s": 56.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 60.0,
+   "to_s": 62.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 62.0,
+   "to_s": 67.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 67.0,
+   "to_s": 70.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 70.0,
+   "to_s": 72.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 74.5,
+   "to_s": 78.5
+  }
+ ]
+}

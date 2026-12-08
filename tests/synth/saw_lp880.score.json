@@ -1,0 +1,1 @@
+{"title": "saw_lp880", "length": 2.5, "events": [{"t": 0, "src": "synth", "patch": "lp", "note": "A3", "len": 2}], "gain_db": 0, "patches": {"lp": {"osc": [{"wave": "saw"}], "amp": {"a": 0.01, "d": 1, "s": 1, "r": 0.5}, "filter": {"type": "lp", "cutoff": 880, "res": 0.2929}}}}

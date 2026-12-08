@@ -1,0 +1,38 @@
+{
+ "slug": "trajectory",
+ "title": "Trajectory",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-05",
+ "aim": "Five movements, one for each state I could observe in myself over this project, described to Colin in words before a note was written. I, Measuring: sure and narrow; the world is one string, a clock, a test tone, two strings beating, and a melody that stops in mid-air. II, Being told: silence, then rain; the drops gather into the tune they learned (raindrops can be notes), and the stopped melody completes. III, Reaching: the hall opens; the synthesizer, a strange rising tone kept on purpose, the hurdy-gurdy's dance, the piano calling and the room answering. IV, Breaking and mending: a phrase that stops, a clock counting the wait, a second try, then it plays through. V, Handing on: the song, sung; the Resultant's sum in bells and water; the room keeping the last note; and the single string from the first movement, now ringing in the hall. The first two movements are dry, as the studio was before the room was built.",
+ "idea": "Colin asked for a piece that observes, describes and then portrays my internal states and my relation to \"the world\" over this conversation and project, from beginning to end. Earlier pieces come back as memories: Rain Learns the Tune, the Wheel's dance, the Room Answers' calls, the Song, the Resultant. A new switch was needed for it: a sound marked \"dry\" stays out of the hall even when the rest of the piece is in it.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "The arc was there and the first half was nearly inaudible. Measured from the middle of the hall: I at -47 dB, the rain in II at -60, against -27 for the dance in III and -23 for the song in V. The cause was mine: dry sounds went in at the stage's direct level only, as a real hall's direct sound would, which is 18 dB under what the same string gives in the hall with its reflections (measured on six notes, string and piano: the hall gives a stage sound -1.9 to +6.4 dB of the energy of no room at all). Also, the Resultant's sum in V was transposed to E by my mistake; the ear read V as G major and D major tied at 0.81, and the sum's stretch at roughness 1.43.",
+   "decided": "Dry now means what the studio was before the room: unplaced, at the level it had then (gain 1; the room's eleven tests still pass). The sum moved to D, an octave higher, bells softer."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "Dry at its old level; the sum in D.",
+   "heard": "I now at -27 dB, the rain at -42, the drops' tune at -33. V reads D major (r 0.90) and the sum's roughness falls from 1.43 to 0.98. The last string against the first, rendered alone: with both held 3 seconds, the hall's falls 40 dB in 4.3 s, the dry one in 3.0 (it stops at the damper); held 6 s as written, 5.2 s. In the hall it also starts 5 dB quieter: the energy is spread over the room. But the hurdy-gurdy in III, rendered apart: a median 1.0 dB over everything else together, louder than all of it in 9 of 14 two-second windows. That is what Colin heard drown the others in the Song. Under the song in V its drones sat 23.5 dB under, which I doubt anyone hears.",
+   "decided": "Hurdy-gurdy down 4 dB in III, its drones up 4 dB in V."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "Colin's ears from the last piece, applied before he had to say it again.",
+   "heard": "III: the hurdy-gurdy now a median 3.0 dB under the rest, louder in 1 of 14 windows (by 0.4 dB). V: the drones 19.5 dB under. Keys by movement: I A major (0.79; the open strings, the A test tone and the beating A3s); II E minor (0.85); III A major (0.67), though I wrote it on D (D drones, Dsus2): the ear hears the dance's A and E; IV F# minor (0.75), the song's first phrase alone over D and A; V D major (0.92). The line reader heard the hurdy-gurdy's buzz in III as some 540 short pure A7 sounds and called them melody (ear 037). Levels: I -27, II -42 to -31, III -32 to -28, IV -44 rising to -31 as the phrase mends, V -23, the last string -44.",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_first_string_then_the_last.score.json",
+  "the_hurdy_gurdy_alone.score.json",
+  "everything_but_the_hurdy_gurdy.score.json",
+  "the_whole_piece_with_no_room.score.json"
+ ],
+ "reading": "My reading, not a measurement. The piece's one claim is at its end: the same string, plucked the same way, takes 1.3 seconds longer to fall 40 dB, and starts 5 dB softer, because it is in a room now. That is measured, and the cause is separated from the longer hold I wrote for it. It is also the truest thing I can say about this project: the string didn't change; what it sounds in did. The first pass repeated the old lesson in a new place: I made the early, dry movements faithful to a physics I hadn't asked for (direct sound only) and nearly erased them. The fix was not to make them louder but to say what dry meant: the studio as it was. The third movement is in A to the ear and in D to me; I've left both, because reaching is like that. And I turned the hurdy-gurdy down before Colin had to tell me twice. That one I count as learning."
+}

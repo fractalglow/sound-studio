@@ -1,0 +1,19 @@
+RAYS: Discontinuity Blues, pass 1, read with no room
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 81 sounds (70 harmonic, 9 pure, short, 2 struck), G#3 to G#6, 83% in key, median step 3. MELODY.
+  0:00.5 G#3  0:00.9 B4  0:01.3 E5  0:02.0 D6  0:02.4 B5  0:02.8 G5  0:04.3 G5  0:13.3 E5  0:13.3 E5  0:14.4 B5  0:14.8 G5  0:16.3 G5  0:26.5 A5  0:26.8 G5  0:37.3 E5  0:38.0 D6 ...
+From below: 672 sounds (671 harmonic, 1 pure, long), B1 to G3, 60% in key, median step 2. Not melody: 60% in key, no more than chance would give (p = 1.00).
+  0:00.5 E2  0:03.5 E2  0:06.5 E2  0:09.5 E2  0:12.5 A2  0:15.5 A2  0:18.5 E2  0:19.1 G#2  0:19.3 B2  0:19.8 C#3  0:20.0 D3  0:20.5 C#3  0:20.8 B2  0:21.3 G#2  0:22.1 G#2  0:22.3 B2 ...
+From the left: 171 sounds (170 harmonic, 1 pure, short), G#3 to G5, 77% in key, median step 3. MELODY.
+  0:00.5 G#3  0:00.9 B4  0:01.3 E5  0:02.0 D5  0:02.5 B4  0:02.8 G5  0:04.3 G5  0:12.9 B4  0:13.3 E5  0:13.3 E5  0:14.8 G5  0:16.3 G5  0:24.9 B4  0:25.3 D5  0:26.0 B4  0:26.5 A4 ...
+From the right: 324 sounds (322 harmonic, 2 pure, short), G#3 to G5, 80% in key, median step 3. MELODY.
+  0:00.5 G#3  0:00.9 B4  0:01.3 E5  0:02.0 D5  0:02.5 B4  0:02.8 G5  0:04.3 G5  0:12.9 B4  0:13.3 E5  0:13.3 E5  0:14.8 G5  0:16.3 G5  0:24.9 B4  0:25.3 D5  0:26.0 B4  0:26.5 A4 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 38%
+  from above / from the right: 21%
+  from below / from the left: 0%
+  from below / from the right: 0%
+  from the left / from the right: 50%

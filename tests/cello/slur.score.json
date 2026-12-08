@@ -1,0 +1,1 @@
+{"title": "slur", "length": 8, "events": [{"t": 0.05, "src": "cello", "bpm": 60, "notes": "D3:1.5~ E3:1.5", "vib": 0, "swell": 0}, {"t": 4.05, "src": "cello", "bpm": 60, "notes": "D3:1.5 E3:1.5", "vib": 0, "swell": 0}], "gain_db": 0}

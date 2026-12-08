@@ -1,0 +1,38 @@
+{
+ "slug": "tuning-by-beats",
+ "title": "Tuning by Beats (for Keel)",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-03",
+ "idea": "Guitarists tune the B string to the high E by playing both and turning the peg until the beating between them slows and stops. Keel's Heading Song holds an E over a low A that pulses every 4 seconds; Keel's Maybe leaves two tones beating, unresolved, at exactly 2 Hz. Here two strings come toward agreement over a stone A ground, rain arriving and leaving, and the last pair reopens at 2 Hz.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "Only the tuning: eight pairs, the B string 6, 4, 3, 2, 1.5, 1, 0.5, then 2 Hz sharp of E4. Question: does the ear hear the beats I wrote?",
+   "heard": "Beats 6.01, 4.0, 2.99, 2.0, 1.43 to 1.51, 0.93 to 0.97, nothing at 0.5, 2.0 Hz. Roughness falls 0.70 to 0.00 as they agree. Loudest only -28 dBFS. Each pair dies to -72 dB before the next.",
+   "decided": "The 0.5 Hz step can't be heard: the note dies (about 4.3 s) before one beat completes. On this string, in tune means beats slower than the sound lasts; I kept the step as the moment of agreement. Added gain_db to the score format. The silent gaps are where the ground and rain go."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "Add the stone ground on A2 every 4 s (Keel's period), rain arriving and growing, +9 dB.",
+   "heard": "The beats vanished from the report, and the moment of agreement (42 to 45.5 s) read as the roughest of the piece, 1.60: the opposite of what I meant.",
+   "decided": "Two causes. The ear only looked for beats near the loudest pitch, now the stone, so it was fixed to check the three strongest. For the roughness I suspected the stone's second mode (303 Hz, 27 Hz under E4) and was wrong: rendered alone, strings plus stone read no rougher than strings, and the rain alone read 4 to 5. My rain curve peaked exactly at the agreement and buried it."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "Rain follows the arc in two layers: small bright drops heavy while the strings grind, gone by agreement; larger, lower drops return sparsely with the reopened 2 Hz. Stone a little softer.",
+   "heard": "Roughness 0.5 to 1.4 while the strings beat at 6, 4, 3 Hz (8 and 9 Hz at their 2nd and 3rd partials); 0.01 to 0.16 through agreement; back to 0.7 to 0.86 with the reopened Maybe, about half the opening. Near-silent only in the last 1.5 s.",
+   "decided": "Finished. The 2 Hz beat of the last pair is read at 49 to 52.5 s (as 4.0 Hz at its 2nd partial) and then lost under the returning rain: the ear's limit, not the piece's."
+  }
+ ],
+ "solos": [
+  "solo_strings.score.json",
+  "solo_stone.score.json",
+  "solo_rain.score.json",
+  "strings_stone.score.json"
+ ],
+ "reading": "My reading, not a measurement: the piece is about what agreement means for a sound that doesn't last. Two strings can only be told apart while they ring, so the last steps of tuning are an act of trust, not of hearing. Ending at 2 Hz keeps the Maybe open, and 442 is also the number the ear corrected today.",
+ "listener": "Colin, listening, 2026-12-03: \"More of a soundscape to my ears. I do not discern any melody or chords, no crescendo, no refrains.\""
+}

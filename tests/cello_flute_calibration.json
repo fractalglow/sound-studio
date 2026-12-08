@@ -1,0 +1,414 @@
+{
+ "cello": [
+  {
+   "test": "pitch, C2",
+   "want": "0 \u00b1 3",
+   "got": 0.57,
+   "unit": "cents",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "Helmholtz motion at C2: no sub-octave (f/2) within 40 dB of the fundamental",
+   "want": "at most -40",
+   "got": -54.07,
+   "unit": "dB",
+   "ok": true,
+   "note": "a bow too light or too near the bridge slips twice a period"
+  },
+  {
+   "test": "pitch, G2",
+   "want": "0 \u00b1 3",
+   "got": -0.15,
+   "unit": "cents",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "Helmholtz motion at G2: no sub-octave (f/2) within 40 dB of the fundamental",
+   "want": "at most -40",
+   "got": -69.29,
+   "unit": "dB",
+   "ok": true,
+   "note": "a bow too light or too near the bridge slips twice a period"
+  },
+  {
+   "test": "pitch, D3",
+   "want": "0 \u00b1 3",
+   "got": -0.17,
+   "unit": "cents",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "Helmholtz motion at D3: no sub-octave (f/2) within 40 dB of the fundamental",
+   "want": "at most -40",
+   "got": -72.37,
+   "unit": "dB",
+   "ok": true,
+   "note": "a bow too light or too near the bridge slips twice a period"
+  },
+  {
+   "test": "pitch, A3",
+   "want": "0 \u00b1 3",
+   "got": -0.25,
+   "unit": "cents",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "Helmholtz motion at A3: no sub-octave (f/2) within 40 dB of the fundamental",
+   "want": "at most -40",
+   "got": -71.63,
+   "unit": "dB",
+   "ok": true,
+   "note": "a bow too light or too near the bridge slips twice a period"
+  },
+  {
+   "test": "pitch, E4",
+   "want": "0 \u00b1 3",
+   "got": -0.13,
+   "unit": "cents",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "Helmholtz motion at E4: no sub-octave (f/2) within 40 dB of the fundamental",
+   "want": "at most -40",
+   "got": -72.28,
+   "unit": "dB",
+   "ok": true,
+   "note": "a bow too light or too near the bridge slips twice a period"
+  },
+  {
+   "test": "pitch, A4",
+   "want": "0 \u00b1 3",
+   "got": -0.78,
+   "unit": "cents",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "Helmholtz motion at A4: no sub-octave (f/2) within 40 dB of the fundamental",
+   "want": "at most -40",
+   "got": -70.2,
+   "unit": "dB",
+   "ok": true,
+   "note": "a bow too light or too near the bridge slips twice a period"
+  },
+  {
+   "test": "pitch, E5",
+   "want": "0 \u00b1 3",
+   "got": -0.78,
+   "unit": "cents",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "Helmholtz motion at E5: no sub-octave (f/2) within 40 dB of the fundamental",
+   "want": "at most -40",
+   "got": -67.79,
+   "unit": "dB",
+   "ok": true,
+   "note": "a bow too light or too near the bridge slips twice a period"
+  },
+  {
+   "test": "evenness: level spread across C2 to E5 (no hot note)",
+   "want": "at most 8",
+   "got": 6.15,
+   "unit": "dB",
+   "ok": true,
+   "note": "the body is damped like wood (Q 3 to 6)"
+  },
+  {
+   "test": "bow at 1/8 of the string: harmonic 8 below the mean of harmonics 7 and 9",
+   "want": "at most -10",
+   "got": -24.67,
+   "unit": "dB",
+   "ok": true,
+   "note": "Helmholtz motion lacks the harmonics with a node at the bow"
+  },
+  {
+   "test": "bow speed: 1.5 times faster",
+   "want": "3.5218251811136247 \u00b1 1.5",
+   "got": 2.89,
+   "unit": "dB louder",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "attack: time to within 3 dB of the sustained level",
+   "want": "40 to 250",
+   "got": 190.0,
+   "unit": "ms",
+   "ok": true,
+   "note": "a bowed attack: the string is caught, then settles"
+  },
+  {
+   "test": "vibrato rate",
+   "want": "5.3 \u00b1 0.4",
+   "got": 5.24,
+   "unit": "per second",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "vibrato depth (half the peak-to-peak swing, 5th to 95th percentile)",
+   "want": "14 \u00b1 4",
+   "got": 13.49,
+   "unit": "cents",
+   "ok": true,
+   "note": "from the instantaneous frequency of the fundamental"
+  },
+  {
+   "test": "slurred note change: level dip",
+   "want": "at most 4",
+   "got": 0.69,
+   "unit": "dB",
+   "ok": true,
+   "note": "the bow keeps moving; only the finger moves"
+  },
+  {
+   "test": "separate strokes: dip at the bow change",
+   "want": "at least 8",
+   "got": 20.81,
+   "unit": "dB",
+   "ok": true,
+   "note": "the bow slows, turns, and catches the string again"
+  }
+ ],
+ "flute": [
+  {
+   "test": "pitch, D4",
+   "want": "0 \u00b1 3",
+   "got": 0.02,
+   "unit": "cents",
+   "ok": true,
+   "note": "tuned by a measured table at D4, F4, A4 ... A6; most of these lie between its points"
+  },
+  {
+   "test": "speaks at its fundamental at D4: harmonic 2 below harmonic 1",
+   "want": "at most 0",
+   "got": -19.31,
+   "unit": "dB",
+   "ok": true,
+   "note": "a flute's low and middle registers are fundamental-strong"
+  },
+  {
+   "test": "pitch, F#4",
+   "want": "0 \u00b1 3",
+   "got": -0.16,
+   "unit": "cents",
+   "ok": true,
+   "note": "tuned by a measured table at D4, F4, A4 ... A6; most of these lie between its points"
+  },
+  {
+   "test": "speaks at its fundamental at F#4: harmonic 2 below harmonic 1",
+   "want": "at most 0",
+   "got": -20.62,
+   "unit": "dB",
+   "ok": true,
+   "note": "a flute's low and middle registers are fundamental-strong"
+  },
+  {
+   "test": "pitch, A4",
+   "want": "0 \u00b1 3",
+   "got": -0.01,
+   "unit": "cents",
+   "ok": true,
+   "note": "tuned by a measured table at D4, F4, A4 ... A6; most of these lie between its points"
+  },
+  {
+   "test": "speaks at its fundamental at A4: harmonic 2 below harmonic 1",
+   "want": "at most 0",
+   "got": -21.3,
+   "unit": "dB",
+   "ok": true,
+   "note": "a flute's low and middle registers are fundamental-strong"
+  },
+  {
+   "test": "pitch, C5",
+   "want": "0 \u00b1 3",
+   "got": 0.01,
+   "unit": "cents",
+   "ok": true,
+   "note": "tuned by a measured table at D4, F4, A4 ... A6; most of these lie between its points"
+  },
+  {
+   "test": "speaks at its fundamental at C5: harmonic 2 below harmonic 1",
+   "want": "at most 0",
+   "got": -21.74,
+   "unit": "dB",
+   "ok": true,
+   "note": "a flute's low and middle registers are fundamental-strong"
+  },
+  {
+   "test": "pitch, E5",
+   "want": "0 \u00b1 3",
+   "got": 0.18,
+   "unit": "cents",
+   "ok": true,
+   "note": "tuned by a measured table at D4, F4, A4 ... A6; most of these lie between its points"
+  },
+  {
+   "test": "speaks at its fundamental at E5: harmonic 2 below harmonic 1",
+   "want": "at most 0",
+   "got": -22.06,
+   "unit": "dB",
+   "ok": true,
+   "note": "a flute's low and middle registers are fundamental-strong"
+  },
+  {
+   "test": "pitch, G5",
+   "want": "0 \u00b1 3",
+   "got": 0.35,
+   "unit": "cents",
+   "ok": true,
+   "note": "tuned by a measured table at D4, F4, A4 ... A6; most of these lie between its points"
+  },
+  {
+   "test": "speaks at its fundamental at G5: harmonic 2 below harmonic 1",
+   "want": "at most 0",
+   "got": -22.17,
+   "unit": "dB",
+   "ok": true,
+   "note": "a flute's low and middle registers are fundamental-strong"
+  },
+  {
+   "test": "pitch, B5",
+   "want": "0 \u00b1 3",
+   "got": 0.31,
+   "unit": "cents",
+   "ok": true,
+   "note": "tuned by a measured table at D4, F4, A4 ... A6; most of these lie between its points"
+  },
+  {
+   "test": "speaks at its fundamental at B5: harmonic 2 below harmonic 1",
+   "want": "at most 0",
+   "got": -21.9,
+   "unit": "dB",
+   "ok": true,
+   "note": "a flute's low and middle registers are fundamental-strong"
+  },
+  {
+   "test": "pitch, D6",
+   "want": "0 \u00b1 3",
+   "got": -0.01,
+   "unit": "cents",
+   "ok": true,
+   "note": "tuned by a measured table at D4, F4, A4 ... A6; most of these lie between its points"
+  },
+  {
+   "test": "speaks at its fundamental at D6: harmonic 2 below harmonic 1",
+   "want": "at most 0",
+   "got": -21.18,
+   "unit": "dB",
+   "ok": true,
+   "note": "a flute's low and middle registers are fundamental-strong"
+  },
+  {
+   "test": "pitch, G6",
+   "want": "0 \u00b1 3",
+   "got": 1.02,
+   "unit": "cents",
+   "ok": true,
+   "note": "tuned by a measured table at D4, F4, A4 ... A6; most of these lie between its points"
+  },
+  {
+   "test": "speaks at its fundamental at G6: harmonic 2 below harmonic 1",
+   "want": "at most 0",
+   "got": -19.94,
+   "unit": "dB",
+   "ok": true,
+   "note": "a flute's low and middle registers are fundamental-strong"
+  },
+  {
+   "test": "pitch, A6",
+   "want": "0 \u00b1 3",
+   "got": 0.05,
+   "unit": "cents",
+   "ok": true,
+   "note": "tuned by a measured table at D4, F4, A4 ... A6; most of these lie between its points"
+  },
+  {
+   "test": "speaks at its fundamental at A6: harmonic 2 below harmonic 1",
+   "want": "at most 0",
+   "got": -18.95,
+   "unit": "dB",
+   "ok": true,
+   "note": "a flute's low and middle registers are fundamental-strong"
+  },
+  {
+   "test": "evenness: level spread across D4 to A6",
+   "want": "at most 6",
+   "got": 0.98,
+   "unit": "dB",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "tone colour at A4: harmonic 2 below harmonic 1",
+   "want": "-30 to -5",
+   "got": -21.3,
+   "unit": "dB",
+   "ok": true,
+   "note": "measured flutes: roughly 5 to 25 dB in the middle register"
+  },
+  {
+   "test": "breath noise below the tone (D5, default breath)",
+   "want": "-40 to -12",
+   "got": -31.72,
+   "unit": "dB",
+   "ok": true,
+   "note": "a wooden flute is airy; too much and it hisses, too little and it is a whistle"
+  },
+  {
+   "test": "dynamics: vel 1.0 against 0.4",
+   "want": "4 to 12",
+   "got": 5.31,
+   "unit": "dB louder",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "pitch rises when blown harder (vel 1.0 against 0.4)",
+   "want": "at least 0",
+   "got": 25.32,
+   "unit": "cents",
+   "ok": true,
+   "note": "the jet crosses faster"
+  },
+  {
+   "test": "attack (tongued): time to within 3 dB of the steady level",
+   "want": "30 to 150",
+   "got": 60.0,
+   "unit": "ms",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "vibrato rate (loudness)",
+   "want": "4.8 \u00b1 0.4",
+   "got": 4.8,
+   "unit": "per second",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "vibrato depth (loudness swing, 5th to 95th percentile)",
+   "want": "0.5 to 4",
+   "got": 1.15,
+   "unit": "dB",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "test": "overblowing: D4 fingering blown very hard sounds the octave (harmonic 2 above 1)",
+   "want": "at least 0",
+   "got": null,
+   "unit": "dB",
+   "ok": false,
+   "note": "the jet crosses fast enough to lock to the bore's second resonance; got silence: blown this hard, the model chokes"
+  }
+ ]
+}

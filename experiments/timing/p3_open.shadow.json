@@ -1,0 +1,22 @@
+{
+ "folds": [],
+ "mirror_folds": [],
+ "uniform": 0.1723076923076923,
+ "direction": [
+  {
+   "kind": "inbound",
+   "from_s": 8.0,
+   "to_s": 10.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 12.0,
+   "to_s": 14.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 14.5,
+   "to_s": 16.5
+  }
+ ]
+}

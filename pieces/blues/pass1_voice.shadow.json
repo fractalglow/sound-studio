@@ -1,0 +1,195 @@
+{
+ "folds": [
+  {
+   "a": [
+    51.0,
+    57.0
+   ],
+   "b": [
+    65.5,
+    71.5
+   ],
+   "lag_s": 14.5,
+   "affinity": 0.98,
+   "len": 7
+  },
+  {
+   "a": [
+    138.5,
+    146.0
+   ],
+   "b": [
+    153.0,
+    160.5
+   ],
+   "lag_s": 14.5,
+   "affinity": 0.93,
+   "len": 10
+  },
+  {
+   "a": [
+    184.0,
+    190.5
+   ],
+   "b": [
+    198.5,
+    205.0
+   ],
+   "lag_s": 14.5,
+   "affinity": 0.89,
+   "len": 8
+  },
+  {
+   "a": [
+    229.5,
+    235.0
+   ],
+   "b": [
+    244.0,
+    249.5
+   ],
+   "lag_s": 14.5,
+   "affinity": 0.86,
+   "len": 6
+  }
+ ],
+ "mirror_folds": [],
+ "uniform": 0.04442276999467991,
+ "direction": [
+  {
+   "kind": "outbound",
+   "from_s": 11.5,
+   "to_s": 13.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 23.0,
+   "to_s": 26.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 40.5,
+   "to_s": 42.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 42.5,
+   "to_s": 44.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 52.5,
+   "to_s": 55.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 67.0,
+   "to_s": 70.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 95.0,
+   "to_s": 97.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 100.5,
+   "to_s": 102.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 109.5,
+   "to_s": 111.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 124.5,
+   "to_s": 127.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 138.5,
+   "to_s": 140.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 140.5,
+   "to_s": 144.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 153.0,
+   "to_s": 155.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 155.0,
+   "to_s": 158.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 167.5,
+   "to_s": 170.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 173.5,
+   "to_s": 175.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 184.0,
+   "to_s": 186.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 189.5,
+   "to_s": 191.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 198.5,
+   "to_s": 201.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 204.0,
+   "to_s": 206.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 229.5,
+   "to_s": 232.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 233.5,
+   "to_s": 235.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 244.0,
+   "to_s": 246.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 248.0,
+   "to_s": 250.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 255.0,
+   "to_s": 257.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 259.5,
+   "to_s": 262.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 269.5,
+   "to_s": 273.5
+  }
+ ]
+}

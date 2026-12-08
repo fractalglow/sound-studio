@@ -1,0 +1,23 @@
+{
+ "slug": "thrushes",
+ "title": "Two Thrushes at Dusk",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-07",
+ "aim": "Two hermit thrushes in a forest of trunks, one 18.5 m from the listener and one 37.7 m, singing from the same repertoire of six song types, the far bird a little higher. They begin each to itself; then the far bird starts to answer the near bird's song with the same type, about 2.6 s later; it answers more often and sooner, until for half a minute they sing together; then the far bird leads and the near bird answers; and at the end each sings to itself again. Written for the cross-map, read by a bird ear: answers that come after their call should lie above the diagonal, slide onto it when the birds sing together, and cross below it when the far bird leads.",
+ "idea": "Colin asked for call and response twice: a blues first, then two songbirds, and to see the maps gather along one voice's time, along the other's, and as the two meet. The birds are the hermit thrush model built for this from three recordings Colin gave (the syrinx as two coupled oscillators, six song types, the forest as some 1,230 scattering trunks). Every song is physically modelled; no recorded sound is used. The matching of song types is composed: I did not check how often or how soon real hermit thrushes match a neighbour's song, so the piece makes no claim about them.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed. 79 songs by the near bird, 70 by the far bird, in 4:46. Answers written: in II with probability 0.35, 2.6 s after; in III with probability 0.85, from 2.4 s after down to 1.0 s; in IV together, within 0.15 s; in V the near bird answers 1.0 to 2.4 s after the far bird.",
+   "heard": "The bird ear found 78 songs by the near bird (two ran together) and all 70 by the far bird. The brightest offset of the far bird after the near bird, stretch by stretch: II +2.7 s (written 2.6), III +2.3 s with a broad shoulder down to about +1 s (written 2.4 sliding to 1.0), IV +0.2 s (written 0 to 0.15), V -1.9 s (written -1.0 to -2.4). In I, where nothing was written, the brightest offset is +5.5 s at 0.20, chance; in VI, a stretch of 24 s with few songs, one chance match at +8.4 s scores 0.49, the highest of the piece, and should not be read as an answer. On the diagonal itself the affinity is about 0 everywhere except IV, 0.31. The first picture was an even green lattice: every thrush song fills the same bands, so all songs looked alike (outtake ear 045). The note ear, built for strings and voices, found 46 onsets in 149 songs and a weak D major (outtake ear 044); its shadowmap of the whole piece finds no folds, and is kept as it came out.",
+   "decided": "Kept; the ear changed, not the piece. Prompted by this picture, the bird ear was centred (v0.2) and re-tested on its known answers before the piece was read again: telling the model's six song types apart it scored 0.990 against 0.995 before, and on the real bird 0.898 against 0.946, but the gap between same and different songs widened two to three times. Both results are in bird_ear.py. With v0.1 the offsets were II +2.7, III +2.0, IV +0.2, V -1.8 s. The cross-map pictures are song maps (each song held until the bird's next, brightness the affinity squared); the offsets are measured moment by moment, at 0.1 s."
+  }
+ ],
+ "solos": [
+  "pass1_near.score.json",
+  "pass1_far.score.json",
+  "the_repertoire.score.json"
+ ],
+ "reading": "My reading, not a measurement. The answers are there, each where it was written, to a tenth of a second or two, and the together stretch is the only place the diagonal lights. What the whole maps show best is something I did not write for: each bird against itself draws a clear diagonal and a chequer of its six songs, because neither bird sings the same type twice running, as written, and the far bird's map has bands where it falls silent. Between the two birds the matches are a scatter near the diagonal rather than a stripe, because a bird answers one song in three, then most, and a song lasts under two seconds. The meeting is clearer in the curves below than in the square. It sounds, in the forest, like two birds at a distance from each other; whether it sounds like two birds listening to each other is for an ear that is not mine."
+}

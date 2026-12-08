@@ -1,0 +1,344 @@
+{
+ "from above": {
+  "sounds": 5,
+  "kinds": {
+   "pure, short": 4,
+   "harmonic": 1
+  },
+  "range": [
+   "D5",
+   "G6"
+  ],
+  "in_key": 0.8,
+  "median_step": 3.5,
+  "melody": false,
+  "why_not": [
+   "80% in key, no more than chance would give (p = 0.46)"
+  ],
+  "first": [
+   {
+    "t": 0.0,
+    "note": "F#6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 7.004,
+    "note": "G6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 8.202,
+    "note": "F6",
+    "kind": "pure, short"
+   },
+   {
+    "t": 15.999,
+    "note": "G5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 18.01,
+    "note": "D5",
+    "kind": "harmonic"
+   }
+  ]
+ },
+ "from below": {
+  "sounds": 9,
+  "kinds": {
+   "harmonic": 8,
+   "struck": 1
+  },
+  "range": [
+   "F2",
+   "E3"
+  ],
+  "in_key": 1.0,
+  "median_step": 6.0,
+  "melody": false,
+  "why_not": [
+   "median step 6 semitones"
+  ],
+  "first": [
+   {
+    "t": 0.51,
+    "note": "E3",
+    "kind": "harmonic"
+   },
+   {
+    "t": 2.51,
+    "note": "F2",
+    "kind": "harmonic"
+   },
+   {
+    "t": 4.51,
+    "note": "C3",
+    "kind": "harmonic"
+   },
+   {
+    "t": 6.51,
+    "note": "B2",
+    "kind": "harmonic"
+   },
+   {
+    "t": 9.51,
+    "note": "E3",
+    "kind": "harmonic"
+   },
+   {
+    "t": 11.51,
+    "note": "F2",
+    "kind": "harmonic"
+   },
+   {
+    "t": 13.51,
+    "note": "C3",
+    "kind": "harmonic"
+   },
+   {
+    "t": 15.5,
+    "note": "B2",
+    "kind": "harmonic"
+   },
+   {
+    "t": 18.01,
+    "note": "A2",
+    "kind": "struck"
+   }
+  ]
+ },
+ "from the left": {
+  "sounds": 20,
+  "kinds": {
+   "pure, short": 1,
+   "harmonic": 19
+  },
+  "range": [
+   "E4",
+   "B5"
+  ],
+  "in_key": 1.0,
+  "median_step": 3.0,
+  "melody": true,
+  "why_not": [],
+  "first": [
+   {
+    "t": 0.003,
+    "note": "B5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 0.51,
+    "note": "G5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 1.01,
+    "note": "E5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 1.51,
+    "note": "C5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 2.0,
+    "note": "A4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 3.5,
+    "note": "F4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 4.01,
+    "note": "A4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 6.0,
+    "note": "G4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 6.51,
+    "note": "E4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 8.5,
+    "note": "B4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 9.01,
+    "note": "D5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 10.01,
+    "note": "E5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 10.51,
+    "note": "C5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 11.0,
+    "note": "A4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 12.5,
+    "note": "F4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 13.01,
+    "note": "A4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 15.0,
+    "note": "G4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 15.5,
+    "note": "E4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 17.5,
+    "note": "B4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 18.01,
+    "note": "D5",
+    "kind": "harmonic"
+   }
+  ]
+ },
+ "from the right": {
+  "sounds": 20,
+  "kinds": {
+   "pure, short": 1,
+   "harmonic": 19
+  },
+  "range": [
+   "E4",
+   "B5"
+  ],
+  "in_key": 1.0,
+  "median_step": 3.0,
+  "melody": true,
+  "why_not": [],
+  "first": [
+   {
+    "t": 0.003,
+    "note": "B5",
+    "kind": "pure, short"
+   },
+   {
+    "t": 0.51,
+    "note": "G5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 1.01,
+    "note": "E5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 1.51,
+    "note": "C5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 2.0,
+    "note": "A4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 3.5,
+    "note": "F4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 4.01,
+    "note": "A4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 6.0,
+    "note": "G4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 6.51,
+    "note": "E4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 8.5,
+    "note": "B4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 9.01,
+    "note": "D5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 10.01,
+    "note": "E5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 10.51,
+    "note": "C5",
+    "kind": "harmonic"
+   },
+   {
+    "t": 11.0,
+    "note": "A4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 12.5,
+    "note": "F4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 13.01,
+    "note": "A4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 15.0,
+    "note": "G4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 15.5,
+    "note": "E4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 17.5,
+    "note": "B4",
+    "kind": "harmonic"
+   },
+   {
+    "t": 18.01,
+    "note": "D5",
+    "kind": "harmonic"
+   }
+  ]
+ }
+}

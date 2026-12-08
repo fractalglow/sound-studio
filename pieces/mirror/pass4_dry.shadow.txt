@@ -1,0 +1,27 @@
+SHADOWMAP: Phase and Mirror, pass 4, read with no room
+4:35.1 in 551 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 3% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (20): stretches that return.
+  0:01.0-0:07.0 folds onto 0:37.0-0:43.0 (36 s later, affinity 0.88)
+  0:01.5-0:07.0 folds onto 0:31.5-0:37.0 (30 s later, affinity 0.82)
+  0:07.0-0:20.5 folds onto 0:13.0-0:26.5 (6 s later, affinity 0.94)
+  0:07.5-0:19.5 folds onto 0:31.5-0:43.5 (24 s later, affinity 0.84)
+  0:19.5-0:26.5 folds onto 0:31.5-0:38.5 (12 s later, affinity 0.84)
+  0:27.0-0:37.0 folds onto 0:33.0-0:43.0 (6 s later, affinity 0.92)
+  0:45.5-0:54.5 folds onto 0:51.5-1:00.5 (6 s later, affinity 0.92)
+  1:00.0-1:13.5 folds onto 1:06.0-1:19.5 (6 s later, affinity 0.92)
+  1:18.5-1:30.5 folds onto 1:24.5-1:36.5 (6 s later, affinity 0.95)
+  1:37.0-1:43.0 folds onto 1:43.0-1:49.0 (6 s later, affinity 0.89)
+  1:37.5-1:43.0 folds onto 1:49.5-1:55.0 (12 s later, affinity 0.85)
+  1:43.5-1:49.5 folds onto 1:49.5-1:55.5 (6 s later, affinity 0.85)
+Mirror folds (44): stretches that return reversed.
+  0:00.5-0:10.5 mirrors 4:18.0-4:28.0 (affinity 0.96)
+  0:00.5-0:10.5 mirrors 3:54.0-4:04.0 (affinity 0.87)
+  0:00.5-0:06.0 mirrors 4:04.5-4:10.0 (affinity 0.88)
+  0:00.5-0:04.0 mirrors 4:12.5-4:16.0 (affinity 0.95)
+  0:01.0-0:04.0 mirrors 3:48.5-3:51.5 (affinity 0.82)
+  0:05.0-0:08.0 mirrors 0:18.5-0:21.5 (affinity 0.76)
+Most compressed time (resembles most of the rest): 0:42.5-0:43.5, 0:47.0-0:49.0, 0:53.5-0:54.5, 0:56.0-0:56.5, 0:58.0-0:59.0, 0:59.5-1:01.0
+Most open time (resembles least): 0:04.5-0:05.0, 0:31.0-0:31.5, 1:34.5-1:37.0, 1:49.5-1:50.5, 1:52.0-2:01.0, 2:01.5-2:03.0
+Direction, relative to F# minor's tonic triad: outbound 0:27.5-0:30.0; outbound 0:30.5-0:32.5; balanced 0:36.5-0:38.5; balanced 0:41.0-0:43.0; inbound 0:43.0-0:45.5; outbound 0:45.5-0:47.5; outbound 1:19.0-1:21.0; inbound 1:21.5-1:24.0; outbound 1:30.0-1:33.5; inbound 1:37.5-1:40.0; inbound 1:41.5-1:43.5; outbound 2:10.5-2:12.5; inbound 2:12.5-2:15.0; outbound 2:15.0-2:17.0

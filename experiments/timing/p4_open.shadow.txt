@@ -1,0 +1,10 @@
+SHADOWMAP: p4_open
+0:23.4 in 47 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 31% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds: none (no stretch of 3 s returns with affinity >= 0.75 standing 0.15 above its surroundings).
+Mirror folds (1): stretches that return reversed.
+  0:02.0-0:05.5 mirrors 0:07.5-0:11.0 (affinity 0.81)
+Most compressed time (resembles most of the rest): 0:00.0-0:01.0, 0:01.5-0:02.0, 0:08.5-0:09.0
+Most open time (resembles least): 0:05.0-0:06.0, 0:21.5-0:22.5
+Direction, relative to G major's tonic triad: inbound 0:01.0-0:03.0; outbound 0:03.0-0:07.0; inbound 0:07.0-0:11.0; outbound 0:14.0-0:16.0; balanced 0:16.5-0:18.5; inbound 0:19.5-0:22.5

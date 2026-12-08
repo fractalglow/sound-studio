@@ -1,0 +1,22 @@
+UNDER THE NOTE: A4 in pass2.wav
+19 onsets of A4 kept by the ear. Measurements only.
+
+  0:00.5  beneath: C G            without A: C5       with it: Am7
+  0:04.5  beneath: E C G          without A: C        with it: Am7
+  0:08.5  beneath: C F            without A: F5       with it: F
+  0:12.5  beneath: C F            without A: F5       with it: F
+  0:16.5  beneath: D F#           without A: -        with it: D
+  0:20.5  beneath: D F#           without A: -        with it: D
+  0:24.5  beneath: D# B           without A: -        with it: B7
+  0:28.5  beneath: D# B           without A: -        with it: B7
+  0:32.5  beneath: B E            without A: E5       with it: Esus4
+  0:36.5  beneath: B E            without A: E5       with it: Esus4
+  0:40.5  beneath: D# A# G        without A: D#       with it: -
+  0:44.5  beneath: G D#           without A: -        with it: -
+  0:48.0  beneath: E D F#         without A: -        with it: Dsus2
+  0:48.5  beneath: D E F          without A: -        with it: Dsus2
+  0:52.0  beneath: E D C          without A: -        with it: Dsus2
+  0:52.5  beneath: D E F C        without A: -        with it: Dsus2
+  0:56.5  beneath: E C G          without A: C        with it: Am7
+  1:00.5  beneath: E C G          without A: C        with it: Am7
+  1:04.5  beneath: E C G          without A: C        with it: Am7

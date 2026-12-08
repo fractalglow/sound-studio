@@ -1,0 +1,18 @@
+RAYS: Held, pass 2
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 97 sounds (97 pure, short), C#5 to G#7, 96% in key, median step 7. Not melody: median step 7 semitones.
+  0:03.3 G7  0:05.5 G#7  0:08.2 C#5  0:08.3 C#5  0:08.4 C#5  0:09.0 C#5  0:09.1 C#5  0:09.4 C#5  0:10.2 C#5  0:12.1 D6  0:12.2 A6  0:12.2 A6  0:12.3 A6  0:12.4 D6  0:12.6 D6  0:12.7 A6 ...
+From below: 1 sounds; too few to read.
+From the left: 28 sounds (27 pure, short, 1 harmonic), C#5 to G5, 96% in key, median step 0. Not melody: only 2 pitch class(es) carry 8%+.
+  0:06.0 G5  0:08.2 C#5  0:08.3 C#5  0:08.4 C#5  0:09.0 C#5  0:09.1 C#5  0:09.4 C#5  0:10.2 C#5  0:14.1 C#5  0:14.4 D5  0:14.6 D5  0:14.9 D5  0:15.1 D#5  0:15.4 D5  0:15.7 D5  0:15.9 D5 ...
+From the right: 27 sounds (27 pure, short), C#5 to D#5, 96% in key, median step 0. Not melody: only 2 pitch class(es) carry 8%+.
+  0:08.2 C#5  0:08.3 C#5  0:08.4 C#5  0:09.0 C#5  0:09.1 C#5  0:09.4 C#5  0:10.2 C#5  0:14.1 C#5  0:14.4 D5  0:14.6 D5  0:14.9 D5  0:15.1 D#5  0:15.4 D5  0:15.7 D5  0:15.9 D5  0:16.5 D5 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 7%
+  from above / from the right: 7%
+  from below / from the left: 0%
+  from below / from the right: 0%
+  from the left / from the right: 96%

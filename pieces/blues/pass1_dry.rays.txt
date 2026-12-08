@@ -1,0 +1,19 @@
+RAYS: Call and Response, pass 1, with no room
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 41 sounds (32 harmonic, 7 pure, short, 2 pure, long), E4 to E6, median step 3. Not melody: no key to relate to.
+  0:01.4 E4  0:03.2 E4  0:04.6 E4  0:05.1 G4  0:05.5 G#4  0:06.0 E6  0:10.1 A#5  0:12.8 F5  0:23.2 C5  0:24.6 A#5  0:27.3 F5  0:54.1 G5  1:08.7 G5  1:09.6 E5  1:09.7 E5  1:20.5 G5 ...
+From below: 588 sounds (588 harmonic), D2 to G3, median step 2. Not melody: no key to relate to.
+  0:00.5 E2  0:01.1 G#2  0:01.4 B2  0:02.0 C#3  0:02.3 D3  0:02.9 C#3  0:03.2 B2  0:03.8 G#2  0:04.2 E2  0:04.8 G#2  0:05.1 B2  0:05.7 C#3  0:06.0 D3  0:06.6 C#3  0:06.9 B2  0:07.5 G#2 ...
+From the left: 61 sounds (55 harmonic, 3 pure, short, 3 pure, long), D4 to A5, median step 3. Not melody: no key to relate to.
+  0:01.4 E4  0:03.2 E4  0:04.6 E4  0:05.1 G4  0:05.5 G#4  0:06.9 E4  0:08.7 C5  0:10.1 A4  0:12.8 G5  0:13.2 A4  0:22.3 A4  0:23.2 C5  0:24.6 A4  0:25.1 G4  0:26.0 E4  0:27.3 F5 ...
+From the right: 64 sounds (61 harmonic, 3 pure, long), D4 to G5, median step 3. Not melody: no key to relate to.
+  0:01.4 E4  0:03.2 E4  0:04.6 E4  0:05.1 G4  0:05.5 G#4  0:08.7 C5  0:10.1 A4  0:12.8 G5  0:13.2 A4  0:16.0 C5  0:17.3 A4  0:20.1 G4  0:20.5 A4  0:23.2 C5  0:27.8 A4  0:30.5 C5 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 42%
+  from above / from the right: 27%
+  from below / from the left: 0%
+  from below / from the right: 0%
+  from the left / from the right: 44%

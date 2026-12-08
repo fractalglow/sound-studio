@@ -1,0 +1,1 @@
+{"title": "beats", "length": 13, "events": [{"t": 0.05, "src": "synth", "patch": "pure", "note": "A4", "len": 12}, {"t": 0.05, "src": "synth", "patch": "pure", "note": "A4", "cents": 4, "len": 12}], "gain_db": 0, "patches": {"pure": {"osc": [{"wave": "sine"}], "amp": {"a": 0.01, "d": 1, "s": 1, "r": 0.5}}}}

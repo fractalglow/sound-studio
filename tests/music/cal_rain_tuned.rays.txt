@@ -1,0 +1,19 @@
+RAYS: tuned rain (one voice)
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 16 sounds (16 pure, short), A4 to G5, 100% in key, median step 2. MELODY.
+  0:00.5 A4  0:01.0 C5  0:01.5 D5  0:02.0 E5  0:02.5 G5  0:03.0 E5  0:03.5 D5  0:04.0 C5  0:04.5 A4  0:05.0 C5  0:05.5 D5  0:06.0 E5  0:06.5 D5  0:07.0 C5  0:07.5 A4  0:08.0 A4
+From below: 16 sounds (16 pure, short), A4 to G5, 100% in key, median step 2. MELODY.
+  0:00.5 A4  0:01.0 C5  0:01.5 D5  0:02.0 E5  0:02.5 G5  0:03.0 E5  0:03.5 D5  0:04.0 C5  0:04.5 A4  0:05.0 C5  0:05.5 D5  0:06.0 E5  0:06.5 D5  0:07.0 C5  0:07.5 A4  0:08.0 A4
+From the left: 16 sounds (16 pure, short), A4 to G5, 100% in key, median step 2. MELODY.
+  0:00.5 A4  0:01.0 C5  0:01.5 D5  0:02.0 E5  0:02.5 G5  0:03.0 E5  0:03.5 D5  0:04.0 C5  0:04.5 A4  0:05.0 C5  0:05.5 D5  0:06.0 E5  0:06.5 D5  0:07.0 C5  0:07.5 A4  0:08.0 A4
+From the right: 16 sounds (16 pure, short), A4 to G5, 100% in key, median step 2. MELODY.
+  0:00.5 A4  0:01.0 C5  0:01.5 D5  0:02.0 E5  0:02.5 G5  0:03.0 E5  0:03.5 D5  0:04.0 C5  0:04.5 A4  0:05.0 C5  0:05.5 D5  0:06.0 E5  0:06.5 D5  0:07.0 C5  0:07.5 A4  0:08.0 A4
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 100%
+  from above / from the left: 100%
+  from above / from the right: 100%
+  from below / from the left: 100%
+  from below / from the right: 100%
+  from the left / from the right: 100%

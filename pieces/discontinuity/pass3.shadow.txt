@@ -1,0 +1,20 @@
+SHADOWMAP: Discontinuity Blues, pass 3
+6:00.1 in 721 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 4% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (12): stretches that return.
+  1:25.5-1:34.5 folds onto 2:01.5-2:10.5 (36 s later, affinity 0.85)
+  1:41.5-1:47.0 folds onto 2:17.5-2:23.0 (36 s later, affinity 0.81)
+  1:57.5-2:03.0 folds onto 2:33.5-2:39.0 (36 s later, affinity 0.81)
+  2:07.0-2:12.5 folds onto 2:43.0-2:48.5 (36 s later, affinity 0.79)
+  2:15.5-2:21.0 folds onto 2:51.5-2:57.0 (36 s later, affinity 0.86)
+  3:49.0-3:56.0 folds onto 4:25.0-4:32.0 (36 s later, affinity 0.87)
+  3:50.5-3:56.5 folds onto 5:14.5-5:20.5 (84 s later, affinity 0.88)
+  3:57.0-4:04.5 folds onto 5:21.0-5:28.5 (84 s later, affinity 0.87)
+  4:15.5-4:21.0 folds onto 4:51.5-4:57.0 (36 s later, affinity 0.85)
+  4:26.0-4:31.5 folds onto 5:14.0-5:19.5 (48 s later, affinity 0.87)
+  4:43.5-4:49.0 folds onto 5:31.5-5:37.0 (48 s later, affinity 0.86)
+  4:51.5-4:58.5 folds onto 4:57.5-5:04.5 (6 s later, affinity 0.84)
+Most compressed time (resembles most of the rest): 0:05.0-0:10.5, 0:25.5-0:27.5, 0:33.5-0:36.5, 0:37.0-0:37.5, 1:00.0-1:04.0, 1:10.0-1:14.0
+Most open time (resembles least): 0:01.0-0:04.0, 1:45.0-1:47.0, 3:20.5-3:21.0, 3:32.5-3:35.5, 3:57.5-3:58.5, 4:14.5-4:21.0
+Direction, relative to B minor's tonic triad: outbound 0:01.5-0:04.0; inbound 0:04.0-0:06.5; inbound 0:09.0-0:11.0; outbound 0:11.0-0:14.0; inbound 0:14.5-0:17.0; inbound 0:19.5-0:21.5; inbound 0:22.5-0:25.0; outbound 0:28.5-0:31.0; inbound 0:31.5-0:33.5; outbound 0:37.5-0:40.0; inbound 0:40.5-0:42.5; outbound 0:42.5-0:44.5; inbound 0:44.5-0:47.0; inbound 0:48.0-0:50.0

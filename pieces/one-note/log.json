@@ -1,0 +1,29 @@
+{
+ "slug": "one-note",
+ "title": "One Note",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-03",
+ "aim": "A never moves. The world beneath it changes what it is: home, then warmth, then openness, longing, suspense, estrangement, and home again: the same note, heard after everything it has been.",
+ "idea": "The second piece: relational constitution turned into feeling. The same A4 is struck at the start of every bar for a minute and a quarter; nothing about it changes. Beneath it, a slow roll and a fingerpicked chord, eight seconds each: Am (A is the root: home), F (the third: warmth), D (the fifth: openness), B7 (the seventh: longing), Esus4 (the fourth: suspense), Eb (outside the chord: estrangement, with rain), Dm (the fifth again: turning back), Am (home, after everything). Every voicing leaves A out, so the only A is the one note. Water sings A at home.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed, with A struck together with each chord.",
+   "heard": "The ear lost the note. Struck at the same instant as the bass, A4 was taken for the bass's own overtone: the 5th harmonic of F2, the 3rd of D3. Physically, A is inside those chords. The ear's list of roles had no A in it at all.",
+   "decided": "Let the chord speak first and A answer into it half a beat later. That is also closer to the aim: the world changes, and then the note sounds into what it has become."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "A answers each chord half a beat after it.",
+   "heard": "A heard at 19 onsets. A new measurement, under_the_note.py, names what sounds beneath each one, with and without A: Am7 (a phantom G, an overtone), F, D, B7, Esus4, nothing at all for Eb (no chord fits A over it: outside), Dsus2 where I wrote Dm (overtones of the bass), Am7. Without A, F and Esus4 are bare fifths and D and B7 cannot be named: the note completes the chord as much as the chord gives the note its role. The main ear names only 5 chords, because these voicings have two pitch classes once octave doublings are folded in (ear 033, open).",
+   "decided": "Kept. The ear's difficulty is the piece's subject, so I left it showing rather than adding A to the voicings."
+  }
+ ],
+ "solos": [
+  "the_note_alone.score.json",
+  "everything_but_the_note.score.json"
+ ],
+ "reading": "My reading, not a measurement: A cannot change and still becomes seven things. What I did not expect was the reverse, which the ear found by failing: the chords need A too. F and C alone are an open fifth until A arrives; then they are F major. The note is made by the world it sounds in, and it makes that world. \"Everything but the note\" plays the world with the A taken out."
+}

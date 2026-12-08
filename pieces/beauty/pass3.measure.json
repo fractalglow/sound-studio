@@ -1,0 +1,43 @@
+{
+ "I, designed 1/s": {
+  "measured_hz": 1.0,
+  "depth": 0.54
+ },
+ "I, designed 0.5/s": {
+  "measured_hz": 0.5,
+  "depth": 0.54
+ },
+ "I, designed 0.25/s": {
+  "measured_hz": 0.25,
+  "depth": 0.75
+ },
+ "IV, designed 0.5/s": {
+  "measured_hz": 0.523,
+  "depth": 0.82
+ },
+ "IV, designed 0 (agreed)": {
+  "measured_hz": 0.154,
+  "depth": 0.01
+ },
+ "IV, agreed: envelope depth only": 0.01,
+ "drone + nature's seventh": {
+  "fluctuation": 0.04,
+  "strongest_rate_hz": 1.14
+ },
+ "drone + nature's seventh + the tempered C": {
+  "fluctuation": 0.413,
+  "strongest_rate_hz": 9.34
+ },
+ "in the piece: the piano's C against the drone": {
+  "fluctuation": 0.714,
+  "strongest_rate_hz": 8.3
+ },
+ "in the piece: after the C has faded": {
+  "fluctuation": 0.026,
+  "strongest_rate_hz": 24.03
+ },
+ "in the piece: the chord built, before the C": {
+  "fluctuation": 0.043,
+  "strongest_rate_hz": 24.03
+ }
+}

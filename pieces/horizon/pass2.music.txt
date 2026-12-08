@@ -1,0 +1,50 @@
+MUSIC: Toward the Moving Horizon, pass 2
+Length 182.18 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 791 pitched sounds kept; 769 loud enough to weigh: 562 pure, short, 125 harmonic, 44 struck, 38 pure, long; 22 more too faint to weigh (40 dB under the loudest).
+Key: C# major (r = 0.8), next F# major (0.63).
+Pulse: every 0.454 s (132.0 per minute); it catches 70% of sound onsets (a random grid would catch 18%).
+
+Lines (sounds that hang together): 52 of 4+ sounds; 9 heard as melody by the rule.
+  Texture: 39 lines of short pure (drop-like) sounds, 376 sounds in all, 60% in key, median steps 0.0, 0.0, 0.0, 0.0, 2.0, 0.0... semitones; none heard as melody.
+  Line 1: 24 sounds (24 pure, short), G#6 to A#8, right 0.39, 2:03.2 to 2:12.7. In key 96%, on the pulse 29%, median step 0 semitones (1 steps, 7 leaps).
+    MELODY. 50% of its notes are tones of the chord beneath.
+    2:03.2 G#6  2:05.5 C#7  2:08.2 F#7  2:09.5 F8  2:09.5 F8  2:09.6 F8  2:09.7 F8  2:09.7 F8  2:09.7 A#8  2:09.8 A#8  2:09.9 A#8  2:10.0 F8  2:10.1 F8  2:10.2 F8  2:10.2 F8  2:10.3 F8  2:10.4 F8  2:10.5 F8  2:10.6 F8  2:10.8 F8  2:11.8 A8  2:12.2 A#8  2:12.4 A#8  2:12.7 C#8
+    diminuendo 2:05.5 to 2:09.9, -14.4 dB
+  Line 2: 22 sounds (22 pure, short), A#5 to A#8, right 0.32, 2:15.5 to 2:27.9. In key 86%, on the pulse 14%, median step 1 semitones (4 steps, 8 leaps).
+    MELODY.
+    2:15.5 G6  2:15.8 D7  2:20.0 C#7  2:20.5 C#6  2:20.9 D#6  2:22.7 A#5  2:22.8 C#6  2:23.7 C#7  2:24.2 F8  2:24.3 F8  2:24.4 F8  2:24.5 F8  2:24.6 F8  2:24.7 F8  2:24.8 A#8  2:24.9 A#8  2:25.2 A#8  2:25.3 A#8  2:25.5 A#8  2:26.4 A8  2:26.9 A#8  2:27.9 F8
+    crescendo 2:20.5 to 2:23.7, +16.6 dB
+    crescendo 2:24.8 to 2:27.9, +12.8 dB
+  Line 3: 18 sounds (18 pure, short), G#6 to C#9, right 0.4, 2:20.0 to 2:27.3. In key 94%, on the pulse 0%, median step 0 semitones (0 steps, 6 leaps).
+    MELODY.
+    2:20.0 C#8  2:20.5 G#6  2:22.7 F7  2:24.0 A#8  2:24.1 A#8  2:24.2 A#8  2:24.2 A#8  2:24.2 A#8  2:24.6 A#8  2:24.7 A#8  2:24.7 A#8  2:24.8 F8  2:24.9 F8  2:25.0 F8  2:25.2 F8  2:25.2 F8  2:26.4 C#9  2:27.3 A8
+  Line 4: 18 sounds (18 pure, short), G#5 to C#7, left 0.21, 2:24.6 to 2:39.1. In key 94%, on the pulse 0%, median step 2 semitones (4 steps, 7 leaps).
+    MELODY. 0% of its notes are tones of the chord beneath.
+    2:24.6 D#6  2:25.0 G#6  2:25.9 G#5  2:26.4 C#7  2:26.8 C#6  2:27.3 F6  2:27.7 D#6  2:29.1 F6  2:29.5 F6  2:30.0 F6  2:31.8 F6  2:32.3 D#6  2:34.5 F6  2:35.5 F6  2:35.9 D6  2:36.4 F6  2:37.3 F6  2:39.1 F6
+    diminuendo 2:25.9 to 2:29.1, -20.5 dB
+  Line 5: 9 sounds (9 harmonic), D#5 to B6, right 0.3, 1:38.2 to 1:50.0. In key 78%, on the pulse 0%, median step 5 semitones (1 steps, 5 leaps).
+    Not melody: 78% in key, no more than chance (58%) would give for 9 sounds (p = 0.20).
+  Line 6: 12 sounds (12 pure, short), G#8 to A#8, right 0.4, 2:05.5 to 2:12.7. In key 92%, on the pulse 25%, median step 0 semitones (2 steps, 0 leaps).
+    MELODY. 100% of its notes are tones of the chord beneath.
+    2:05.5 G#8  2:09.5 A#8  2:09.5 A#8  2:09.6 A#8  2:09.7 A#8  2:09.9 A#8  2:09.9 A#8  2:10.1 A#8  2:10.2 A#8  2:10.3 A#8  2:10.6 A#8  2:12.7 A8
+    crescendo 2:09.5 to 2:12.7, +10.5 dB
+  Line 7: 11 sounds (11 pure, short), F8 to C9, right 0.43, 2:05.5 to 2:12.7. In key 100%, on the pulse 36%, median step 0 semitones (2 steps, 2 leaps).
+    MELODY. 100% of its notes are tones of the chord beneath.
+    2:05.5 G#8  2:09.7 A#8  2:09.7 A#8  2:09.8 F8  2:09.8 F8  2:09.9 A#8  2:10.2 A#8  2:10.3 A#8  2:10.7 A#8  2:10.8 A#8  2:12.7 C9
+    crescendo 2:05.5 to 2:09.8, +13.1 dB
+  Line 8: 10 sounds (10 pure, short), A#7 to D#9, right 0.34, 2:09.9 to 2:15.5. In key 100%, on the pulse 20%, median step 0 semitones (2 steps, 2 leaps).
+    MELODY.
+    2:09.9 A#8  2:09.9 A#8  2:10.2 A#8  2:10.3 A#8  2:10.6 A#8  2:12.7 C9  2:13.6 C9  2:14.2 A#8  2:14.5 D#9  2:15.5 A#7
+
+Chords: 13 named, 3 unnamed: 0:50.9 E  1:20.0 D#dim/F#  1:27.3 F#  1:40.0 F#5  1:41.8 Bmaj7  1:47.3 D#7  1:54.6 B5  1:56.4 C#  2:01.8 F#maj7/C#  2:03.6 G#sus4  2:16.4 G#5  2:32.7 D#  2:38.2 G#maj7
+  chords: crescendo 1:47.3 to 2:10.9, +16.1 dB
+
+Roles (relational constitution: the same pitch made different things by what sounds with it):
+  G#: third of E (0:51.8); outside the chord of D#7 (1:47.3); root of G#5 (2:18.2); root of G#maj7 (2:40.0)
+  D#: outside the chord of F#5 (1:40.0); outside the chord of B5 (1:54.6); root of D# (2:35.0); fifth of G#maj7 (2:39.6)
+  C#: seventh of D#7 (1:49.1); outside the chord of B5 (1:54.6); fourth (sus4) of G#sus4 (2:04.5)
+  A#: seventh of Bmaj7 (1:42.7); outside the chord of G#maj7 (2:38.2)
+  F#: third of D#7 (1:49.1); fifth of B5 (1:55.5)
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

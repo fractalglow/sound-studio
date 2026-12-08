@@ -1,0 +1,19 @@
+RAYS: What Remains Between Us, pass 1
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 133 sounds (130 pure, short, 3 harmonic), B4 to F#7, 97% in key, median step 2. MELODY.
+  0:00.5 B4  0:01.6 D5  0:04.0 C#5  0:04.1 D5  0:05.6 A6  0:09.5 A6  0:10.5 F#6  0:11.5 E6  0:11.6 A6  0:12.6 D6  0:13.5 E6  0:21.6 A6  0:22.6 D6  0:25.6 D#6  0:26.6 F#6  0:27.6 A6 ...
+From below: 12 sounds (8 struck, 3 harmonic, 1 pure, long), C2 to B4, 58% in key, median step 3. Not melody: 58% in key, no more than chance would give (p = 0.82).
+  0:00.5 B4  0:00.7 D2  0:04.7 D#2  0:12.6 A2  0:20.7 B2  0:25.0 C2  0:28.6 G#2  0:36.7 D#2  0:41.0 C2  1:35.6 D2  3:54.7 D2  4:28.7 D2
+From the left: 28 sounds (21 pure, short, 7 harmonic), G#4 to E5, 93% in key, median step 1. MELODY.
+  0:00.5 B4  0:04.5 B4  0:05.6 A4  0:10.6 B4  0:11.6 A4  0:13.6 A4  0:16.5 B4  0:17.6 D5  0:17.7 D5  0:20.1 D5  0:20.1 D5  0:20.6 B4  0:32.5 B4  0:33.7 C#5  0:36.1 D5  0:40.5 E5 ...
+From the right: 52 sounds (40 pure, short, 11 harmonic, 1 pure, long), G#4 to G5, 92% in key, median step 1. MELODY.
+  0:00.5 B4  0:01.6 D5  0:02.5 E5  0:04.0 C#5  0:04.1 D5  0:14.5 B4  0:16.5 B4  0:17.6 D5  0:17.7 D5  0:20.1 D5  0:20.1 D5  0:33.6 D5  0:33.7 C#5  0:36.1 D5  0:46.6 D5  0:49.6 D5 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 1%
+  from above / from the left: 1%
+  from above / from the right: 8%
+  from below / from the left: 3%
+  from below / from the right: 2%
+  from the left / from the right: 18%

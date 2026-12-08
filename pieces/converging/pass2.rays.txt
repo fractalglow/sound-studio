@@ -1,0 +1,19 @@
+RAYS: Converging, pass 2
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 6 sounds (6 pure, short), C#6 to A#7, 50% in key, median step 3. Not melody: 50% in key, no more than chance would give (p = 0.80).
+  0:00.0 E6  0:01.7 F6  0:03.6 E6  0:19.2 C#6  0:42.7 C7  1:03.5 A#7
+From below: 25 sounds (17 struck, 4 harmonic, 4 pure, long), G2 to G2, 100% in key, median step 0. Not melody: only 1 pitch class(es) carry 8%+.
+  0:00.1 G2  0:03.6 G2  0:07.3 G2  0:10.9 G2  0:14.6 G2  0:18.2 G2  0:21.8 G2  0:25.4 G2  0:29.1 G2  0:32.7 G2  0:36.4 G2  0:40.0 G2  0:43.6 G2  0:47.3 G2  0:50.9 G2  0:54.5 G2 ...
+From the left: 60 sounds (58 harmonic, 2 pure, short), D4 to A5, 100% in key, median step 2. MELODY.
+  0:00.1 A5  0:03.6 A5  0:07.3 G4  0:08.2 B4  0:09.1 D5  0:10.9 C5  0:11.8 B4  0:12.7 A4  0:14.6 B4  0:15.5 A4  0:16.4 G4  0:17.3 E4  0:18.2 D4  0:20.0 G4  0:36.4 G4  0:37.3 B4 ...
+From the right: 69 sounds (67 harmonic, 2 pure, short), D4 to A5, 100% in key, median step 2. MELODY.
+  0:00.1 A5  0:03.6 A5  0:07.3 G4  0:08.2 B4  0:09.1 D5  0:10.9 C5  0:11.8 B4  0:12.7 A4  0:14.6 B4  0:15.5 A4  0:16.4 G4  0:17.3 E4  0:18.2 D4  0:20.0 G4  0:21.8 G4  0:22.7 A4 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 0%
+  from above / from the right: 0%
+  from below / from the left: 0%
+  from below / from the right: 0%
+  from the left / from the right: 70%

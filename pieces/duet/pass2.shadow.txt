@@ -1,0 +1,10 @@
+SHADOWMAP: First Duet, pass 2
+1:49.2 in 219 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 7% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds: none (no stretch of 3 s returns with affinity >= 0.75 standing 0.15 above its surroundings).
+Mirror folds (1): stretches that return reversed.
+  0:11.5-0:16.0 mirrors 1:11.5-1:16.0 (affinity 0.87)
+Most compressed time (resembles most of the rest): 0:00.5-0:01.5, 0:14.0-0:16.0, 0:57.0-0:58.0, 1:06.0-1:07.0, 1:14.0-1:17.0, 1:18.5-1:20.5
+Most open time (resembles least): 0:17.5-0:18.5, 0:19.0-0:22.5, 0:23.5-0:24.5, 0:25.0-0:25.5, 0:42.0-0:44.0, 1:27.0-1:29.5
+Direction, relative to A minor's tonic triad: inbound 0:10.0-0:14.0; inbound 0:15.0-0:17.0; inbound 0:40.5-0:42.5; outbound 0:59.0-1:01.0; inbound 1:01.5-1:03.5; inbound 1:10.5-1:12.5; balanced 1:12.5-1:15.0; outbound 1:17.0-1:19.5; outbound 1:21.0-1:23.5; inbound 1:23.5-1:25.5; outbound 1:26.0-1:28.5

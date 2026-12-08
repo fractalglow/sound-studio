@@ -1,0 +1,14 @@
+SHADOWMAP: The Slope of the Fold, pass 2
+2:31.9 in 304 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 12% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (2): stretches that return.
+  0:33.0-0:40.5 folds onto 2:08.0-2:15.5 (95 s later, affinity 0.89)
+  1:02.5-1:08.0 folds onto 1:18.0-1:23.5 (15.5 s later, affinity 0.83)
+Mirror folds (3): stretches that return reversed.
+  0:20.0-0:23.0 mirrors 0:25.0-0:28.0 (affinity 0.96)
+  1:18.0-1:22.0 mirrors 1:43.0-1:47.0 (affinity 0.88)
+  1:19.5-1:22.5 mirrors 1:25.0-1:28.0 (affinity 0.86)
+Most compressed time (resembles most of the rest): 0:45.5-0:48.0, 0:58.5-1:05.0, 1:18.0-1:20.5, 1:25.5-1:26.0, 1:43.0-1:45.0, 1:50.5-1:51.0
+Most open time (resembles least): 0:09.0-0:10.0, 0:10.5-0:11.5, 0:12.0-0:12.5, 0:20.0-0:26.0, 0:42.5-0:43.0, 0:55.0-0:56.0
+Direction, relative to G major's tonic triad: outbound 0:19.0-0:22.0; balanced 0:22.0-0:26.5; inbound 0:26.5-0:28.5; balanced 0:32.0-0:39.0; outbound 0:42.0-0:44.0; balanced 0:46.5-0:52.5; outbound 0:55.0-0:57.0; balanced 1:00.0-1:05.5; outbound 1:11.5-1:16.5; inbound 1:17.0-1:20.0; outbound 1:20.5-1:23.5; inbound 1:24.0-1:26.5; outbound 1:27.0-1:29.0; inbound 1:37.5-1:39.5

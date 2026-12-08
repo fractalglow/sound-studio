@@ -1,0 +1,9 @@
+{"title":"one E, seven identities","length":24,"gain_db":3,
+ "events":[
+  {"t":0.3,"src":"strum","chord":"Em","vel":0.4,"pan":-0.2,"len":3},   {"t":0.8,"src":"string","note":"E5","vel":0.8,"pan":0.3,"len":2.5},
+  {"t":3.3,"src":"strum","chord":"C","vel":0.4,"pan":-0.2,"len":3},    {"t":3.8,"src":"string","note":"E5","vel":0.8,"pan":0.3,"len":2.5},
+  {"t":6.3,"src":"strum","chord":"Am","vel":0.4,"pan":-0.2,"len":3},   {"t":6.8,"src":"string","note":"E5","vel":0.8,"pan":0.3,"len":2.5},
+  {"t":9.3,"src":"strum","chord":"Fmaj7","vel":0.4,"pan":-0.2,"len":3},{"t":9.8,"src":"string","note":"E5","vel":0.8,"pan":0.3,"len":2.5},
+  {"t":12.3,"src":"strum","chord":"Dsus2","vel":0.4,"pan":-0.2,"len":3},{"t":12.8,"src":"string","note":"E5","vel":0.8,"pan":0.3,"len":2.5},
+  {"t":15.3,"src":"strum","chord":"Bsus4","vel":0.4,"pan":-0.2,"len":3},{"t":15.8,"src":"string","note":"E5","vel":0.8,"pan":0.3,"len":2.5},
+  {"t":18.3,"src":"strum","chord":"Bb","vel":0.4,"pan":-0.2,"len":3},  {"t":18.8,"src":"string","note":"E5","vel":0.8,"pan":0.3,"len":2.5}]}

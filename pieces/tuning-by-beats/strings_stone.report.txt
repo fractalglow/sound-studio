@@ -1,0 +1,33 @@
+LISTENING REPORT: strings_stone
+Length 68.0 s, stereo. Read by the ear v0.2 in 3.5 s windows. Every number is a measurement; nothing here is a reading.
+
+Loudest:   31.5-35.0 s at -21.0 dBFS
+Roughest:  7.0-10.5 s, roughness 0.321
+Brightest: 17.5-21.0 s, 519 Hz
+Near-silent windows (below -60 dBFS): none
+Onsets found: 23
+
+time        level   bright  rough   onsets  width  beat           strongest pitches (partials included)
+  0.0-3.5    -31.3     110   0.00       0   0.00  -              A2-0c, D#4-45c
+  3.5-7.0    -21.3     443   0.19       2   0.04  -              A2-0c, E4+1c, E4+30c, E5+0c, E5+31c
+  7.0-10.5   -30.1     157   0.32       1   0.01  6.01 Hz @329   A2-0c, D#4-45c, E4+0c, E4+31c, E5+0c
+ 10.5-14.0   -21.1     469   0.20       2   0.04  4.0 Hz @329    E4+0c, E4+20c, A2-0c, E5+0c, E5+21c
+ 14.0-17.5   -31.0     220   0.20       1   0.00  -              A2-0c, D#4-45c, B5-9c, E4+20c, E4+1c
+ 17.5-21.0   -21.1     519   0.24       2   0.04  9.0 Hz @988    E4+15c, E4+0c, E5+0c, E5+16c, B5+2c
+ 21.0-24.5   -31.8     162   0.05       1   0.00  2.99 Hz @329   A2+0c, E4-0c, E4+16c, E5-0c, E5+16c
+ 24.5-28.0   -21.4     510   0.03       1   0.04  4.0 Hz @659    E4+10c, E4+0c, E5+0c, E5+10c, B5+2c
+ 28.0-31.5   -31.2     111   0.04       1   0.00  1.98 Hz @331   A2+0c, D#4-45c, E4+10c, E4-0c, E5-0c
+ 31.5-35.0   -21.0     450   0.15       1   0.04  1.51 Hz @331   E4+8c, E4-0c, E5+0c, E5+8c, A2-0c
+ 35.0-38.5   -31.2     153   0.01       1   0.00  -              A2-0c, D#4-45c, B5-9c, F#6-14c, E4+8c
+ 38.5-42.0   -21.0     234   0.15       2   0.04  -              A2-0c, D#4-45c, E4+5c, E4+0c, E5+0c
+ 42.0-45.5   -22.7     221   0.00       2   0.06  -              A2-0c, D#4-45c, B5-10c, B5-8c, B5-11c
+ 45.5-49.0   -25.7     324   0.01       1   0.01  1.01 Hz @659   A2+0c, E4+3c, E4-0c, E5+0c, E5+3c
+ 49.0-52.5   -21.2     515   0.11       2   0.04  2.02 Hz @330   E4+4c, E5+0c, E5+10c, B5+2c, B5+13c
+ 52.5-56.0   -34.1     264   0.06       0   0.03  2.02 Hz @331   A2+0c, E4+10c, E4-0c, E5-0c, E5+10c
+ 56.0-59.5   -31.2     110   0.00       1   0.00  -              A2-0c, D#4-45c
+ 59.5-63.0   -31.2     118   0.00       1   0.00  -              A2-0c, D#4-45c, A2-19c, A2+18c, B5-9c
+ 63.0-66.5   -31.2     153   0.00       1   0.00  -              A2-0c, D#4-45c, B5-9c, F#6-14c, D5+21c
+ 66.5-68.0   -59.2     111   0.00       0   0.00  -              A2-0c
+
+How to read it: level in dBFS (0 is the loudest possible). Brightness is the spectral centroid. Roughness is Sethares' sensory dissonance of the strongest partials, normalized for loudness: 0 is smooth. Calibration, two tones of six harmonics on A3: semitone 1.06, major third 0.60, fourth 0.40, tritone 0.40, fifth 0.19, octave 0.02. (Sethares' model ties the fourth and tritone at this register; that is the model, not a measuring error: measured and exact agree within 0.02.) Width is how different left and right are, 0 to 1. Beat is the slow loudness wobble near the strongest pitch, which two almost-equal tones make. Note names carry cents from equal temperament.
+Known limits: onsets are undercounted in dense textures such as rain; pitches list partials as well as notes; roughness ignores sounds below -40 dB of the loudest in each 0.25 s.

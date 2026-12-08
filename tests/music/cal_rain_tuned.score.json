@@ -1,0 +1,166 @@
+{
+ "title": "rain tuned to a melody",
+ "length": 9.5,
+ "events": [
+  {
+   "t": 0.5,
+   "src": "drop",
+   "r_mm": 6.818,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "A4"
+  },
+  {
+   "t": 1,
+   "src": "drop",
+   "r_mm": 5.733,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "C5"
+  },
+  {
+   "t": 1.5,
+   "src": "drop",
+   "r_mm": 5.108,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "D5"
+  },
+  {
+   "t": 2,
+   "src": "drop",
+   "r_mm": 4.551,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "E5"
+  },
+  {
+   "t": 2.5,
+   "src": "drop",
+   "r_mm": 3.827,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "G5"
+  },
+  {
+   "t": 3,
+   "src": "drop",
+   "r_mm": 4.551,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "E5"
+  },
+  {
+   "t": 3.5,
+   "src": "drop",
+   "r_mm": 5.108,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "D5"
+  },
+  {
+   "t": 4,
+   "src": "drop",
+   "r_mm": 5.733,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "C5"
+  },
+  {
+   "t": 4.5,
+   "src": "drop",
+   "r_mm": 6.818,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "A4"
+  },
+  {
+   "t": 5,
+   "src": "drop",
+   "r_mm": 5.733,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "C5"
+  },
+  {
+   "t": 5.5,
+   "src": "drop",
+   "r_mm": 5.108,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "D5"
+  },
+  {
+   "t": 6,
+   "src": "drop",
+   "r_mm": 4.551,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "E5"
+  },
+  {
+   "t": 6.5,
+   "src": "drop",
+   "r_mm": 5.108,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "D5"
+  },
+  {
+   "t": 7,
+   "src": "drop",
+   "r_mm": 5.733,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "C5"
+  },
+  {
+   "t": 7.5,
+   "src": "drop",
+   "r_mm": 6.818,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "A4"
+  },
+  {
+   "t": 8,
+   "src": "drop",
+   "r_mm": 6.818,
+   "xi": 0.02,
+   "vel": 0.8,
+   "pan": 0.1,
+   "splash": false,
+   "_note": "A4"
+  }
+ ]
+}

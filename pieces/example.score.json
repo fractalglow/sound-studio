@@ -1,0 +1,25 @@
+{
+ "title": "A small example",
+ "by": "the studio",
+ "note": "The grammar in one page: a section of strummed chords with a phrase over it, played twice by the form, a crescendo the second time, and water and stone around it. Change anything and press play.",
+ "length": 22,
+ "gain_db": 4,
+ "sections": {
+  "A": [
+   {"t": 0,   "src": "strum",  "chord": "Am", "dir": "down", "vel": 0.55},
+   {"t": 2,   "src": "strum",  "chord": "F",  "dir": "down", "vel": 0.55},
+   {"t": 4,   "src": "strum",  "chord": "C",  "dir": "down", "vel": 0.55},
+   {"t": 6,   "src": "strum",  "chord": "G",  "dir": "up",   "vel": 0.5, "len": 3},
+   {"t": 0.5, "src": "phrase", "bpm": 120, "vel": 0.8, "pan": 0.2, "notes": "E5:1 C5:1 A4:2 r:1 F4:1 A4:1 C5:2 r:1 G4:1 E4:1 G4:2 r:1 B4:1 D5:3"}
+  ]
+ },
+ "form": [{"section": "A", "t": 0.5}, {"section": "A", "t": 9.5}],
+ "dynamics": [[0, -4], [9.4, -4], [17, 4]],
+ "events": [
+  {"t": 0,  "src": "stone", "note": "A2", "material": "stone", "vel": 0.45},
+  {"t": 9,  "src": "stone", "note": "A2", "material": "stone", "vel": 0.45},
+  {"t": 18, "src": "stone", "note": "A2", "material": "stone", "vel": 0.5},
+  {"t": 8.2, "src": "drop", "r_mm": 2.2, "vel": 0.6, "pan": -0.5}
+ ],
+ "layers": [{"src": "rain", "from": 17, "to": 22, "intensity": [[17, 0], [19, 6], [22, 0]], "r_mm": [0.6, 3], "vel": 0.45, "seed": 5}]
+}

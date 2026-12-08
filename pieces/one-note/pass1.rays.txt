@@ -1,0 +1,18 @@
+RAYS: One Note, pass 1
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 1 sounds; too few to read.
+From below: 47 sounds (39 harmonic, 5 pure, short, 2 pure, long, 1 struck), E2 to A4, 79% in key, median step 4.5. Not melody: 79% in key, no more than chance would give (p = 0.05).
+  0:00.0 A4  0:00.3 A4  0:00.4 A4  0:00.5 A4  0:00.5 A4  0:01.0 E3  0:02.0 C4  0:03.0 E4  0:04.0 A2  0:05.0 E3  0:08.0 F2  0:12.0 F2  0:13.0 C3  0:14.0 F3  0:16.0 D3  0:16.1 F#3 ...
+From the left: 20 sounds (15 harmonic, 5 pure, short), F4 to C5, 85% in key, median step 0. Not melody: 85% in key, no more than chance would give (p = 0.06); only 2 pitch class(es) carry 8%+.
+  0:00.0 A4  0:00.3 A4  0:00.4 A4  0:00.5 A4  0:00.5 A4  0:16.0 A4  0:19.0 F#4  0:20.0 A4  0:23.0 F#4  0:24.0 A4  0:25.0 A#4  0:28.0 A4  0:32.0 A4  0:36.0 A4  0:40.0 A4  0:44.0 A4 ...
+From the right: 15 sounds (10 harmonic, 5 pure, short), A4 to A4, 100% in key, median step 0. Not melody: only 1 pitch class(es) carry 8%+.
+  0:00.0 A4  0:00.3 A4  0:00.4 A4  0:00.5 A4  0:00.5 A4  0:16.0 A4  0:20.0 A4  0:24.0 A4  0:28.0 A4  0:32.0 A4  0:36.0 A4  0:40.0 A4  0:44.0 A4  0:48.0 A4  0:52.0 A4
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 0%
+  from above / from the right: 0%
+  from below / from the left: 8%
+  from below / from the right: 9%
+  from the left / from the right: 75%

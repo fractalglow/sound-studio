@@ -1,0 +1,29 @@
+MUSIC: Call and Response, pass 1: the voice alone
+Length 281.67 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 170 pitched sounds kept; 149 loud enough to weigh: 84 pure, short, 65 harmonic; 21 more too faint to weigh (40 dB under the loudest).
+Key: A minor (r = 0.73), next C major (0.62).
+Pulse: every 0.454 s (132.0 per minute); it catches 80% of sound onsets (a random grid would catch 18%).
+
+Lines (sounds that hang together): 18 of 4+ sounds; 0 heard as melody by the rule.
+  Texture: 7 lines of short pure (drop-like) sounds, 42 sounds in all, 74% in key, median steps 5.0, 0.0, 0.0, 1.0, 6.0, 0.5... semitones; none heard as melody.
+  Line 1: 5 sounds (5 harmonic), E4 to C5, left 0.22, 0:07.8 to 0:12.8. In key 100%, on the pulse 80%, median step 3 semitones (0 steps, 4 leaps).
+    Not melody: 100% in key, no more than chance (67%) would give for 5 sounds (p = 0.13).
+  Line 2: 5 sounds (5 harmonic), E4 to E5, left 0.22, 0:36.9 to 0:42.4. In key 100%, on the pulse 80%, median step 2.5 semitones (1 steps, 2 leaps).
+    Not melody: 100% in key, no more than chance (67%) would give for 5 sounds (p = 0.13).
+  Line 3: 4 sounds (4 harmonic), G4 to C5, left 0.22, 0:22.3 to 0:27.4. In key 100%, on the pulse 100%, median step 3 semitones (1 steps, 2 leaps).
+    Not melody: 100% in key, no more than chance (67%) would give for 4 sounds (p = 0.20).
+  Line 4: 4 sounds (4 harmonic), C5 to G5, left 0.22, 0:51.4 to 0:55.7. In key 100%, on the pulse 75%, median step 4 semitones (0 steps, 3 leaps).
+    Not melody: 100% in key, no more than chance (67%) would give for 4 sounds (p = 0.20).
+  Line 5: 4 sounds (4 harmonic), C5 to G5, left 0.22, 1:06.0 to 1:10.2. In key 100%, on the pulse 50%, median step 4 semitones (0 steps, 3 leaps).
+    Not melody: 100% in key, no more than chance (67%) would give for 4 sounds (p = 0.20).
+  Line 6: 4 sounds (4 harmonic), G4 to G5, left 0.22, 1:20.5 to 1:25.1. In key 100%, on the pulse 0%, median step 5 semitones (1 steps, 2 leaps).
+    Not melody: 100% in key, no more than chance (67%) would give for 4 sounds (p = 0.20).
+  Line 7: 4 sounds (4 harmonic), A4 to A5, left 0.22, 2:04.2 to 2:10.5. In key 100%, on the pulse 0%, median step 5 semitones (1 steps, 2 leaps).
+    Not melody: 100% in key, no more than chance (67%) would give for 4 sounds (p = 0.20).
+  Line 8: 4 sounds (4 harmonic), A4 to G5, left 0.22, 3:04.2 to 3:08.7. In key 100%, on the pulse 0%, median step 5 semitones (0 steps, 3 leaps).
+    Not melody: 100% in key, no more than chance (67%) would give for 4 sounds (p = 0.20).
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

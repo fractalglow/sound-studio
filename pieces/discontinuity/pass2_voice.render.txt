@@ -1,0 +1,1 @@
+rendered 347.4 s: 0 string plucks, 0 stones, 0 drops, 0 raindrops

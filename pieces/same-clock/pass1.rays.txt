@@ -1,0 +1,19 @@
+RAYS: Same Clock, pass 1
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 17 sounds (8 pure, short, 6 pure, long, 2 harmonic, 1 struck), A#5 to A6, 94% in key, median step 0. Not melody: only 1 pitch class(es) carry 8%+.
+  0:00.0 E6  0:00.8 E6  0:01.7 E6  0:02.5 E6  0:03.3 E6  0:04.2 E6  0:05.0 E6  0:05.8 E6  0:12.5 C6  0:12.9 A#5  0:15.4 B5  0:25.4 D6  0:38.3 E6  0:45.0 E6  0:51.7 E6  0:58.3 E6 ...
+From below: 32 sounds (25 harmonic, 7 pure, long), E2 to D3, 100% in key, median step 3. MELODY.
+  0:00.8 D3  0:01.7 D3  0:02.5 D3  0:03.3 D3  0:04.2 D3  0:05.0 D3  0:05.8 D3  0:06.7 D3  0:08.3 A#2  0:09.2 D3  0:10.0 C3  0:11.7 A2  0:13.3 F2  0:15.0 G2  0:16.7 A2  0:20.0 A#2 ...
+From the left: 82 sounds (74 harmonic, 8 pure, short), C4 to E6, 100% in key, median step 2. MELODY.
+  0:00.0 E6  0:00.8 E6  0:01.7 E6  0:02.5 E6  0:03.3 E6  0:04.2 E6  0:05.0 E6  0:05.8 E6  0:06.7 F4  0:07.1 D4  0:07.5 C4  0:07.9 E4  0:08.3 D4  0:08.8 G4  0:09.2 A4  0:09.6 A#4 ...
+From the right: 82 sounds (74 harmonic, 8 pure, short), C4 to E6, 100% in key, median step 2. MELODY.
+  0:00.0 E6  0:00.8 E6  0:01.7 E6  0:02.5 E6  0:03.3 E6  0:04.2 E6  0:05.0 E6  0:05.8 E6  0:06.7 F4  0:07.1 D4  0:07.5 C4  0:07.9 E4  0:08.3 D4  0:08.8 G4  0:09.2 A4  0:09.6 A#4 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 9%
+  from above / from the right: 9%
+  from below / from the left: 0%
+  from below / from the right: 0%
+  from the left / from the right: 86%

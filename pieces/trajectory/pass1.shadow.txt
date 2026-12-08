@@ -1,0 +1,11 @@
+SHADOWMAP: Trajectory, pass 1
+3:34.5 in 430 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 8% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (1): stretches that return.
+  1:28.5-1:34.0 folds onto 2:05.0-2:10.5 (36.5 s later, affinity 0.82)
+Mirror folds (1): stretches that return reversed.
+  2:46.0-2:49.0 mirrors 3:06.0-3:09.0 (affinity 0.85)
+Most compressed time (resembles most of the rest): 1:20.5-1:23.5, 1:31.5-1:33.0, 1:39.0-1:42.0, 1:58.5-1:59.5, 2:07.0-2:08.5, 2:33.5-2:34.5
+Most open time (resembles least): 0:36.0-0:36.5, 0:38.5-0:39.5, 0:40.0-0:40.5, 0:41.5-0:42.0, 0:43.0-0:43.5, 0:44.5-0:45.0
+Direction, relative to D major's tonic triad: inbound 1:12.5-1:15.0; outbound 1:21.5-1:27.0; inbound 1:27.0-1:31.0; outbound 1:32.5-1:34.5; outbound 1:35.5-1:38.0; outbound 1:43.0-1:45.5; outbound 1:46.5-1:49.0; inbound 1:57.0-1:59.5; outbound 2:00.0-2:02.0; inbound 2:02.0-2:04.0; outbound 2:07.5-2:12.5; balanced 2:12.5-2:14.5; outbound 2:34.0-2:37.0; inbound 2:37.0-2:41.5

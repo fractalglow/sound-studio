@@ -1,0 +1,3 @@
+{"title":"cal 2: C G Am F, twice","length":18,"events":[
+ {"t":0.3,"src":"strum","chord":"C"},{"t":2.3,"src":"strum","chord":"G"},{"t":4.3,"src":"strum","chord":"Am"},{"t":6.3,"src":"strum","chord":"F"},
+ {"t":8.3,"src":"strum","chord":"C"},{"t":10.3,"src":"strum","chord":"G"},{"t":12.3,"src":"strum","chord":"Am"},{"t":14.3,"src":"strum","chord":"F","len":3.5}]}

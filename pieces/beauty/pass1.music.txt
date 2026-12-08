@@ -1,0 +1,22 @@
+MUSIC: More Than Its Shape, pass 1
+Length 190.19 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 685 pitched sounds kept; 600 loud enough to weigh: 537 pure, short, 48 harmonic, 9 struck, 6 pure, long; 85 more too faint to weigh (40 dB under the loudest).
+Key: F# minor (r = 0.76), next D major (0.7).
+Pulse: none (no grid catches clearly more onsets than chance).
+
+Lines (sounds that hang together): 11 of 4+ sounds; 3 heard as melody by the rule.
+  Texture: 8 lines of short pure (drop-like) sounds, 336 sounds in all, 98% in key, median steps 0.0, 0.0, 0.0, 3.0, 0.0, 0.0... semitones; none heard as melody.
+  Line 1: 99 sounds (99 pure, short), G#4 to D5, centre, 1:19.9 to 1:25.1. In key 77%, on the pulse 0%, median step 0 semitones (6 steps, 1 leaps).
+    MELODY.
+    1:19.9 G#4  1:19.9 G#4  1:19.9 G#4  1:20.0 G#4  1:20.0 G#4  1:20.1 G#4  1:20.2 G#4  1:20.2 G#4  1:20.2 G#4  1:20.4 G#4  1:20.5 G#4  1:20.5 G#4  1:20.5 G#4  1:20.6 G#4  1:20.6 G#4  1:20.7 G#4  1:20.7 G#4  1:20.7 G#4  1:20.8 G#4  1:20.8 G#4  1:20.9 G#4  1:20.9 G#4  1:21.0 G#4  1:21.0 G#4  1:21.0 G#4  1:21.1 G#4  1:21.1 G#4  1:21.2 G#4  1:21.2 G#4  1:21.2 G#4  1:21.3 G#4  1:21.3 G#4  1:21.4 G#4  1:21.4 G#4  1:21.4 G#4  1:21.5 G#4  1:21.6 G#4  1:21.6 G#4  1:21.6 G#4  1:21.7 G#4 ...
+  Line 2: 95 sounds (95 pure, short), G#4 to D5, left 0.14, 1:19.8 to 1:25.6. In key 86%, on the pulse 0%, median step 0 semitones (4 steps, 1 leaps).
+    MELODY.
+    1:19.8 G#4  1:19.9 G#4  1:19.9 G#4  1:19.9 G#4  1:20.0 G#4  1:20.0 G#4  1:20.1 G#4  1:20.1 G#4  1:20.2 G#4  1:20.3 G#4  1:20.4 G#4  1:20.4 G#4  1:20.5 G#4  1:20.5 G#4  1:20.6 G#4  1:20.6 G#4  1:20.6 G#4  1:20.7 G#4  1:20.7 G#4  1:20.8 G#4  1:20.8 G#4  1:20.8 G#4  1:20.9 G#4  1:20.9 G#4  1:21.0 G#4  1:21.0 G#4  1:21.0 G#4  1:21.1 G#4  1:21.1 G#4  1:21.2 G#4  1:21.2 G#4  1:21.3 G#4  1:21.3 G#4  1:21.3 G#4  1:21.4 G#4  1:21.4 G#4  1:21.5 G#4  1:21.5 G#4  1:21.5 G#4  1:21.6 G#4 ...
+  Line 3: 8 sounds (8 harmonic), D4 to B4, centre, 1:55.5 to 1:59.6. In key 100%, on the pulse 0%, median step 2 semitones (5 steps, 2 leaps).
+    MELODY.
+    1:55.5 F#4  1:56.2 A4  1:57.0 B4  1:57.4 A4  1:57.8 F#4  1:58.5 E4  1:59.2 D4  1:59.6 E4
+
+Chords: 2 named, 5 unnamed: 0:59.5 Am  2:10.6 Emaj7/B
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

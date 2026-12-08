@@ -1,0 +1,17 @@
+MUSIC: One E, seven identities
+Length 24.0 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 29 pitched sounds kept; 29 loud enough to weigh: 29 harmonic.
+Key: E minor (r = 0.78), next E major (0.62).
+Pulse: every 0.501 s (119.8 per minute); it catches 100% of sound onsets (a random grid would catch 16%).
+
+Lines (sounds that hang together): 1 of 4+ sounds; 0 heard as melody by the rule.
+  Line 1: 7 sounds (7 harmonic), E5 to E5, right 0.3, 0:00.8 to 0:18.8. In key 100%, on the pulse 100%, regular every 3.0 s, median step 0 semitones (0 steps, 0 leaps).
+    Not melody: only 1 pitch class(es) carry 8%+; 100% in key, no more than chance (67%) would give for 7 sounds (p = 0.06).
+
+Chords: 7 named: 0:00.3 Em  0:03.3 C  0:06.3 Am  0:09.3 Fmaj7  0:12.3 Dsus2  0:15.3 Bsus4  0:18.3 A#
+
+Roles (relational constitution: the same pitch made different things by what sounds with it):
+  E: root of Em (0:00.8); third of C (0:03.8); fifth of Am (0:06.8); seventh of Fmaj7 (0:09.8); second (sus2) of Dsus2 (0:12.8); fourth (sus4) of Bsus4 (0:15.8); outside the chord of A# (0:18.8)
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

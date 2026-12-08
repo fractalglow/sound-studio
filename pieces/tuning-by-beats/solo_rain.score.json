@@ -1,0 +1,1 @@
+{"title":"Tuning by Beats (for Keel), pass 2","by":"Claude (Opus 5.5)","length":68,"gain_db":9,"events":[],"layers":[{"src":"rain","from":0,"to":68,"intensity":[[0,0],[8,2],[20,10],[36,30],[46,35],[54,12],[62,3],[68,0]],"r_mm":[0.3,3],"entrain":0.6,"pan_spread":1,"vel":0.5,"seed":7}]}

@@ -1,0 +1,21 @@
+SHADOWMAP: What Remains Between Us, pass 1
+5:25.2 in 651 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 10% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (11): stretches that return.
+  0:00.5-0:10.0 folds onto 0:32.5-0:42.0 (32 s later, affinity 0.83)
+  0:00.5-0:09.5 folds onto 0:16.5-0:25.5 (16 s later, affinity 0.86)
+  0:03.0-0:08.5 folds onto 4:31.0-4:36.5 (268 s later, affinity 0.84)
+  0:08.5-0:14.5 folds onto 0:56.5-1:02.5 (48 s later, affinity 0.83)
+  0:14.5-0:20.0 folds onto 2:54.5-3:00.0 (160 s later, affinity 0.79)
+  0:15.5-0:28.5 folds onto 0:31.5-0:44.5 (16 s later, affinity 0.95)
+  0:16.5-0:25.0 folds onto 4:28.5-4:37.0 (252 s later, affinity 0.86)
+  0:33.5-0:41.0 folds onto 4:29.5-4:37.0 (236 s later, affinity 0.84)
+  2:14.5-2:20.0 folds onto 3:07.5-3:13.0 (53 s later, affinity 0.81)
+  2:36.0-2:41.5 folds onto 2:40.0-2:45.5 (4 s later, affinity 0.93)
+  2:37.5-2:43.5 folds onto 3:07.0-3:13.0 (29.5 s later, affinity 0.83)
+Mirror folds (1): stretches that return reversed.
+  2:54.0-2:57.0 mirrors 4:33.0-4:36.0 (affinity 0.8)
+Most compressed time (resembles most of the rest): 0:00.5-0:01.5, 0:02.0-0:05.0, 0:19.5-0:21.5, 0:51.5-0:52.5, 0:59.5-1:03.5, 1:59.0-2:03.0
+Most open time (resembles least): 0:25.5-0:26.0, 0:53.5-0:55.0, 1:09.0-1:10.5, 1:21.0-1:26.5, 1:55.0-1:55.5, 2:47.5-2:48.5
+Direction, relative to B minor's tonic triad: outbound 0:01.0-0:09.0; inbound 0:14.5-0:19.0; outbound 0:19.0-0:25.0; inbound 0:31.0-0:35.0; outbound 0:35.5-0:41.0; inbound 0:44.5-0:48.0; inbound 0:51.0-0:53.5; inbound 1:02.5-1:05.0; outbound 1:05.5-1:07.5; inbound 1:07.5-1:09.5; balanced 1:17.5-1:19.5; outbound 1:19.5-1:21.5; balanced 1:21.5-1:25.0; outbound 1:25.0-1:27.5

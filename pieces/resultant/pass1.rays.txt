@@ -1,0 +1,19 @@
+RAYS: The Resultant, pass 1
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 84 sounds (82 pure, short, 2 pure, long), G#5 to D7, 100% in key, median step 0. MELODY.
+  0:00.5 G#6  0:00.5 A6  0:00.9 A6  0:01.5 A6  0:07.1 A6  0:07.5 E6  0:13.4 A6  0:19.6 D6  0:23.8 A6  0:26.4 A6  0:36.7 A6  0:39.1 A6  0:46.8 A6  0:47.2 A6  0:47.9 A6  0:48.0 A6 ...
+From below: 15 sounds (13 struck, 2 harmonic), E2 to D3, 100% in key, median step 2.5. MELODY.
+  0:00.5 A2  0:04.8 F#2  0:06.9 A2  0:09.0 F#2  0:11.2 A2  0:13.4 F#2  0:19.8 F#2  0:25.1 G#2  0:26.2 F#2  0:36.9 F#2  0:38.0 E2  1:00.9 E2  1:09.0 F#2  1:12.3 D3  1:14.2 E2
+From the left: 53 sounds (52 pure, short, 1 harmonic), G#4 to A5, 100% in key, median step 0. MELODY.
+  0:00.5 A4  0:04.6 A4  0:09.1 A4  0:14.4 E5  0:19.6 D5  0:19.6 D5  0:30.5 A4  0:34.8 A4  0:43.4 E5  0:46.2 F#5  0:47.3 G#5  0:47.3 G#5  0:47.5 G#5  0:47.7 A4  0:47.8 A4  0:49.5 A4 ...
+From the right: 73 sounds (72 pure, short, 1 harmonic), G#4 to A5, 88% in key, median step 0. MELODY.
+  0:00.5 A4  0:04.6 A4  0:09.1 A4  0:14.1 G#5  0:14.4 E5  0:19.6 D5  0:19.6 D5  0:30.5 A4  0:34.8 A4  0:46.1 E5  0:46.1 E5  0:46.2 D#5  0:46.3 E5  0:46.3 D#5  0:46.5 E5  0:47.9 A4 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 0%
+  from above / from the right: 1%
+  from below / from the left: 0%
+  from below / from the right: 0%
+  from the left / from the right: 22%

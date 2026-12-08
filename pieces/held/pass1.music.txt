@@ -1,0 +1,24 @@
+MUSIC: Held, pass 1
+Length 50.0 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 393 pitched sounds kept; 347 loud enough to weigh: 312 pure, short, 18 pure, long, 11 harmonic, 6 struck; 46 more too faint to weigh (40 dB under the loudest).
+Key: D major (r = 0.74), next D minor (0.61).
+Pulse: none (no grid catches clearly more onsets than chance).
+
+Lines (sounds that hang together): 14 of 4+ sounds; 2 heard as melody by the rule.
+  Texture: 10 lines of short pure (drop-like) sounds, 262 sounds in all, 96% in key, median steps 0.0, 12.0, 1.0, 0.0, 0.0, 0.0... semitones; none heard as melody.
+  Line 1: 20 sounds (20 pure, short), D#5 to F8, left 0.45, 0:17.0 to 0:19.2. In key 90%, on the pulse 0%, median step 0 semitones (0 steps, 9 leaps).
+    MELODY.
+    0:17.0 C#6  0:17.2 D#5  0:17.3 D6  0:17.5 A6  0:17.6 D6  0:17.8 D6  0:18.0 A6  0:18.2 A6  0:18.2 D7  0:18.3 F8  0:18.3 F#7  0:18.4 F#7  0:18.4 F#7  0:18.5 F#7  0:18.7 F#7  0:18.7 F#7  0:18.8 F#7  0:19.0 F#7  0:19.0 F#7  0:19.2 D7
+  Line 2: 24 sounds (24 pure, short), A6 to D8, centre, 0:30.0 to 0:36.9. In key 100%, on the pulse 0%, median step 1 semitones (6 steps, 9 leaps).
+    MELODY.
+    0:30.0 D8  0:30.2 D8  0:31.8 D7  0:32.1 C#7  0:32.1 A6  0:32.4 C#7  0:32.6 A6  0:32.8 D7  0:33.1 A6  0:33.2 D7  0:33.5 C#7  0:33.6 A6  0:34.0 C#7  0:36.1 D7  0:36.2 C#7  0:36.2 C#7  0:36.3 C#7  0:36.4 C#7  0:36.4 C#7  0:36.4 D7  0:36.7 D7  0:36.8 D7  0:36.8 C#7  0:36.9 C#7
+    returns (exact): 4 notes at 0:31.8-0:32.4 come back at 0:33.2-0:34.0: D7 C#7 A6 C#7
+  Line 3: 9 sounds (9 pure, long), G2 to B2, centre, 0:09.1 to 0:32.6. In key 100%, on the pulse 0%, median step 0 semitones (0 steps, 2 leaps).
+    Not melody: only 2 pitch class(es) carry 8%+.
+  Line 4: 4 sounds (4 pure, long), B2 to D3, centre, 0:12.9 to 0:14.6. In key 100%, on the pulse 0%, median step 0 semitones (0 steps, 1 leaps).
+    Not melody: only 2 pitch class(es) carry 8%+; 100% in key, no more than chance (58%) would give for 4 sounds (p = 0.12).
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

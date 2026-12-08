@@ -1,0 +1,19 @@
+RAYS: Call and Response, pass 1: the voice alone
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 36 sounds (24 harmonic, 12 pure, short), A4 to B6, 89% in key, median step 5. MELODY.
+  0:07.8 A4  0:08.7 C5  0:10.1 B5  0:11.0 B6  0:11.2 B6  0:11.4 B6  0:12.8 F#6  0:24.6 B5  0:25.7 B6  0:25.9 B6  0:27.3 F#6  0:38.4 C#6  0:54.2 G5  0:55.7 D5  1:07.8 E5  1:08.7 G5 ...
+From below: 31 sounds (28 harmonic, 3 pure, short), E4 to G5, 94% in key, median step 3. MELODY.
+  0:07.8 A4  0:08.7 C5  0:10.1 A4  0:11.4 E4  0:12.8 G4  0:22.3 A4  0:23.3 C5  0:24.6 A4  0:27.4 G4  0:38.7 A4  0:39.6 G4  0:42.4 E4  1:24.2 A4  2:07.8 D5  2:08.4 C5  2:20.5 C5 ...
+From the left: 41 sounds (38 harmonic, 3 pure, short), E4 to A5, 95% in key, median step 4. MELODY.
+  0:07.8 A4  0:08.7 C5  0:10.1 A4  0:11.4 E4  0:22.3 A4  0:23.3 C5  0:24.6 A4  0:36.9 E5  0:38.7 A4  0:39.6 G4  0:51.4 C5  0:53.2 E5  0:54.2 G5  0:55.7 D5  1:06.0 C5  1:07.8 E5 ...
+From the right: 41 sounds (38 harmonic, 3 pure, short), E4 to A5, 95% in key, median step 4. MELODY.
+  0:07.8 A4  0:08.7 C5  0:10.1 A4  0:11.4 E4  0:22.3 A4  0:23.3 C5  0:24.6 A4  0:36.9 E5  0:38.7 A4  0:39.6 G4  0:51.4 C5  0:53.2 E5  0:54.2 G5  0:55.7 D5  1:06.0 C5  1:07.8 E5 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 26%
+  from above / from the left: 45%
+  from above / from the right: 45%
+  from below / from the left: 57%
+  from below / from the right: 57%
+  from the left / from the right: 100%

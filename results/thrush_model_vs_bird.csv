@@ -1,0 +1,16 @@
+,bird,v0.1,v0.2
+songs measured,20.0,19.0,19.0
+song length (s),1.4,1.14,1.1
+notes per song,17.0,14.0,14.0
+opening whistle (s),0.29,0.49,0.45
+opening whistle (Hz),4335.5,4307.0,4350.0
+lowest 5% (Hz),2883.0,2713.0,2713.0
+highest 5% (Hz),4851.5,4565.0,4910.0
+second harmonic (dB),-42.55,-43.8,-43.9
+frames with a second voice (%),31.0,10.3,12.2
+flourish note (ms),26.67,40.63,40.63
+flourish pitch (Hz),4218.75,3402.25,3531.45
+whistle pitch waver (cents),4.7,0.5,5.0
+whistle loudness waver (dB),3.58,0.38,2.97
+"waver, half its power below (Hz)",8.85,4.9,13.0
+type C whistle spread over renditions (cents),96.0,0.0,86.0

@@ -1,0 +1,32 @@
+LISTENING REPORT: pass1
+Length 64.0 s, stereo. Read by the ear v0.2 in 3.5 s windows. Every number is a measurement; nothing here is a reading.
+
+Loudest:   31.5-35.0 s at -28.2 dBFS
+Roughest:  3.5-7.0 s, roughness 0.701
+Brightest: 38.5-42.0 s, 499 Hz
+Near-silent windows (below -60 dBFS): 0.0-3.5 s, 7.0-10.5 s, 14.0-17.5 s, 21.0-24.5 s, 28.0-31.5 s, 35.0-38.5 s, 42.0-45.5 s, 49.0-52.5 s, 56.0-59.5 s, 59.5-63.0 s, 63.0-64.0 s
+Onsets found: 8
+
+time        level   bright  rough   onsets  width  beat           strongest pitches (partials included)
+  0.0-3.5   -200.0   (silent)
+  3.5-7.0    -28.4     492   0.70       1   0.05  6.01 Hz @335   E4+31c, E4+0c, E5+0c, E5+31c, B5+2c
+  7.0-10.5   -71.9     425   0.80       0   0.05  -              E4-0c, E4+31c, E5-0c, E5+31c, B5+2c
+ 10.5-14.0   -28.4     490   0.43       1   0.05  4.0 Hz @333    E4+21c, E4+0c, E5+0c, E5+21c, B5+2c
+ 14.0-17.5   -71.7     424   0.31       0   0.04  -              E4-0c, E4+21c, E5+0c, E5+21c, B5+2c
+ 17.5-21.0   -28.3     490   0.25       1   0.04  2.99 Hz @332   E4+16c, E4+0c, E5+0c, E5+16c, B5+2c
+ 21.0-24.5   -71.6     423   0.30       0   0.04  -              E4+0c, E4+16c, E5-0c, E5+16c, B5+2c
+ 24.5-28.0   -28.3     489   0.03       1   0.04  2.02 Hz @331   E4+10c, E4+0c, E5+0c, E5+10c, B5+2c
+ 28.0-31.5   -71.4     422   0.04       0   0.04  -              E4+10c, E4+0c, E5-0c, E5+10c, B5+2c
+ 31.5-35.0   -28.2     488   0.05       1   0.04  1.51 Hz @331   E4+8c, E4-0c, E5+0c, E5+8c, B5+2c
+ 35.0-38.5   -72.9     422   0.08       0   0.07  -              E4+8c, E4-0c, E5+0c, E5+8c, B5+2c
+ 38.5-42.0   -28.2     499   0.00       1   0.04  2.02 Hz @659   E4+5c, E4-0c, E5+0c, E5+5c, B5+2c
+ 42.0-45.5   -71.2     416   0.02       0   0.04  -              E4+5c, E4+0c, E5-0c, E5+5c, B5+2c
+ 45.5-49.0   -28.6     457   0.00       1   0.05  1.51 Hz @988   E4+1c, E5+0c, E5+3c, B5+2c, B5+5c
+ 49.0-52.5   -73.2     403   0.01       0   0.08  -              E4+1c, E5-0c, E5+3c, B5+2c, B5+5c
+ 52.5-56.0   -28.3     489   0.03       1   0.04  2.02 Hz @331   E4+10c, E4+0c, E5+0c, E5+10c, B5+2c
+ 56.0-59.5   -71.4     422   0.04       0   0.04  -              E4+10c, E4+0c, E5-0c, E5+10c, B5+2c
+ 59.5-63.0  -200.0   (silent)
+ 63.0-64.0  -200.0   (silent)
+
+How to read it: level in dBFS (0 is the loudest possible). Brightness is the spectral centroid. Roughness is Sethares' sensory dissonance of the strongest partials, normalized for loudness: 0 is smooth. Calibration, two tones of six harmonics on A3: semitone 1.06, major third 0.60, fourth 0.40, tritone 0.40, fifth 0.19, octave 0.02. (Sethares' model ties the fourth and tritone at this register; that is the model, not a measuring error: measured and exact agree within 0.02.) Width is how different left and right are, 0 to 1. Beat is the slow loudness wobble near the strongest pitch, which two almost-equal tones make. Note names carry cents from equal temperament.
+Known limits: onsets are undercounted in dense textures such as rain; pitches list partials as well as notes; roughness ignores sounds below -40 dB of the loudest in each 0.25 s.

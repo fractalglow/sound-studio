@@ -1,0 +1,5 @@
+,,major_minor,major_blue,minor_blue,blue between both?
+pass1_guitar,whole notes (standard),0.844,0.81,0.943,False
+pass1_guitar,cents kept,0.842,0.876,0.927,True
+pass1_dry,whole notes (standard),0.927,0.896,0.963,False
+pass1_dry,cents kept,0.925,0.933,0.952,True

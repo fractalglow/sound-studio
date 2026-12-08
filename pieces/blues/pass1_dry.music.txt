@@ -1,0 +1,42 @@
+MUSIC: Call and Response, pass 1, with no room
+Length 281.67 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 1113 pitched sounds kept; 1109 loud enough to weigh: 1055 harmonic, 30 pure, short, 15 pure, long, 9 struck; 4 more too faint to weigh (40 dB under the loudest).
+Key: A minor (r = 0.69), next E minor (0.61). Weak: below 0.7, treat as no clear key.
+Pulse: every 0.454 s (132.0 per minute); it catches 63% of sound onsets (a random grid would catch 18%).
+
+Lines (sounds that hang together): 33 of 4+ sounds; 2 heard as melody by the rule.
+  Texture: 1 lines of short pure (drop-like) sounds, 4 sounds in all, 100% in key, median steps 7.0 semitones; none heard as melody.
+  Line 1: 54 sounds (54 harmonic), D2 to G3, centre, 2:19.6 to 2:56.0. In key 56%, on the pulse 0%, median step 4 semitones (19 steps, 34 leaps).
+    Not melody: 56% in key, no more than chance (67%) would give for 54 sounds (p = 0.97).
+  Line 2: 48 sounds (48 harmonic), E2 to G3, centre, 1:17.8 to 1:46.9. In key 46%, on the pulse 0%, median step 4 semitones (17 steps, 29 leaps).
+    Not melody: 46% in key, no more than chance (67%) would give for 48 sounds (p = 1.00).
+  Line 3: 42 sounds (42 harmonic), E2 to G3, centre, 0:34.1 to 1:03.2. In key 48%, on the pulse 38%, median step 3 semitones (16 steps, 23 leaps).
+    Not melody: 48% in key, no more than chance (67%) would give for 42 sounds (p = 1.00).
+  Line 4: 34 sounds (34 harmonic), E2 to G3, centre, 0:00.5 to 0:19.6. In key 50%, on the pulse 38%, median step 4 semitones (12 steps, 21 leaps).
+    Not melody: 50% in key, no more than chance (67%) would give for 34 sounds (p = 0.99).
+  Line 5: 33 sounds (33 harmonic), D2 to G3, centre, 1:57.8 to 2:19.6. In key 58%, on the pulse 0%, median step 4 semitones (12 steps, 20 leaps).
+    Not melody: 58% in key, no more than chance (67%) would give for 33 sounds (p = 0.90).
+  Line 6: 32 sounds (32 harmonic), E2 to A3, centre, 2:56.0 to 3:16.9. In key 47%, on the pulse 0%, median step 4 semitones (12 steps, 18 leaps).
+    Not melody: 47% in key, no more than chance (67%) would give for 32 sounds (p = 0.99).
+  Line 7: 32 sounds (32 harmonic), D2 to G3, centre, 3:16.9 to 3:39.6. In key 59%, on the pulse 0%, median step 3 semitones (10 steps, 19 leaps).
+    Not melody: 59% in key, no more than chance (67%) would give for 32 sounds (p = 0.86).
+  Line 8: 26 sounds (26 harmonic), D2 to G3, centre, 0:19.6 to 0:34.1. In key 54%, on the pulse 38%, median step 4 semitones (9 steps, 16 leaps).
+    Not melody: 54% in key, no more than chance (67%) would give for 26 sounds (p = 0.94).
+
+Chords: 109 named, 22 unnamed: 0:01.4 E7/B  0:03.2 E7/B  0:05.1 G/B  0:06.9 E7/B  0:10.5 C#dim/E  0:14.1 C#dim/E  0:17.8 C#dim/E  0:21.4 C#dim/E  0:23.2 D7/A  0:25.1 D7/A  0:26.9 D7/A  0:28.7 D7/A  0:32.3 C#dim/E  0:36.0 C#dim/E  0:37.8 E7/B  0:39.6 E7/B  0:41.4 D7/A  0:43.2 D7/A  0:46.9 C#dim/E  0:48.7 G#dim/B  0:50.5 G#dim/B  0:54.1 C#dim/E  0:57.8 C#dim/E  1:01.4 C#dim/E  1:05.0 C#dim/E  1:08.7 D7/A  1:10.5 D7/A  1:12.3 D7/A  1:16.0 C#dim/E  1:19.6 C#dim/E  1:21.4 E7/B  1:23.2 E7/B  1:24.2 D5  1:25.1 D7/A  1:26.9 F#dim/A  1:30.5 C#dim/E  1:32.3 E7/B  1:34.2 E7/B  1:35.1 Asus2  1:37.8 A/E
+  chords: crescendo 0:36.0 to 0:41.4, +15.5 dB
+  chords: diminuendo 3:36.0 to 3:41.4, -8.6 dB
+  returns: 16 chords at 0:06.9-0:46.9 come back at 2:17.8-2:57.8: E7/B C#dim/E C#dim/E C#dim/E C#dim/E D7/A D7/A D7/A D7/A C#dim/E C#dim/E E7/B E7/B D7/A D7/A C#dim/E
+  returns: 9 chords at 1:41.4-2:03.2 come back at 3:52.3-4:14.1: C#dim/E C#dim/E C#dim/E D7/A D7/A D7/A D7/A C#dim/E C#dim/E
+  returns: 4 chords at 3:37.8-3:45.1 come back at 4:21.4-4:28.7: D7/A C#dim/E E7/B E7/B
+
+Roles (relational constitution: the same pitch made different things by what sounds with it):
+  C#: outside the chord of E7/B (0:02.0); outside the chord of G/B (0:05.7); root of C#dim/E (0:11.1); seventh of D7/A (0:30.2); outside the chord of G#dim/B (0:49.3); fifth of F#dim/A (1:28.4); third of Asus2 (1:35.7); third of A/E (1:38.4) ...
+  E: root of E7/B (0:04.2); third of C#dim/E (0:15.1); outside the chord of D7/A (0:26.0); outside the chord of G#dim/B (0:49.6); outside the chord of F#dim/A (1:27.8); fifth of Asus2 (1:36.9); fifth of A/E (1:40.0); outside the chord of D/A (3:20.5) ...
+  C: outside the chord of E7/B (0:08.7); outside the chord of C#dim/E (0:16.0); seventh of D7/A (0:23.2); third of G#dim/B (0:51.4); third of Asus2 (1:36.6); third of A/E (1:38.4); outside the chord of D/A (2:09.6); third of A7/E (3:07.8) ...
+  F#: outside the chord of E7/B (0:09.3); outside the chord of C#dim/E (0:12.9); third of D7/A (0:25.7); outside the chord of G#dim/B (0:52.9); outside the chord of D5 (1:24.8); root of F#dim/A (1:27.5); outside the chord of Asus2 (1:36.6); outside the chord of A/E (1:40.2) ...
+  D: seventh of E7/B (0:02.3); fifth of G/B (0:06.0); outside the chord of C#dim/E (0:12.8); root of D7/A (0:26.0); fifth of G#dim/B (0:49.6); outside the chord of A/E (1:38.7); outside the chord of E/B (2:06.0); root of D/A (2:09.6) ...
+  A: outside the chord of E7/B (0:07.8); outside the chord of C#dim/E (0:11.4); fifth of D7/A (0:24.6); outside the chord of G#dim/B (0:51.4); third of F#dim/A (1:27.8); root of Asus2 (1:36.0); root of A/E (1:38.7); fifth of D/A (3:24.2) ...
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

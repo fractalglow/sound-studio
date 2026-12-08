@@ -1,0 +1,14 @@
+SHADOWMAP: Truth, Expression, Pleasure, Beauty, pass 1
+3:50.7 in 462 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 14% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (3): stretches that return.
+  1:59.5-2:05.0 folds onto 3:29.0-3:34.5 (89.5 s later, affinity 0.87)
+  2:05.5-2:11.0 folds onto 2:46.0-2:51.5 (40.5 s later, affinity 0.87)
+  3:24.0-3:29.5 folds onto 3:28.0-3:33.5 (4 s later, affinity 0.87)
+Mirror folds (2): stretches that return reversed.
+  1:54.0-1:59.0 mirrors 2:01.0-2:06.0 (affinity 0.88)
+  1:54.5-2:00.0 mirrors 3:28.5-3:34.0 (affinity 0.9)
+Most compressed time (resembles most of the rest): 1:06.0-1:11.0, 1:11.5-1:14.0, 1:44.0-1:44.5, 1:45.0-1:50.5, 2:00.5-2:04.0, 2:56.0-2:57.0
+Most open time (resembles least): 0:00.5-0:01.0, 0:04.5-0:05.0, 0:09.0-0:09.5, 0:20.0-0:21.0, 0:32.5-0:33.5, 0:37.5-0:38.0
+Direction, relative to D major's tonic triad: outbound 0:17.0-0:19.0; outbound 0:54.5-0:58.5; inbound 1:02.5-1:04.5; inbound 1:05.5-1:08.0; balanced 1:08.5-1:11.0; balanced 1:12.0-1:14.5; outbound 1:18.5-1:21.0; inbound 1:21.0-1:23.5; inbound 1:24.0-1:27.0; outbound 1:27.0-1:30.5; inbound 1:33.5-1:37.5; inbound 1:38.0-1:40.5; inbound 1:45.0-1:47.0; balanced 1:47.0-1:50.5

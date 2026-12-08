@@ -1,0 +1,5 @@
+{"title":"cal 3: A B A, crescendo on the return","length":19,
+ "sections":{"A":[{"t":0,"src":"phrase","bpm":90,"vel":0.75,"notes":"E4:1 G4:1 A4:2 G4:1 E4:1 D4:2"}],
+             "B":[{"t":0,"src":"phrase","bpm":90,"vel":0.75,"notes":"C4:1 D4:1 E4:1 G4:1 E4:2 D4:2"}]},
+ "form":[{"section":"A","t":0.3},{"section":"B","t":5.633},{"section":"A","t":10.967}],
+ "dynamics":[[0,-9],[10.9,-9],[16.3,5]]}

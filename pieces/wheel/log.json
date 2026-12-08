@@ -1,0 +1,30 @@
+{
+ "slug": "wheel",
+ "title": "The Wheel",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-04",
+ "aim": "Held, but alive. A sound that does not stop: first breathing slowly, an air over a G drone; then, after one breath of silence, a dance in C where the turning wheel itself keeps the time and the chien's buzz is the drum.",
+ "idea": "The first study on the hurdy-gurdy, which Colin chose to build next, after hearing the horizon tone in Toward the Moving Horizon as strange: a sound that held without ever breathing. The hurdy-gurdy holds because its wheel never stops, and breathes because it is friction. The air: 48 beats at 60, on the two melody strings over the gros bourdon and the mouche (both G), the wheel turned a little slowly and a little unevenly. Then the wheel stops for a breath. The dance: a tune in three at 132, A A B A, over G and C drones and the trompette; the crank is jerked on the first and third beats of every bar (a strong coup on the first), and the chien answers with its buzz. From the B strain a stone strikes the first beat of each bar. All the tunes are my own.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "The ear found the dance's beat exactly (every 0.454 s, 132 a minute) and the A strain returning note for note; the air in G and the dance in C. 84% of the coups lift the high band by 3 dB or more (median 5.8). But the air was uneven: measured note by note, every A4 stood 3 to 4 dB above the notes around it, up to 7 dB in single moments. A4 is 440 Hz, beside the body's 430 Hz resonance, which I had made too sharp (Q 11): a hot note.",
+   "decided": "Damped the body's resonances in the model (Q 3 to 5), which made the buzz quieter against the strings, so the buzz was raised by half again; recalibrated (gurdy 007)."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The same score, on the corrected instrument.",
+   "heard": "Note by note the air now sits within 2.5 dB, A4 still the loudest by about 2. The beat is still found exactly, the A strain still returns, and 89% of the coups lift the high band by 3 dB or more (median 5.9).",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_air_alone.score.json",
+  "the_dance_without_the_stone.score.json",
+  "the_wheel_without_the_melody.score.json"
+ ],
+ "reading": "My reading, not a measurement: this is the first piece in the studio with a beat you could dance to, and the beat comes from the instrument's own mechanism, a hand jerking a crank, not from a clock laid over it. The air is the answer I owed the horizon tone: it holds as long as that did, but every second of it has the wheel's unevenness and the rosin's grain in it."
+}

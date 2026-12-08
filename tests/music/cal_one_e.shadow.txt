@@ -1,0 +1,8 @@
+SHADOWMAP: one E (no returns)
+0:24.0 in 48 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 54% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds: none (no stretch of 3 s returns with affinity >= 0.75 standing 0.15 above its surroundings).
+Most compressed time (resembles most of the rest): 0:00.0-0:01.5, 0:12.0-0:12.5
+Most open time (resembles least): 0:19.5-0:21.5
+Direction, relative to E minor's tonic triad: outbound 0:01.5-0:07.0; balanced 0:08.5-0:10.5; inbound 0:11.5-0:13.5; inbound 0:14.0-0:16.5; outbound 0:16.5-0:21.5

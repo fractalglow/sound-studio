@@ -1,0 +1,23 @@
+{
+ "II, the two Ds, fifth (G)": {
+  "rate": 0.5,
+  "depth": 0.33
+ },
+ "II, the two Ds, third": {
+  "rate": 0.5,
+  "depth": 0.31
+ },
+ "II, the two Ds, root": {
+  "rate": 0.49,
+  "depth": 0.32
+ },
+ "IV, the two Bs, designed 1/s": {
+  "rate": 1.02,
+  "depth": 0.52
+ },
+ "IV, the two Bs, designed agreed (held, before the release)": {
+  "depth": 0.01
+ },
+ "III arrival level dB (2-6 s)": -25.1,
+ "III voice stretch level dB": -19.5
+}

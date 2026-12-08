@@ -1,0 +1,2 @@
+rendered 109.83 s: 256 string plucks, 128 stones, 32 drops, 16 raindrops
+turned down x0.97 to avoid clipping (raw peak 0.92)

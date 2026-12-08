@@ -1,0 +1,32 @@
+{
+ "tones, designed 1/s": {
+  "rate": 0.96,
+  "depth": 0.9
+ },
+ "tones, designed agreed": {
+  "depth": 0.01
+ },
+ "voice over the rest: the song, first time": {
+  "median_db": 6.1,
+  "min_db": -4.7,
+  "seconds_under": 4,
+  "of": 28
+ },
+ "voice over the rest: the song, second time": {
+  "median_db": 6.7,
+  "min_db": -6.1,
+  "seconds_under": 2,
+  "of": 28
+ },
+ "voice over the rest: the answer": {
+  "median_db": 5.8,
+  "min_db": -12.4,
+  "seconds_under": 1,
+  "of": 9
+ },
+ "the last E (band 1280-1360 Hz), dB against the 4 s before it": {
+  "ringing": 30.5,
+  "late": -7.2
+ },
+ "length_s": 141.59
+}

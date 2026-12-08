@@ -1,0 +1,55 @@
+MUSIC: First Duet, pass 2
+Length 109.19 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 1456 pitched sounds kept; 1336 loud enough to weigh: 1285 pure, short, 32 harmonic, 13 struck, 6 pure, long; 120 more too faint to weigh (40 dB under the loudest).
+Key: A minor (r = 0.89), next C major (0.87). Ambiguous: within 0.05.
+Pulse: none (no grid catches clearly more onsets than chance).
+
+Lines (sounds that hang together): 31 of 4+ sounds; 10 heard as melody by the rule.
+  Texture: 19 lines of short pure (drop-like) sounds, 701 sounds in all, 59% in key, median steps 0.0, 0.0, 0.0, 0.0, 0.0, 0.0... semitones; none heard as melody.
+  Line 1: 104 sounds (104 pure, short), B4 to B7, centre, 1:14.6 to 1:28.6. In key 87%, on the pulse 0%, median step 1 semitones (21 steps, 32 leaps).
+    MELODY.
+    1:14.6 E5  1:14.7 E5  1:14.8 E5  1:15.0 E5  1:15.0 E5  1:15.1 E5  1:15.2 E5  1:15.3 E5  1:15.3 E5  1:15.5 E5  1:15.6 E5  1:15.7 E5  1:15.8 A6  1:15.9 E6  1:15.9 A6  1:16.0 E6  1:16.1 E6  1:16.5 G#5  1:16.6 A5  1:16.6 G#5  1:16.8 G#5  1:16.8 A5  1:16.9 A5  1:17.0 A5  1:17.1 A5  1:17.2 E6  1:17.2 F#6  1:17.3 E6  1:17.4 E6  1:18.6 F#6  1:18.7 F6  1:19.1 G6  1:19.2 F5  1:19.4 C5  1:19.5 C5  1:19.6 C5  1:19.7 C5  1:19.8 F5  1:19.9 F5  1:20.0 D#5 ...
+    crescendo 1:16.6 to 1:20.2, +19.8 dB
+    diminuendo 1:21.6 to 1:25.8, -28.3 dB
+    returns (transposed +16 semitones): 4 notes at 1:26.1-1:26.4 come back at 1:28.2-1:28.6: G6 C#6 C#6 C#6
+    returns (transposed -8 semitones): 4 notes at 1:16.5-1:16.8 come back at 1:21.4-1:21.7: G#5 A5 G#5 G#5
+  Line 2: 89 sounds (89 pure, short), E5 to F#8, left 0.4, 1:14.6 to 1:28.5. In key 78%, on the pulse 0%, median step 0 semitones (9 steps, 27 leaps).
+    MELODY.
+    1:14.6 E6  1:14.8 E5  1:14.8 E6  1:14.8 E6  1:15.0 E5  1:15.0 E6  1:15.1 E6  1:15.2 E6  1:15.3 E6  1:15.4 E6  1:15.4 E6  1:15.5 E6  1:15.5 E6  1:15.7 A6  1:15.8 A6  1:15.9 A6  1:16.0 E6  1:16.2 A6  1:16.3 A6  1:16.4 A6  1:16.5 A6  1:16.6 A6  1:16.8 A6  1:16.9 A6  1:19.8 G6  1:19.9 E7  1:19.9 D8  1:20.0 E7  1:20.0 E7  1:20.1 E7  1:20.1 F#8  1:20.2 D8  1:20.2 E7  1:20.4 E7  1:20.8 E7  1:20.9 G6  1:21.0 C6  1:21.0 C6  1:21.1 C6  1:21.2 C6 ...
+    crescendo 1:16.4 to 1:19.8, +19.8 dB
+    crescendo 1:24.1 to 1:27.9, +18.1 dB
+    returns (transposed +2 semitones): 5 notes at 1:22.7-1:23.3 come back at 1:27.9-1:28.5: F#6 D#7 D#7 D#7 D#7
+  Line 3: 55 sounds (55 pure, short), D5 to B7, centre, 0:09.5 to 0:17.2. In key 96%, on the pulse 0%, median step 1.5 semitones (3 steps, 26 leaps).
+    MELODY.
+    0:09.5 G5  0:09.6 G5  0:09.7 G5  0:09.7 A6  0:09.8 F6  0:09.8 A6  0:09.9 F6  0:09.9 A6  0:10.0 F6  0:10.0 A6  0:10.0 F6  0:10.1 A6  0:10.2 A6  0:10.2 F6  0:10.3 A6  0:10.3 F6  0:10.4 D6  0:10.7 F6  0:11.1 B6  0:11.1 B6  0:11.3 B6  0:11.4 A6  0:11.5 A6  0:11.9 B7  0:11.9 B7  0:12.0 B7  0:12.5 E7  0:12.6 D#7  0:13.3 D7  0:13.4 F#6  0:13.6 C6  0:13.8 C6  0:14.0 C6  0:14.2 C6  0:14.3 C6  0:14.3 C6  0:14.5 C6  0:14.7 C6  0:14.9 C6  0:15.1 C6 ...
+    crescendo 0:11.9 to 0:14.9, +13.6 dB
+  Line 4: 52 sounds (52 pure, short), F5 to G#8, right 0.13, 0:53.6 to 1:01.6. In key 96%, on the pulse 0%, median step 2 semitones (2 steps, 24 leaps).
+    MELODY.
+    0:53.6 A6  0:53.7 F#7  0:54.5 D7  0:54.6 F5  0:54.7 F6  0:54.9 F6  0:56.5 A6  0:56.6 D6  0:56.7 E8  0:56.8 E8  0:56.8 E8  0:56.9 E8  0:57.2 E8  0:57.4 E8  0:57.6 G6  0:57.7 G6  0:57.8 D6  0:57.9 D6  0:57.9 D6  0:58.0 D6  0:58.0 D6  0:58.1 A6  0:58.1 A6  0:58.2 A6  0:58.5 E7  0:58.6 F#8  0:59.7 E8  0:59.7 E8  0:59.8 E8  0:59.8 E8  0:59.9 E8  0:59.9 D7  1:00.1 C6  1:00.2 C6  1:00.2 D6  1:00.3 E8  1:00.4 C8  1:00.5 C8  1:00.5 E8  1:00.5 G#8 ...
+  Line 5: 87 sounds (87 pure, short), A#4 to D#8, right 0.12, 1:10.7 to 1:28.4. In key 84%, on the pulse 0%, median step 1 semitones (22 steps, 25 leaps).
+    MELODY.
+    1:10.7 C8  1:10.9 C8  1:10.9 C8  1:11.0 F#7  1:15.0 E6  1:15.1 E6  1:15.3 E5  1:15.5 E5  1:15.6 E5  1:16.4 A5  1:16.6 E6  1:16.6 E6  1:17.0 D#6  1:17.1 F#6  1:17.2 E6  1:17.4 A5  1:17.9 E6  1:19.1 D#8  1:19.3 A7  1:19.4 F#6  1:19.5 A7  1:19.6 C6  1:19.7 C6  1:19.8 C6  1:19.8 C6  1:19.9 C6  1:20.0 C6  1:20.1 C6  1:20.2 E7  1:20.2 G6  1:20.2 C6  1:20.4 C6  1:20.5 C6  1:20.6 G6  1:20.7 C5  1:20.7 B4  1:20.8 C#5  1:20.8 C5  1:20.9 C5  1:21.0 E5 ...
+    crescendo 1:10.7 to 1:16.4, +14.2 dB
+    crescendo 1:17.9 to 1:21.4, +32.9 dB
+    returns (transposed -1 semitones): 8 notes at 1:21.4-1:23.0 come back at 1:23.5-1:24.4: C5 C5 C5 C5 B4 C5 C5 C5
+    returns (transposed +1 semitones): 4 notes at 1:25.8-1:25.9 come back at 1:26.0-1:26.2: C5 C5 C5 B4
+    returns (transposed -16 semitones): 4 notes at 1:16.6-1:17.2 come back at 1:26.2-1:26.4: E6 D#6 F#6 E6
+  Line 6: 50 sounds (50 pure, short), B4 to D8, centre, 1:20.2 to 1:28.5. In key 92%, on the pulse 0%, median step 0 semitones (5 steps, 13 leaps).
+    MELODY.
+    1:20.2 D8  1:20.2 D8  1:21.4 F#7  1:21.6 G6  1:21.7 G6  1:21.7 G6  1:22.2 G6  1:22.4 G6  1:22.6 C6  1:22.9 G5  1:23.1 G5  1:23.3 G5  1:23.4 G5  1:23.5 B5  1:23.6 G5  1:23.7 G5  1:23.9 G5  1:24.1 G5  1:24.2 G5  1:24.4 G5  1:24.5 B4  1:25.6 C5  1:25.7 C5  1:25.7 C5  1:25.8 C5  1:25.9 C5  1:26.0 C5  1:26.1 C#5  1:26.1 C#5  1:26.2 C5  1:26.4 C5  1:26.9 C#5  1:26.9 D5  1:27.0 G#6  1:27.0 F7  1:27.2 F7  1:27.2 F7  1:27.4 F7  1:27.6 F7  1:27.6 B7 ...
+    crescendo 1:20.2 to 1:24.1, +15.0 dB
+    diminuendo 1:24.5 to 1:28.4, -29.6 dB
+  Line 7: 42 sounds (42 pure, short), C5 to D8, centre, 1:16.6 to 1:21.6. In key 83%, on the pulse 0%, median step 2 semitones (13 steps, 16 leaps).
+    MELODY.
+    1:16.6 A5  1:16.8 A5  1:16.8 G#5  1:17.0 G#5  1:17.2 G#5  1:17.2 A5  1:17.3 A5  1:17.5 F#6  1:17.7 E6  1:18.6 F5  1:18.8 F6  1:18.8 F6  1:18.9 F6  1:19.0 F6  1:19.0 F6  1:19.1 F6  1:19.2 F#6  1:19.3 A7  1:19.5 A7  1:19.6 D8  1:19.7 G6  1:19.8 C6  1:19.9 F5  1:19.9 F5  1:20.0 D#5  1:20.1 F5  1:20.1 E5  1:20.3 C5  1:20.3 F5  1:20.5 E5  1:20.7 E5  1:20.7 D#5  1:20.9 C5  1:21.0 D#5  1:21.0 C5  1:21.1 E5  1:21.1 C5  1:21.2 D#5  1:21.3 C#5  1:21.4 C5 ...
+    crescendo 1:17.7 to 1:20.9, +30.5 dB
+    returns (transposed +9 semitones): 4 notes at 1:16.8-1:17.2 come back at 1:19.0-1:19.2: G#5 G#5 G#5 A5
+  Line 8: 25 sounds (25 pure, short), G5 to G7, left 0.19, 0:19.2 to 0:25.2. In key 92%, on the pulse 0%, median step 0 semitones (5 steps, 2 leaps).
+    MELODY.
+    0:19.2 B5  0:19.7 B5  0:19.8 B5  0:19.8 F#7  0:19.8 G7  0:20.1 F#7  0:20.4 G7  0:20.5 G7  0:20.6 G7  0:20.8 G7  0:20.8 G7  0:21.0 G7  0:21.2 G7  0:21.2 G7  0:21.4 G7  0:21.5 G7  0:21.6 G7  0:21.7 G7  0:21.7 G7  0:21.8 G7  0:21.9 G7  0:23.0 A5  0:23.1 A5  0:24.1 G5  0:25.2 A5
+    crescendo 0:21.6 to 0:25.2, +18.7 dB
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

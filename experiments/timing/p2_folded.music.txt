@@ -1,0 +1,17 @@
+MUSIC: x
+Length 19.6 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 49 pitched sounds kept; 49 loud enough to weigh: 35 harmonic, 8 pure, long, 5 pure, short, 1 struck.
+Key: E minor (r = 0.66), next A minor (0.59). Weak: below 0.7, treat as no clear key.
+Pulse: every 0.374 s (160.4 per minute); it catches 100% of sound onsets (a random grid would catch 21%).
+
+Lines (sounds that hang together): 1 of 4+ sounds; 0 heard as melody by the rule.
+  Line 1: 10 sounds (10 harmonic), D5 to A#5, right 0.3, 0:06.4 to 0:14.7. In key 60%, on the pulse 100%, median step 2 semitones (5 steps, 2 leaps).
+    Not melody: 60% in key, no more than chance (67%) would give for 10 sounds (p = 0.79).
+
+Chords: 6 named: 0:00.4 Em  0:03.4 F  0:06.4 Dm  0:09.4 Em  0:12.4 Em  0:15.4 F
+
+Roles (relational constitution: the same pitch made different things by what sounds with it):
+  F: third of Dm (0:08.7); outside the chord of Em (0:10.2)
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

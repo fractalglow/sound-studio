@@ -1,0 +1,38 @@
+LISTENING REPORT: Held, pass 1
+Length 50.0 s, stereo. Read by the ear v0.2 in 2.0 s windows. Every number is a measurement; nothing here is a reading.
+
+Loudest:   44.0-46.0 s at -10.3 dBFS
+Roughest:  0.0-2.0 s, roughness 1.604
+Brightest: 48.0-50.0 s, 773 Hz
+Near-silent windows (below -60 dBFS): none
+Onsets found: 72
+
+time        level   bright  rough   onsets  width  beat           strongest pitches (partials included)
+  0.0-2.0    -22.6     217   1.60       1   0.09  0.88 Hz @99    D3-4c, B2-12c, G1+21c, G2+21c, D3+15c
+  2.0-4.0    -20.8     180   1.48       1   0.12  -              G2+12c, D3-5c, B2-12c, G1-15c, G3+2c
+  4.0-6.0    -13.3     606   1.14       1   0.18  0.76 Hz @98    D5-0c, D5+45c, D6+45c, D6+0c, G1-11c
+  6.0-8.0    -11.4     620   1.05       2   0.18  9.97 Hz @587   D5-0c, D5+40c, D6+0c, G1+7c, D6+40c
+  8.0-10.0   -11.7     632   1.07       2   0.19  9.67 Hz @587   D5+0c, D5+32c, D6-0c, D6+32c, D3-15c
+ 10.0-12.0   -11.5     645   0.77       5   0.18  6.77 Hz @587   D5-0c, D5+25c, D6+0c, D6+25c, B2-11c
+ 12.0-14.0   -11.5     626   0.52       9   0.19  9.97 Hz @1174  D5-0c, D5+20c, D6+0c, D6+20c, G2+12c
+ 14.0-16.0   -11.6     625   0.52      12   0.19  8.54 Hz @1174  D5+0c, D5+16c, D6-0c, D6+16c, G1-12c
+ 16.0-18.0   -11.4     612   0.45      10   0.18  6.69 Hz @1174  D5-0c, D5+13c, D6-0c, D6+13c, G1+8c
+ 18.0-20.0   -11.4     643   0.36       8   0.18  5.43 Hz @1174  D5+10c, D5+0c, D6+0c, D6+10c, D3+12c
+ 20.0-22.0   -11.7     639   0.38       6   0.20  -              D5+8c, D5+0c, D6-0c, D6+8c, D3-15c
+ 22.0-24.0   -11.4     623   0.34       4   0.17  0.84 Hz @98    D5+6c, D5-0c, D6-0c, D6+6c, G2+11c
+ 24.0-26.0   -11.5     627   0.34       3   0.19  -              D5+5c, D5+0c, D6+0c, D6+5c, D3+1c
+ 26.0-28.0   -11.3     610   0.35       3   0.17  -              D5+0c, D5+4c, D6+0c, D6+4c, G1+8c
+ 28.0-30.0   -11.7     649   0.39       1   0.19  -              D5+3c, D5-0c, D6+0c, D6+3c, D3+15c
+ 30.0-32.0   -11.5     645   0.36       1   0.19  -              D5+2c, D6-0c, D6+3c, G2+18c, B2-10c
+ 32.0-34.0   -11.5     603   0.36       1   0.18  -              D5+1c, D6-0c, D6+2c, G2+11c, G1-8c
+ 34.0-36.0   -11.8     628   0.42       0   0.20  -              D5+1c, D6+1c, G1-14c, G2+5c, D3+2c
+ 36.0-38.0   -11.0     617   0.25       1   0.15  -              D5+1c, D6+1c, G1+7c, D3+7c, G2-0c
+ 38.0-40.0   -12.0     621   0.44       0   0.21  -              D5+0c, D6+1c, D6-0c, A6+2c, D3+13c
+ 40.0-42.0   -12.2     617   0.38       0   0.24  -              D5+0c, D6-0c, D6+1c, A6+2c, G1+15c
+ 42.0-44.0   -11.1     576   0.31       1   0.15  -              D5+0c, G2+10c, G1-6c, D6-0c, D6+1c
+ 44.0-46.0   -10.3     589   0.35       0   0.09  -              D5+0c, D6+0c, D3-13c, G2+3c, G1-14c
+ 46.0-48.0   -15.2     678   0.42       0   0.54  3.57 Hz @1762  D5+0c, D6+0c, G1+6c, A6+2c, G2+1c
+ 48.0-50.0   -15.7     773   0.41       0   0.60  -              D5+0c, D6+0c, A6+2c, D3+12c, G2+18c
+
+How to read it: level in dBFS (0 is the loudest possible). Brightness is the spectral centroid. Roughness is Sethares' sensory dissonance of the strongest partials, normalized for loudness: 0 is smooth. Calibration, two tones of six harmonics on A3: semitone 1.06, major third 0.60, fourth 0.40, tritone 0.40, fifth 0.19, octave 0.02. (Sethares' model ties the fourth and tritone at this register; that is the model, not a measuring error: measured and exact agree within 0.02.) Width is how different left and right are, 0 to 1. Beat is the slow loudness wobble near the strongest pitch, which two almost-equal tones make. Note names carry cents from equal temperament.
+Known limits: onsets are undercounted in dense textures such as rain; pitches list partials as well as notes; roughness ignores sounds below -40 dB of the loudest in each 0.25 s.

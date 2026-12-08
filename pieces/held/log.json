@@ -1,0 +1,30 @@
+{
+ "slug": "held",
+ "title": "Held",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-03",
+ "aim": "What the strings in Converging could only do in steps, and in plucks that die away, done continuously: two held tones a quarter-tone apart, and one long slowing of their beating, until they are one tone.",
+ "idea": "A first study on the synthesizer, which Colin asked for as a second layer next to the modelled strings. Two tones on D5, one left and one right, each a sine with a few soft harmonics, held for fifty seconds: something no plucked string can do. The right one starts 45 cents sharp and comes down continuously, so that the beating between them halves every six seconds: about 9 a second, then 5, 3, 1.6, 0.9, a half, a quarter, and then none. Underneath, a soft G pad and rain that thins; above, the tune of Converging, one bell note every six seconds.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "The ear measured the beating in five-second windows: 12.6, 7.2, 4.0, 2.3, 1.3, 0.7, 0.4, 0.3 Hz, where the aim predicts 9.2, 5.1, 2.9, 1.6, 0.9, 0.5, 0.3, 0.2. Every window but the last was 1.37 to 1.41 times too fast (the last, 1.8, is beating too slow for a 5 s window to measure well): 2 to the power 3/6, exactly a 3 s lag. I had written the bend's times from the start of the piece, but a bend counts from its own note, which starts at 3 s. The pad, voiced from G1, read roughness 1.5 to 1.6 on its own: low thirds.",
+   "decided": "The synthesizer did what the score said; the score was wrong. Bend timed from its note. Pad voiced an octave higher and softer."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The beating halves every six seconds, from 3 s to one tone at 44 s.",
+   "heard": "Beat rates, measured against the aim: 5-10 s 9.08 Hz (aim 9.15); 10-15 s 5.1 Hz (aim 5.12); 15-20 s 2.86 Hz (aim 2.87); 20-25 s 1.61 Hz (aim 1.61); 25-30 s 0.9 Hz (aim 0.9); 30-35 s 0.49 Hz (aim 0.51); 35-40 s 0.29 Hz (aim 0.28); 40-45 s 0.17 Hz (aim 0.16). The pad alone now reads roughness 0.73 to 0.75.",
+   "decided": "Kept. The measured slowing matches the aim to within 0.07 Hz in every window."
+  }
+ ],
+ "solos": [
+  "the_two_tones_alone.score.json",
+  "one_tone_alone,_unbent.score.json",
+  "the_world_alone.score.json"
+ ],
+ "reading": "My reading, not a measurement: Converging approached agreement in five steps, and each step was a new pluck. Here there are no steps; the two tones are never re-struck. Whether a slowing you cannot hear happening, only notice having happened, feels more like convergence or less, is a question for your ears. \"One tone alone, unbent\" is the left voice by itself: what the pair becomes."
+}

@@ -1,0 +1,53 @@
+MUSIC: Keel: Canon versus Fugue
+Length 78.0 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 282 pitched sounds kept; 282 loud enough to weigh: 194 pure, short, 86 harmonic, 2 pure, long.
+Key: A minor (r = 0.84), next A major (0.81). Ambiguous: within 0.05.
+Pulse: every 0.409 s (146.5 per minute); it catches 41% of sound onsets (a random grid would catch 20%). Weak.
+
+Lines (sounds that hang together): 17 of 4+ sounds; 10 heard as melody by the rule.
+  Texture: 4 lines of short pure (drop-like) sounds, 36 sounds in all, 83% in key, median steps 1.0, 3.0, 3.0, 0.0 semitones; none heard as melody.
+  Line 1: 22 sounds (22 harmonic), A4 to E6, centre, 0:30.5 to 0:50.5. In key 95%, on the pulse 23%, median step 3 semitones (5 steps, 15 leaps).
+    MELODY.
+    0:30.5 A4  0:31.0 C5  0:31.3 E5  0:32.6 B4  0:32.9 A4  0:34.4 E5  0:34.8 G5  0:35.2 B5  0:36.4 F#5  0:36.8 E5  0:38.1 A5  0:38.6 F5  0:39.0 D5  0:39.8 E5  0:40.1 G5  0:40.6 A5  0:45.7 A5  0:46.1 C6  0:46.6 E6  0:47.4 D6  0:48.2 A5  0:50.5 C5
+    returns (transposed +7 semitones): 5 notes at 0:30.5-0:32.9 come back at 0:34.4-0:36.8: A4 C5 E5 B4 A4
+  Line 2: 31 sounds (31 pure, short), G4 to A7, centre, 0:30.5 to 1:00.4. In key 84%, on the pulse 19%, median step 3 semitones (12 steps, 18 leaps).
+    MELODY.
+    0:30.5 A5  0:30.9 C6  0:32.1 D6  0:32.5 B5  0:34.7 D7  0:35.9 E7  0:36.3 C#7  0:38.5 C7  0:39.7 B6  0:40.1 D7  0:45.7 E7  0:46.1 G7  0:47.3 A7  0:47.7 F#7  0:48.4 G6  0:49.6 F#6  0:50.0 A6  0:50.4 B6  0:50.5 G6  0:50.9 A#6  0:52.1 C7  0:52.5 A6  0:55.4 B4  0:56.0 G4  0:56.5 A5  0:56.9 C6  0:58.1 D6  0:58.4 E6  0:58.8 G6  1:00.0 A6  1:00.4 F#6
+    diminuendo 0:30.9 to 0:35.9, -13.6 dB
+    crescendo 0:50.9 to 0:58.4, +12.8 dB
+    returns (transposed -12 semitones): 5 notes at 0:40.1-0:47.7 come back at 0:58.1-1:00.4: D7 E7 G7 A7 F#7
+    returns (transposed +10 semitones): 4 notes at 0:30.5-0:32.5 come back at 0:50.5-0:52.5: A5 C6 D6 B5
+  Line 3: 30 sounds (30 pure, short), A4 to D6, centre, 0:30.5 to 1:00.4. In key 90%, on the pulse 23%, median step 3 semitones (11 steps, 18 leaps).
+    MELODY.
+    0:30.5 A4  0:30.9 C5  0:32.1 D5  0:32.5 B4  0:34.3 E5  0:34.7 G5  0:36.3 F#5  0:38.1 A5  0:38.5 F5  0:39.7 E5  0:40.1 G5  0:45.7 A5  0:46.1 C6  0:47.3 D6  0:47.7 B5  0:48.0 E5  0:48.4 C5  0:49.6 B4  0:50.0 D5  0:50.5 C5  0:50.9 D#5  0:52.1 F5  0:52.5 D5  0:56.5 A4  0:56.9 C5  0:58.1 D5  0:58.4 E5  0:58.8 G5  1:00.0 A5  1:00.4 F#5
+    returns (transposed -5 semitones): 5 notes at 0:40.1-0:47.7 come back at 0:58.1-1:00.4: G5 A5 C6 D6 B5
+    returns (transposed -5 semitones): 4 notes at 0:38.1-0:40.1 come back at 0:48.0-0:50.0: A5 F5 E5 G5
+    returns (transposed +3 semitones): 4 notes at 0:30.5-0:32.5 come back at 0:50.5-0:52.5: A4 C5 D5 B4
+  Line 4: 20 sounds (20 harmonic), A4 to E5, centre, 0:00.5 to 0:12.8. In key 100%, on the pulse 30%, median step 1 semitones (9 steps, 7 leaps).
+    MELODY.
+    0:00.5 A4  0:00.9 C5  0:01.4 E5  0:02.2 C5  0:02.6 B4  0:03.4 C5  0:03.8 B4  0:04.6 C5  0:05.0 B4  0:05.8 C5  0:06.2 B4  0:07.0 C5  0:07.4 B4  0:08.2 D5  0:08.9 A4  0:10.0 C5  0:10.3 A4  0:11.1 A4  0:11.9 A4  0:12.8 A4
+    crescendo 0:05.0 to 0:08.9, +8.2 dB
+  Line 5: 17 sounds (17 harmonic), A4 to E5, centre, 0:02.2 to 0:16.5. In key 100%, on the pulse 47%, median step 2 semitones (10 steps, 1 leaps).
+    Not melody: only 2 pitch class(es) carry 8%+.
+  Line 6: 25 sounds (25 pure, short), A4 to C6, centre, 0:00.5 to 0:14.7. In key 96%, on the pulse 60%, median step 2 semitones (10 steps, 11 leaps).
+    MELODY.
+    0:00.5 A5  0:00.9 C6  0:01.7 A5  0:02.1 D5  0:03.3 D5  0:03.3 C5  0:04.5 D5  0:05.7 D5  0:05.7 C5  0:06.9 D5  0:08.1 D5  0:08.5 B4  0:09.9 C5  0:10.3 A4  0:10.7 C5  0:11.1 A4  0:11.5 A#4  0:11.9 A4  0:12.3 B4  0:12.7 A4  0:13.1 B4  0:13.5 D5  0:13.9 B4  0:14.3 D5  0:14.7 B4
+    crescendo 0:00.5 to 0:04.5, +17.6 dB
+    returns (transposed +2 semitones): 4 notes at 0:09.9-0:11.1 come back at 0:13.5-0:14.7: C5 A4 C5 A4
+  Line 7: 23 sounds (23 pure, short), B5 to D7, centre, 0:30.5 to 0:52.5. In key 87%, on the pulse 17%, median step 3 semitones (8 steps, 14 leaps).
+    MELODY.
+    0:30.5 E6  0:30.9 G6  0:32.1 A6  0:32.5 F#6  0:34.3 B6  0:34.7 G6  0:35.9 A6  0:36.3 F#6  0:38.1 A6  0:38.5 F6  0:39.7 E6  0:40.1 G6  0:45.7 A6  0:46.1 C7  0:47.3 D7  0:48.0 E6  0:48.4 C6  0:49.6 B5  0:50.0 D6  0:50.5 C6  0:50.9 D#6  0:52.1 F6  0:52.5 D6
+    crescendo 0:32.1 to 0:36.3, +10.0 dB
+    returns (transposed -5 semitones): 4 notes at 0:38.1-0:40.1 come back at 0:48.0-0:50.0: A6 F6 E6 G6
+    returns (transposed -4 semitones): 4 notes at 0:30.5-0:32.5 come back at 0:50.5-0:52.5: E6 G6 A6 F#6
+  Line 8: 15 sounds (15 harmonic), B4 to B5, centre, 0:48.2 to 1:00.8. In key 93%, on the pulse 7%, median step 2.5 semitones (7 steps, 7 leaps).
+    MELODY.
+    0:48.2 C5  0:49.6 B4  0:50.1 D5  0:50.5 E5  0:51.3 G5  0:52.2 F5  0:52.5 D5  0:57.0 C5  0:57.4 E5  0:58.2 D5  0:58.5 B4  0:59.3 B5  1:00.1 A5  1:00.5 F#5  1:00.8 E5
+    crescendo 0:48.2 to 0:51.3, +22.8 dB
+    diminuendo 0:57.4 to 1:00.5, -7.6 dB
+    returns (transposed +4 semitones): 4 notes at 0:51.3-0:57.0 come back at 0:59.3-1:00.8: G5 F5 D5 C5
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

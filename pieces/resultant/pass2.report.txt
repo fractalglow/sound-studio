@@ -1,0 +1,61 @@
+LISTENING REPORT: The Resultant, pass 2
+Length 95.4 s, stereo. Read by the ear v0.2 in 2.0 s windows. Every number is a measurement; nothing here is a reading.
+
+Loudest:   78.0-80.0 s at -16.1 dBFS
+Roughest:  36.0-38.0 s, roughness 1.064
+Brightest: 84.0-86.0 s, 1024 Hz
+Near-silent windows (below -60 dBFS): 88.0-90.0 s, 90.0-92.0 s, 92.0-94.0 s, 94.0-95.4 s
+Onsets found: 35
+
+time        level   bright  rough   onsets  width  beat           strongest pitches (partials included)
+  0.0-2.0    -28.8     556   0.31       1   0.70  -              A4+1c, A3+2c, G5-32c, A5+2c, C#6-14c
+  2.0-4.0    -25.9     614   0.22       1   0.63  -              A4+1c, A3+0c, E6+3c, A5+2c, G5-32c
+  4.0-6.0    -24.5     534   0.53       1   0.64  -              A4+1c, A3-0c, E4+3c, A2+3c, E6+3c
+  6.0-8.0    -23.3     629   0.78       1   0.81  -              D5+1c, A3+0c, E5-2c, C#4+2c, A5+2c
+  8.0-10.0   -23.0     523   1.03       1   0.81  -              B3+2c, A4-1c, A3-1c, E3+0c, G#3+1c
+ 10.0-12.0   -22.7     478   1.01       1   0.77  -              A4+1c, A3+0c, C#5-1c, D5-0c, C#4+2c
+ 12.0-14.0   -24.2     485   0.91       2   0.76  -              A4+2c, B3+1c, E4+2c, A3+0c, G#3+1c
+ 14.0-16.0   -26.5     741   0.58       1   0.88  -              E5-2c, G#5+2c, A3+1c, A4+0c, C#3-4c
+ 16.0-18.0   -27.0     674   0.61       0   0.94  -              C#6-1c, C#5-1c, E5-3c, A3+0c, B3+0c
+ 18.0-20.0   -26.8     743   0.64       1   0.90  -              E5+0c, A3+0c, G#5+3c, E4+1c, C#3-4c
+ 20.0-22.0   -27.0     609   0.67       1   0.92  -              C#5-1c, E3-1c, E4+1c, A3+0c, C#6-2c
+ 22.0-24.0   -23.7     704   0.81       2   0.82  -              G#5+2c, B4-4c, E4+3c, C#5-15c, E3+0c
+ 24.0-26.0   -23.3     684   1.05       2   0.81  -              D5+2c, E5-3c, A3-0c, E5+1c, G#5+0c
+ 26.0-28.0   -23.8     697   0.81       1   0.86  -              B4-5c, E4+2c, G#5+3c, A2+1c, B4+1c
+ 28.0-30.0   -23.2     628   1.05       3   0.81  -              D5+1c, E5-2c, A2+1c, A3+1c, E5+8c
+ 30.0-32.0   -23.2     763   0.79       3   0.82  -              E4+2c, A6-2c, G#5+2c, E3-0c, A4-0c
+ 32.0-34.0   -23.3     673   1.06       1   0.84  -              D5+1c, E5-2c, A3+1c, F#3-5c, B6+2c
+ 34.0-36.0   -23.2     712   0.77       0   0.77  -              E4+1c, A4-1c, A6-2c, A5+2c, A3-1c
+ 36.0-38.0   -23.0     657   1.06       2   0.85  -              D5+1c, E5-2c, A3+0c, E5+9c, E4+1c
+ 38.0-40.0   -23.0     726   0.83       1   0.83  -              A3-2c, B3+1c, C#5-1c, C#6-1c, G#3+1c
+ 40.0-42.0   -22.3     626   0.89       0   0.89  -              F#2-6c, A3-0c, F#6-1c, C#3-4c, F#5-4c
+ 42.0-44.0   -21.1     587   0.93       1   0.78  -              B3+1c, G#5+0c, A3-0c, E3-1c, C#6-1c
+ 44.0-46.0   -21.0     547   0.79       0   0.80  -              F#2-6c, A3+0c, F#5-2c, C#3-4c, G#5+3c
+ 46.0-48.0   -21.4     574   0.88       1   0.81  -              A3+1c, B3+1c, C#5-1c, B2-6c, E3-1c
+ 48.0-50.0   -21.0     470   0.83       0   0.80  -              A4+1c, A3-1c, F#2-9c, A2+3c, E5-3c
+ 50.0-52.0   -20.9     643   0.77       0   0.72  -              A4+1c, A3-0c, E4+4c, A6-2c, B2-7c
+ 52.0-54.0   -20.3     543   0.86       0   0.75  -              A4+1c, A3-2c, E5-3c, E4+4c, A5+2c
+ 54.0-56.0   -20.8     650   0.74       0   0.74  -              A3-1c, E3+0c, E4+0c, A4-1c, A5+1c
+ 56.0-58.0   -18.3     434   0.87       0   0.80  -              E4+2c, A4+1c, A3-0c, E5-3c, A2+2c
+ 58.0-60.0   -19.3     477   0.78       0   0.97  -              A4+1c, D5+1c, A2+1c, E5+1c, A3-1c
+ 60.0-62.0   -18.4     434   0.97       1   0.83  -              E4+2c, A4+1c, A3+3c, B3+1c, G#5+3c
+ 62.0-64.0   -19.8     553   0.72       0   1.00  -              D5+1c, A4-0c, F#5-2c, F#5+3c, D4+1c
+ 64.0-66.0   -17.9     502   0.88       0   0.73  -              E4+2c, G#5+3c, B3+1c, G#5-2c, A5+2c
+ 66.0-68.0   -19.4     552   0.87       0   1.00  -              D5+1c, F#5+3c, E5-2c, F#2-8c, E5+9c
+ 68.0-70.0   -18.2     583   0.80       0   0.84  -              G#5+2c, G#5-1c, B3+1c, E4+2c, G#4-1c
+ 70.0-72.0   -19.4     493   0.88       0   1.00  -              F#2-6c, D5+2c, C#3-5c, C#5-1c, F#5-4c
+ 72.0-74.0   -19.5     612   0.79       1   0.83  -              G#5+2c, G#5-1c, B3+1c, G#4-2c, C#6-1c
+ 74.0-76.0   -22.5     578   0.80       3   0.71  -              D5+1c, A3+0c, F#5-3c, F#6-2c, G#5+3c
+ 76.0-78.0   -23.3     624   0.57       1   0.87  -              C#5-1c, A3+0c, A6-2c, C#6-1c, A5+2c
+ 78.0-80.0   -16.1     432   0.71       0   0.56  -              E4+2c, A2+2c, E4+13c, G#5+2c, A5+2c
+ 80.0-82.0   -25.0     485   0.46       1   0.80  -              E4+2c, A3+1c, E5-3c, A2-0c, E3+1c
+ 82.0-84.0   -28.8     899   0.35       0   0.99  -              A5+2c, A3-0c, A6+0c, A2+0c, A4+0c
+ 84.0-86.0   -28.8    1024   0.30       0   0.89  -              A5+2c, A3-0c, A6+0c, E3+0c, A6-1c
+ 86.0-88.0   -33.3     805   0.29       0   0.67  2.02 Hz @330   A5+2c, E4+3c, A3+6c, A2+4c, A6-2c
+ 88.0-90.0   -60.0     335   0.41       0   0.69  1.81 Hz @330   A5+2c, E4+3c, A3+6c, D6-30c, A2+3c
+ 90.0-92.0   -74.5      26   0.69       0   0.76  -              C#6-16c, E4+13c, A5+2c, D6-30c, A4-1c
+ 92.0-94.0   -83.7   (silent)
+ 94.0-95.4   -92.3   (silent)
+
+How to read it: level in dBFS (0 is the loudest possible). Brightness is the spectral centroid. Roughness is Sethares' sensory dissonance of the strongest partials, normalized for loudness: 0 is smooth. Calibration, two tones of six harmonics on A3: semitone 1.06, major third 0.60, fourth 0.40, tritone 0.40, fifth 0.19, octave 0.02. (Sethares' model ties the fourth and tritone at this register; that is the model, not a measuring error: measured and exact agree within 0.02.) Width is how different left and right are, 0 to 1. Beat is the slow loudness wobble near the strongest pitch, which two almost-equal tones make. Note names carry cents from equal temperament.
+Known limits: onsets are undercounted in dense textures such as rain; pitches list partials as well as notes; roughness ignores sounds below -40 dB of the loudest in each 0.25 s.

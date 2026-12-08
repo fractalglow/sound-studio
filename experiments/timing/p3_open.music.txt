@@ -1,0 +1,19 @@
+MUSIC: x
+Length 17.6 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 48 pitched sounds kept; 48 loud enough to weigh: 42 pure, short, 6 struck.
+Key: A minor (r = 0.73), next A major (0.68). Ambiguous: within 0.05.
+Pulse: every 0.335 s (179.3 per minute); it catches 99% of sound onsets (a random grid would catch 24%).
+
+Lines (sounds that hang together): 4 of 4+ sounds; 1 heard as melody by the rule.
+  Texture: 2 lines of short pure (drop-like) sounds, 12 sounds in all, 58% in key, median steps 0.0, 0.0 semitones; none heard as melody.
+  Line 1: 29 sounds (29 pure, short), A5 to C#7, right 0.1, 0:00.4 to 0:15.1. In key 93%, on the pulse 83%, median step 2 semitones (16 steps, 7 leaps).
+    MELODY.
+    0:00.4 C6  0:01.1 D6  0:01.4 C6  0:01.7 B5  0:02.4 A5  0:03.1 B5  0:03.7 C6  0:04.1 D6  0:04.4 E6  0:05.7 B5  0:05.8 B5  0:06.4 A5  0:06.7 A5  0:07.1 B5  0:07.7 A5  0:08.4 B5  0:08.4 B5  0:09.1 C6  0:09.4 E6  0:09.7 C6  0:11.1 A5  0:11.7 A5  0:12.1 C6  0:12.4 D6  0:13.1 E6  0:13.7 F6  0:14.4 A6  0:14.7 C#7  0:15.1 C#7
+    diminuendo 0:11.1 to 0:15.1, -16.9 dB
+  Line 2: 6 sounds (6 struck), A2 to A2, centre, 0:00.4 to 0:13.7. In key 100%, on the pulse 100%, regular every 2.67 s, median step 0 semitones (0 steps, 0 leaps).
+    Not melody: only 1 pitch class(es) carry 8%+; 100% in key, no more than chance (67%) would give for 6 sounds (p = 0.09).
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

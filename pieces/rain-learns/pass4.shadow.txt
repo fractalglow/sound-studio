@@ -1,0 +1,11 @@
+SHADOWMAP: Rain Learns the Tune, pass 4
+1:42.1 in 205 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 13% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (3): stretches that return.
+  0:15.5-0:34.0 folds onto 0:44.0-1:02.5 (28.5 s later, affinity 0.87)
+  0:21.5-0:33.0 folds onto 1:18.5-1:30.0 (57 s later, affinity 0.91)
+  0:46.0-1:02.5 folds onto 1:14.5-1:31.0 (28.5 s later, affinity 0.86)
+Most compressed time (resembles most of the rest): 0:05.5-0:07.0, 0:12.0-0:13.0, 0:33.5-0:37.0, 0:41.0-0:41.5, 0:42.5-0:43.0, 0:50.5-0:52.0
+Most open time (resembles least): 0:00.0-0:00.5, 0:01.0-0:01.5, 1:01.0-1:02.0, 1:02.5-1:03.5, 1:29.5-1:30.5, 1:31.0-1:31.5
+Direction, relative to C major's tonic triad: inbound 0:04.5-0:09.5; outbound 0:09.5-0:12.5; inbound 0:16.0-0:18.5; outbound 0:18.5-0:21.5; outbound 0:22.0-0:24.5; inbound 0:24.5-0:27.0; inbound 0:30.0-0:32.5; outbound 0:33.0-0:35.5; inbound 0:36.0-0:38.0; outbound 0:38.5-0:41.0; inbound 0:44.5-0:47.0; outbound 0:47.0-0:50.0; inbound 0:59.0-1:01.0; outbound 1:02.5-1:04.5

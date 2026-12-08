@@ -1,0 +1,19 @@
+MUSIC: Tuning by Beats (for Keel)
+Length 68.0 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 232 pitched sounds kept; 215 loud enough to weigh: 190 pure, short, 14 struck, 9 harmonic, 2 pure, long; 17 more too faint to weigh (40 dB under the loudest).
+Key: none (fewer than 3 pitch classes carry 5% of the sound).
+Pulse: every 0.25 s (240.0 per minute); it catches 63% of sound onsets (a random grid would catch 32%). Weak.
+
+Lines (sounds that hang together): 11 of 4+ sounds; 0 heard as melody by the rule.
+  Texture: 8 lines of short pure (drop-like) sounds, 176 sounds in all, 0% in key, median steps 7.0, 5.0, 6.0, 7.0, 5.0, 9.0... semitones; none heard as melody.
+  Line 1: 6 sounds (6 harmonic), E4 to E4, centre, 0:19.0 to 0:51.5. In key 0%, on the pulse 100%, regular every 6.5 s, median step 0 semitones (0 steps, 0 leaps).
+    Not melody: only 1 pitch class(es) carry 8%+; no key to relate to.
+  Line 2: 8 sounds (8 struck), A2 to A2, centre, 0:36.0 to 1:04.0. In key 0%, on the pulse 100%, regular every 4.0 s, median step 0 semitones (0 steps, 0 leaps).
+    Not melody: only 1 pitch class(es) carry 8%+; no key to relate to.
+  Line 3: 4 sounds (4 struck), A2 to A2, centre, 0:16.0 to 0:28.0. In key 0%, on the pulse 100%, regular every 4.0 s, median step 0 semitones (0 steps, 0 leaps).
+    Not melody: only 1 pitch class(es) carry 8%+; no key to relate to.
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

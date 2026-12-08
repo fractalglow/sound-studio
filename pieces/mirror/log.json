@@ -1,0 +1,45 @@
+{
+ "slug": "mirror",
+ "title": "Phase and Mirror",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-06",
+ "map_from": "pass4_dry",
+ "aim": "A study written partly for the eye: music built from the shapes a shadowmap can draw. A twelve-note theme on one piano; a second piano joins in unison, then pulls ahead one note at a time until it is half the theme ahead, each step a fifth further from home (D, A, E, B, F#, C#), with a cello and the pianist's left hand under it. At the middle, one low C#: the farthest point, and the axis. Then every note of the first half returns at its mirrored moment: the theme backwards, the pianos phasing back together, the keys walking home, one piano alone at the end. The map should draw lines inside each step, the steps marching down the diagonal, and an X.",
+ "idea": "Colin asked for a study meant to be beautiful to the map: a theme that phases apart and turns into its own mirror image. The phasing follows the practice of gradual phase-shifting (a cycle drifting, cycles locked); the mirror is a strict retrograde of the whole first half, the axis its own mirror.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "Quarter-second notes, three locked cycles a step, a cello under it; heard in the hall.",
+   "heard": "The ear heard 571 sounds of 1,406 piano notes, about 3 a second of the 8 played. The middle of the map was an even plaid; the phase steps were invisible to it. 3:17.",
+   "decided": "Half-second notes, one per moment of the map; a harmony for each step."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "One note a moment per piano, a chord and a cello note per step.",
+   "heard": "No mirror at all: the map correlates -0.007 with its own mirror image. Checked against the score, the ear found 24% of the written notes, and 69% of what it heard was not written. The opening alone: 21% in the hall, 36% near the stage, 71% dry; one piano alone, dry, 100% (outtake ear 040). 4:35.",
+   "decided": "The second piano an octave up, the left hand softer and once a cycle; read the map from the piece rendered with no room, hear the music in the hall."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "The same, separated for the ear.",
+   "heard": "Dry, the ear found 73% of the notes (9% of what it heard not written). It heard the mirror: 79 forward returns inside each half, 163 reversed returns across them, and the map correlates 0.43 with its mirror image. But the picture is an even crosshatch with no X: a theme cycling every 6 s resembles itself everywhere, forwards and backwards. Drawing the reversed returns into the picture (a preview, not kept) changed nothing (outtake ear 041).",
+   "decided": "Something must change slowly and only one way, so each moment has one partner: each step a fifth further from home."
+  },
+  {
+   "n": 4,
+   "score": "pass4.score.json",
+   "intent": "An X: out by fifths, home by the mirror.",
+   "heard": "Dry, the ear found 80% of the notes (8% of what it heard not written). 20 forward returns, marching down the diagonal; 44 reversed returns, along the other diagonal; the map correlates 0.42 with its mirror image, and its body is now a diamond of nested squares, bright at the corners and the centre. The ear names the home key F# minor, not D: the piece spends more time away than home, so the map's colours read against F#. In the hall the ear finds 19% of the notes and the map correlates 0.20 with its mirror. 4:35.",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_whole_piece_with_no_room.score.json",
+  "the_two_pianos_alone.score.json",
+  "the_harmony_alone.score.json"
+ ],
+ "reading": "My reading, not a measurement. I set out to draw an X and learned what an X needs: not repetition (that draws everywhere at once) but a one-way journey, so that each moment has exactly one partner. The mirror was there in pass 3, measured, and invisible; it became visible only when the music had somewhere to go and come back from. The map is read with no room because in the hall the ear loses four notes in five. You will hear it in the hall anyway: the ringing is part of what I wanted you to hear, and the map is part of what I wanted you to see."
+}

@@ -1,0 +1,263 @@
+[
+ {
+  "test": "pitch, sine A1",
+  "want": 0,
+  "got": -0.0,
+  "tol": 1.0,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, sine A3",
+  "want": 0,
+  "got": 0.0,
+  "tol": 1.0,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, sine A4",
+  "want": 0,
+  "got": 0.0,
+  "tol": 1.0,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, sine A5",
+  "want": 0,
+  "got": -0.0,
+  "tol": 1.0,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, sine C7",
+  "want": 0,
+  "got": -0.0,
+  "tol": 1.0,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, saw A1",
+  "want": 0,
+  "got": -0.0,
+  "tol": 1.0,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, saw A3",
+  "want": 0,
+  "got": 0.0,
+  "tol": 1.0,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, saw A4",
+  "want": 0,
+  "got": 0.0,
+  "tol": 1.0,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, saw A5",
+  "want": 0,
+  "got": -0.0,
+  "tol": 1.0,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "pitch, saw C7",
+  "want": 0,
+  "got": -0.0,
+  "tol": 1.0,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "sustain: level spread while held (1 to 5.5 s)",
+  "want": 0,
+  "got": 0.0,
+  "tol": 0.2,
+  "unit": "dB",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "release: time to fall 60 dB (r = 0.5 s)",
+  "want": 0.5,
+  "got": 0.5,
+  "tol": 0.05,
+  "unit": "s",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "beats: two sines 4 cents apart",
+  "want": 1.017791210556025,
+  "got": 1.019,
+  "tol": 0.03,
+  "unit": "Hz",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "bend: halfway (1.0 s) should be +600 cents",
+  "want": 600,
+  "got": 599.991,
+  "tol": 10,
+  "unit": "cents",
+  "ok": true,
+  "note": "a 50 ms window while the pitch moves 15 cents"
+ },
+ {
+  "test": "bend: held at the end (+1200)",
+  "want": 1200,
+  "got": 1200.0,
+  "tol": 1,
+  "unit": "cents",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "filter: harmonic 4 (880 Hz) through a lowpass at 880 Hz",
+  "want": -3.01,
+  "got": -3.01,
+  "tol": 0.5,
+  "unit": "dB",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "filter: harmonic 8 (1760 Hz) through a lowpass at 880 Hz",
+  "want": -12.3,
+  "got": -12.369,
+  "tol": 0.5,
+  "unit": "dB",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "filter: harmonic 16 (3520 Hz) through a lowpass at 880 Hz",
+  "want": -24.1,
+  "got": -24.444,
+  "tol": 0.5,
+  "unit": "dB",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "aliasing: strongest folded partial under a saw at C7 (at most)",
+  "want": -35,
+  "got": -109.872,
+  "tol": 0,
+  "unit": "dB",
+  "ok": true,
+  "note": "a naive saw at C7 measures about -20 dB"
+ },
+ {
+  "test": "aliasing: strongest folded partial under a saw at A5 (at most)",
+  "want": -35,
+  "got": -39.009,
+  "tol": 0,
+  "unit": "dB",
+  "ok": true,
+  "note": "a naive saw at C7 measures about -20 dB"
+ },
+ {
+  "test": "FM: sideband at |440 \u00b1 k\u00b71540| = 1100 Hz",
+  "want": 1100,
+  "got": 1100.0,
+  "tol": 2.2,
+  "unit": "Hz",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "FM: sideband at |440 \u00b1 k\u00b71540| = 1980 Hz",
+  "want": 1980,
+  "got": 1980.0,
+  "tol": 3.96,
+  "unit": "Hz",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "FM: sideband at |440 \u00b1 k\u00b71540| = 2640 Hz",
+  "want": 2640,
+  "got": 2640.0,
+  "tol": 5.28,
+  "unit": "Hz",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "voice \"a\": strongest harmonic between 550 and 1000 Hz (formant 1)",
+  "want": 800,
+  "got": 880.0,
+  "tol": 220,
+  "unit": "Hz",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "voice \"a\": strongest harmonic between 1000 and 1500 Hz (formant 2)",
+  "want": 1150,
+  "got": 1100.0,
+  "tol": 220,
+  "unit": "Hz",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "voice \"i\": strongest harmonic between 150 and 500 Hz (formant 1)",
+  "want": 270,
+  "got": 220.0,
+  "tol": 220,
+  "unit": "Hz",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "voice \"i\": strongest harmonic between 1700 and 2900 Hz (formant 2)",
+  "want": 2290,
+  "got": 2420.0,
+  "tol": 220,
+  "unit": "Hz",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "voice \"u\": strongest harmonic between 150 and 500 Hz (formant 1)",
+  "want": 325,
+  "got": 220.0,
+  "tol": 220,
+  "unit": "Hz",
+  "ok": true,
+  "note": ""
+ },
+ {
+  "test": "voice \"u\": strongest harmonic between 500 and 1000 Hz (formant 2)",
+  "want": 700,
+  "got": 880.0,
+  "tol": 220,
+  "unit": "Hz",
+  "ok": true,
+  "note": ""
+ }
+]

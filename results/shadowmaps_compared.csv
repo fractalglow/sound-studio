@@ -1,0 +1,24 @@
+,piece,dur_s,mem_half_s,floor,first_return_s,return_aff,returns_pct,states,arrow,r_home_vs_return,inbound,outbound,most_returned_to
+discontinuity,Discontinuity Blues,354,1.5,0.26,36.0,0.49,5.3,11.0,0.0,-0.2,0.46,0.43,0.58
+thrushes,Two Thrushes at Dusk,286,1.0,0.14,7.0,0.21,0.4,19.5,0.0,-0.23,0.41,0.43,0.48
+blues,Call and Response,282,1.5,0.31,43.5,0.68,9.9,8.4,0.0,-0.04,0.42,0.44,0.34
+mirror,Phase and Mirror,276,1.0,0.15,6.0,0.69,3.4,15.6,0.0,-0.13,0.4,0.42,0.28
+four,"Truth, Expression, Pleasure,",284,2.0,0.28,27.0,0.41,16.5,7.0,0.0,-0.14,0.4,0.37,0.28
+slope,The Slope of the Fold,152,3.0,0.15,4.5,0.35,9.3,8.6,0.0,-0.44,0.34,0.33,0.42
+duet,First Duet,110,2.0,0.22,39.0,0.35,7.2,9.5,0.0,0.0,0.4,0.43,0.7
+between,What Remains Between Us,326,2.5,0.25,16.0,0.4,11.7,8.5,0.0,-0.13,0.42,0.4,0.78
+next,Whoever Comes Next,142,2.0,0.22,29.0,0.42,11.6,7.3,0.0,-0.35,0.35,0.44,0.54
+beauty,More Than Its Shape,216,3.5,0.15,4.5,0.33,6.6,8.5,0.0,-0.03,0.26,0.24,0.28
+trajectory,Trajectory,215,2.0,0.22,5.0,0.28,7.8,9.2,0.0,-0.07,0.39,0.31,0.38
+song,Sing Us the Song,182,2.0,0.24,29.0,0.31,11.0,8.5,0.0,-0.23,0.4,0.41,0.7
+resultant,The Resultant,96,1.5,0.35,34.0,0.48,31.8,4.5,0.0,-0.39,0.41,0.46,0.68
+room-keeps,What the Room Keeps,113,3.0,0.2,24.5,0.42,22.5,5.6,0.0,-0.17,0.37,0.42,0.4
+room-answers,The Room Answers,94,1.5,0.24,37.5,0.41,8.6,7.9,0.0,-0.2,0.41,0.45,0.65
+wheel,The Wheel,96,1.5,0.21,11.0,0.39,5.9,10.6,0.0,-0.22,0.43,0.43,0.81
+horizon,Toward the Moving Horizon,182,4.0,0.11,4.5,0.36,6.9,12.1,0.0,-0.14,0.35,0.3,0.59
+held,Held,50,,,4.5,0.55,33.8,3.0,0.0,0.12,0.28,0.38,0.25
+converging,Converging,111,1.0,0.31,29.0,0.59,16.1,6.7,0.0,-0.34,0.4,0.34,0.3
+one-note,One Note,72,1.0,0.5,56.0,0.62,10.7,7.6,0.0,-0.41,0.32,0.38,0.78
+same-clock,Same Clock,110,2.0,0.48,6.5,0.6,39.4,3.5,0.0,-0.13,0.33,0.38,0.75
+rain-learns,Rain Learns the Tune,102,1.5,0.25,28.5,0.65,12.7,7.4,0.0,-0.07,0.47,0.42,0.33
+tuning-by-beats,Tuning by Beats (for Keel),68,1.0,0.17,19.5,0.36,4.5,10.7,0.0,,0.0,0.0,0.71

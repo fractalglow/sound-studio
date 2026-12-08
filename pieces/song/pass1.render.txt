@@ -1,0 +1,3 @@
+rendered 175.47 s: 95 string plucks, 16 stones, 3 drops, 12 raindrops, 94 synth notes, 3 hurdy-gurdy performances, 135 piano notes
+in the stone hall, listening from the middle; sounds at stage, mouth, gallery, cave
+turned down x0.72 to avoid clipping (raw peak 1.24)

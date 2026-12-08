@@ -1,0 +1,62 @@
+{
+ "p1_folded": {
+  "folds": 1,
+  "mirrors": 0,
+  "black": null,
+  "exact_returns": 1
+ },
+ "p1_open": {
+  "folds": 0,
+  "mirrors": 0,
+  "black": null,
+  "exact_returns": 0
+ },
+ "p2_folded": {
+  "folds": 1,
+  "mirrors": 0,
+  "black": null,
+  "exact_returns": 0
+ },
+ "p2_open": {
+  "folds": 0,
+  "mirrors": 0,
+  "black": null,
+  "exact_returns": 0
+ },
+ "p3_folded": {
+  "folds": 0,
+  "mirrors": 0,
+  "black": null,
+  "exact_returns": 1
+ },
+ "p3_open": {
+  "folds": 0,
+  "mirrors": 0,
+  "black": null,
+  "exact_returns": 0
+ },
+ "p4_folded": {
+  "folds": 1,
+  "mirrors": 3,
+  "black": null,
+  "exact_returns": 1
+ },
+ "p4_open": {
+  "folds": 0,
+  "mirrors": 1,
+  "black": null,
+  "exact_returns": 0
+ },
+ "control_shorter": {
+  "folds": 0,
+  "mirrors": 0,
+  "black": null,
+  "exact_returns": 0
+ },
+ "control_longer": {
+  "folds": 0,
+  "mirrors": 0,
+  "black": null,
+  "exact_returns": 0
+ }
+}

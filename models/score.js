@@ -1,0 +1,259 @@
+// Affinity Time Sound Studio: scores, v0.1.
+// A score is plain JSON any mind can write. renderScore turns it into stereo
+// sound with the studio's models, and says in words what it did and what it
+// could not do. Same file in Node and the browser.
+//
+// {
+//   "title": "...", "by": "...", "length": 60,          // seconds
+//   "gain_db": 0,                                         // whole-piece gain; any event may also carry "gain_db"
+//   "events": [                                           // things that happen once
+//     {"t": 0,   "src": "string", "note": "E4", "cents": 0, "pos": 0.2, "give": 0.09, "vel": 0.7, "pan": 0, "len": 6, "version": "0.7"},
+//     {"t": 2,   "src": "stone",  "note": "E3", "material": "stone", "at": 0.35, "contact_ms": 0.6, "vel": 0.6, "pan": 0.3},
+//     {"t": 3.5, "src": "drop",   "r_mm": 1.5, "vel": 0.6, "pan": -0.4}
+//   ],
+//   "layers": [                                           // things that go on
+//     {"src": "rain", "from": 0, "to": 60, "intensity": [[0, 0], [20, 30], [60, 0]], "r_mm": [0.3, 3], "entrain": 0.6, "pan_spread": 1, "vel": 0.5, "seed": 11}
+//   ]
+// }
+// "note" or "f0" (Hz) sets pitch; "cents" detunes. Pan runs -1 (left) to 1 (right).
+// Synthesizer (models/synth.js): {"t": 0, "src": "synth", "patch": "pad", "note": "A3", "len": 4} or "chord": "Am";
+//   "bend": [[t, cents], ...] moves pitch continuously (synth; string from version "0.8"); a phrase with "inst": "synth", "patch": "lead" plays legato.
+// Piano (models/piano.js): {"t": 0, "src": "piano", "note": "C4", "vel": 0.6, "len": 1.5}, or "chord": "Am", or a
+//   phrase with "inst": "piano". "pedal": [[on, off], ...] at the top of the score lifts the dampers.
+// Space (models/room.js): "room": {"listener": "middle"} puts the whole score in the stone hall; any event may say
+//   "place": "stage" | "gallery" | "mouth" | "cave". Without "room" the studio is dry, as before.
+// Washboard and stomp (models/percussion.js): {"src": "washboard", "act": "scrape"|"tap", "len", "rate"}, {"src": "stomp"}.
+// Piano honky-tonk: "mistune" (cents the unisons are pulled apart), "felt" (> 1, harder hammers).
+// Harmonica (models/harmonica.js): {"t": 0, "src": "harp", "key": "A", "hole": 2, "dir": "draw", "len": 1, "bend": [[t, cents]], "cup": [[t, 0..1]]}, or "note".
+// Singing (models/singer.js): {"t": 0, "src": "sing", "ph": "b l uw", "note": "G4", "len": 1.2, "vel": 0.5}: a syllable, vowel on t.
+// Bird (models/syrinx.js): {"t": 0, "src": "bird", "song": [[t, dur, f_start, f_end, "L"|"R", level, "lin"|"exp"], ...], "vel": 0.6}.
+// Cello (models/cello.js): {"t": 0, "src": "cello", "bpm": 60, "notes": "C3:2 D3:1~ E3:1 r:1", "vel": 0.7, "vib": 14}.
+// Wooden flute (models/flute.js): {"t": 0, "src": "flute", "bpm": 60, "notes": "D5:1 E5:1~ F#5:2", "vel": 0.7, "breath": 0.12}.
+// Hurdy-gurdy (models/gurdy.js): {"t": 0, "src": "gurdy", "len": 20, "bpm": 100, "notes": "G4:1 A4:1 ...",
+//   "coups": "x . x .", "drones": ["gros", "petit", "trompette"]}: one event is one continuous turning of the wheel.
+
+const _SV = typeof STRING_VERSIONS !== 'undefined' ? STRING_VERSIONS : require('./string.js').STRING_VERSIONS;
+const _SRC = typeof stoneInto !== 'undefined' ? { bubbleInto, rainInto, stoneInto } : require('./sources.js');
+const _SYN = typeof synthInto !== 'undefined' ? { synthInto, SYNTH_PRESETS, resolvePatch } : require('./synth.js');
+const _GUR = typeof gurdyInto !== 'undefined' ? { gurdyInto } : require('./gurdy.js');
+const _ROOM = typeof roomRender !== 'undefined' ? { roomRender } : require('./room.js');
+const _PNO = typeof pianoInto !== 'undefined' ? { pianoInto } : require('./piano.js');
+const _CLO = typeof celloInto !== 'undefined' ? { celloInto } : require('./cello.js');
+const _SYR = typeof birdInto !== 'undefined' ? { birdInto } : require('./syrinx.js');
+const _SNG = typeof singInto !== 'undefined' ? { singInto } : require('./singer.js');
+const _HRP = typeof harpInto !== 'undefined' ? { harpInto } : require('./harmonica.js');
+const _PRC = typeof washboardInto !== 'undefined' ? { washboardInto, stompInto } : require('./percussion.js');
+const _FLU = typeof fluteInto !== 'undefined' ? { fluteInto } : require('./flute.js');
+
+function noteToHz(name, cents = 0) {
+  const m = /^([A-Ga-g])([#b]?)(-?\d)$/.exec(String(name).trim());
+  if (!m) return null;
+  const pc = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }[m[1].toUpperCase()] + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0);
+  const midi = 12 * (+m[3] + 1) + pc;
+  return 440 * 2 ** ((midi - 69 + cents / 100) / 12);
+}
+
+// ---------- v0.2: musical grammar ----------
+// Phrases:  {"t": 0, "src": "phrase", "notes": "C4:1 D4:1 E4:2 r:1 G4:0.5", "bpm": 90, "vel": 0.7}
+//           note:beats, "r" is a rest. Each note is a pluck that rings a little past its length.
+// Strums:   {"t": 4, "src": "strum", "chord": "Am", "dir": "down", "spread_ms": 14, "vel": 0.7, "len": 2}
+//           real open-string guitar voicings where they exist; strings sound low to high (down) or
+//           high to low (up), spread_ms apart, as a pick crossing them does. Or give "notes": [...].
+// Sections: "sections": {"A": [events with t relative to the section]}, "form": [{"section": "A", "t": 0, "gain_db": 0}]
+// Dynamics: "dynamics": [[t, dB], ...] makes notes played at time t that much harder or softer:
+//           a crescendo is the player, not a fader.
+const VOICINGS = {   // low E string to high E; null = not played
+  'C': [null, 'C3', 'E3', 'G3', 'C4', 'E4'], 'D': [null, null, 'D3', 'A3', 'D4', 'F#4'], 'E': ['E2', 'B2', 'E3', 'G#3', 'B3', 'E4'],
+  'F': ['F2', 'C3', 'F3', 'A3', 'C4', 'F4'], 'G': ['G2', 'B2', 'D3', 'G3', 'B3', 'G4'], 'A': [null, 'A2', 'E3', 'A3', 'C#4', 'E4'],
+  'Am': [null, 'A2', 'E3', 'A3', 'C4', 'E4'], 'Dm': [null, null, 'D3', 'A3', 'D4', 'F4'], 'Em': ['E2', 'B2', 'E3', 'G3', 'B3', 'E4'],
+  'Bm': [null, 'B2', 'F#3', 'B3', 'D4', 'F#4'], 'C7': [null, 'C3', 'E3', 'A#3', 'C4', 'E4'], 'D7': [null, null, 'D3', 'A3', 'C4', 'F#4'],
+  'E7': ['E2', 'B2', 'D3', 'G#3', 'B3', 'E4'], 'G7': ['G2', 'B2', 'D3', 'G3', 'B3', 'F4'], 'A7': [null, 'A2', 'E3', 'G3', 'C#4', 'E4'],
+  'Am7': [null, 'A2', 'E3', 'G3', 'C4', 'E4'], 'Em7': ['E2', 'B2', 'D3', 'G3', 'B3', 'E4'], 'Dm7': [null, null, 'D3', 'A3', 'C4', 'F4'],
+  'Cmaj7': [null, 'C3', 'E3', 'G3', 'B3', 'E4'], 'Fmaj7': [null, null, 'F3', 'A3', 'C4', 'E4'], 'Asus2': [null, 'A2', 'E3', 'A3', 'B3', 'E4'],
+  'Dsus2': [null, null, 'D3', 'A3', 'D4', 'E4'], 'Dsus4': [null, null, 'D3', 'A3', 'D4', 'G4'], 'Asus4': [null, 'A2', 'E3', 'A3', 'D4', 'E4'],
+};
+const QUAL = { '': [0, 4, 7], 'm': [0, 3, 7], '7': [0, 4, 7, 10], 'maj7': [0, 4, 7, 11], 'm7': [0, 3, 7, 10], 'dim': [0, 3, 6], 'aug': [0, 4, 8], 'sus2': [0, 2, 7], 'sus4': [0, 5, 7], '5': [0, 7] };
+const PCN = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+function chordNotes(name) {
+  if (VOICINGS[name]) return VOICINGS[name].filter(Boolean);
+  const m = /^([A-G])([#b]?)(maj7|m7|sus2|sus4|dim|aug|m|7|5)?$/.exec(name);
+  if (!m) return null;
+  const root = (PCN.indexOf(m[1]) + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0) + 12) % 12;
+  const iv = QUAL[m[3] || ''], base = 40 + ((root - 4 + 12) % 12);          // root between E2 and D#3
+  const midi = [base, base + 7, base + 12, ...iv.slice(1).map(i => base + 12 + i), base + 24].sort((a, b) => a - b);
+  return [...new Set(midi)].slice(0, 6).map(n => PCN[n % 12] + (Math.floor(n / 12) - 1));
+}
+function synthChord(name, octave = 3) {        // close voicing from the root in the given octave, root doubled below
+  const m = /^([A-G])([#b]?)(maj7|m7|sus2|sus4|dim|aug|m|7|5)?$/.exec(String(name));
+  if (!m) return null;
+  const root = (PCN.indexOf(m[1]) + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0) + 12) % 12, base = 12 * (octave + 1) + root;
+  return [base - 12, ...QUAL[m[3] || ''].map(i => base + i)].map(n => PCN[n % 12] + (Math.floor(n / 12) - 1));
+}
+function expandScore(score, warn) {
+  const out = [], dyn = Array.isArray(score.dynamics) ? score.dynamics : null;
+  const dynAt = t => { if (!dyn || !dyn.length) return 0; if (t <= dyn[0][0]) return dyn[0][1];
+    for (let k = 1; k < dyn.length; k++) if (t <= dyn[k][0]) { const [a, x] = dyn[k - 1], [b, y] = dyn[k]; return x + (y - x) * (t - a) / ((b - a) || 1); }
+    return dyn.at(-1)[1]; };
+  const one = (e, off, gdb, where) => {
+    const t = (+e.t || 0) + off, g = (+e.gain_db || 0) + gdb;
+    if (e.src === 'phrase') {
+      const bpm = +e.bpm || 90, beat = 60 / bpm; let u = t, prev = null;
+      String(e.notes || '').trim().split(/\s+/).forEach((tok, j) => {
+        const [n, d = '1'] = tok.split(':'), dur = +d * beat;
+        if (!(dur > 0)) { warn(`${where}: phrase note "${tok}" has no length`); return; }
+        if (n !== 'r' && n !== 'R') {
+          if (e.inst === 'piano') {
+            out.push({ ...e, src: 'piano', t: u, note: n, len: dur * (e.legato ?? 1), gain_db: g, seed: (e.seed ?? 41) + j, notes: undefined, inst: undefined });
+          } else if (e.inst === 'synth') {               // legato on a synth: the key is held most of the note, and glides from the last
+            const vw = e.vowels ? String(e.vowels).trim().split(/\s+/) : null;   // a vowel per note, cycling
+            out.push({ ...e, src: 'synth', t: u, note: n, len: dur * (e.legato ?? 0.95), gain_db: g, seed: (e.seed ?? 31) + j, notes: undefined, inst: undefined, glide_from: prev ?? undefined, ...(vw ? { vowel: vw[j % vw.length], vowels: undefined } : {}) });
+            prev = n;
+          } else out.push({ ...e, src: 'string', t: u, note: n, len: Math.max(0.35, dur + (e.ring ?? 0.35)), gain_db: g, seed: (e.seed ?? 31) + j, notes: undefined });
+        } else prev = null;
+        u += dur;
+      });
+    } else if (e.src === 'strum') {
+      const ns = Array.isArray(e.notes) ? e.notes : chordNotes(String(e.chord || ''));
+      if (!ns) { warn(`${where}: don't know the chord "${e.chord}"`); return; }
+      const order = e.dir === 'up' ? [...ns].reverse() : ns, sp = (e.spread_ms ?? 14) / 1000;
+      order.forEach((n, j) => out.push({ ...e, src: 'string', t: t + j * sp, note: n, len: e.len ?? 2.5, gain_db: g - (e.dir === 'up' ? 0 : 0), seed: (e.seed ?? 51) + j, pos: e.pos ?? 0.22, chord: undefined, notes: undefined }));
+    } else if (e.src === 'piano' && e.chord && !e.note) {
+      const ns = Array.isArray(e.notes) ? e.notes : synthChord(e.chord, e.octave ?? 3);
+      if (!ns) { warn(`${where}: don't know the chord "${e.chord}"`); return; }
+      ns.forEach((n, j) => out.push({ ...e, t: t + j * (e.spread_ms ?? 0) / 1000, note: n, gain_db: g, seed: (e.seed ?? 91) + j, chord: undefined, notes: undefined }));
+    } else if (e.src === 'synth' && e.chord && !e.note) {
+      const ns = Array.isArray(e.notes) ? e.notes : synthChord(e.chord, e.octave ?? 3);
+      if (!ns) { warn(`${where}: don't know the chord "${e.chord}"`); return; }
+      ns.forEach((n, j) => out.push({ ...e, t, note: n, gain_db: g - 10 * Math.log10(ns.length), seed: (e.seed ?? 71) + j, chord: undefined, notes: undefined }));
+    } else out.push({ ...e, t, gain_db: g });
+  };
+  (Array.isArray(score.events) ? score.events : []).forEach((e, i) => one(e, 0, 0, `event ${i}`));
+  const secs = score.sections || {};
+  (Array.isArray(score.form) ? score.form : []).forEach((f, i) => {
+    const S = secs[f.section];
+    if (!Array.isArray(S)) { warn(`form ${i}: no section "${f.section}"`); return; }
+    S.forEach((e, j) => one(e, +f.t || 0, +f.gain_db || 0, `section ${f.section} event ${j}`));
+  });
+  if (dyn) out.forEach(e => { e.gain_db = (+e.gain_db || 0) + dynAt(+e.t || 0); });
+  return out;
+}
+
+function _defaultPlace(e) {                      // where a sound stands in the space, unless the score says
+  if (e.src === 'drop' || e.src === 'rain') return 'mouth';
+  if (e.src === 'synth' && e.patch === 'glass') return 'cave';
+  return 'stage';
+}
+// opts.room: null for the dry studio, or {listener: 'near' | 'middle' | 'mouth', cave: true}; it overrides score.room.
+function renderScore(score, sr = 44100, opts = {}) {
+  const said = [], warn = msg => said.push('warning: ' + msg);
+  const len = Math.min(600, Math.max(0.5, +score.length || 0));
+  if (!score.length) warn('no "length" given; using the last event plus 6 s');
+  const events = expandScore(score, warn);
+  const total = score.length ? len : Math.min(600, Math.max(1, ...events.map(e => (+e.t || 0) + 6)));
+  const N = Math.round(total * sr);
+  const roomSpec = opts && 'room' in opts ? opts.room : (score.room || null);   // score.room false: dry, whatever the listener chose
+  const stems = {}, stem = p => stems[p] || (stems[p] = { L: new Float32Array(N), R: new Float32Array(N) });
+  const placeOf = e => roomSpec ? (e.dry ? 'dry' : e.place && /^(stage|gallery|mouth|cave)$/.test(e.place) ? e.place : _defaultPlace(e)) : 'dry';   // "dry": true keeps a sound out of the space
+  const counts = { string: 0, stone: 0, drop: 0, rain: 0, synth: 0, gurdy: 0, piano: 0, cello: 0, flute: 0, bird: 0, sing: 0, harp: 0, washboard: 0, stomp: 0 };
+  const pedal = (Array.isArray(score.pedal) ? score.pedal : []).filter(p => Array.isArray(p) && p[1] > p[0]);
+  const pedalUntil = (t0, rel) => { let u = rel; for (const [a, b] of pedal) if (a <= u && u < b) u = b; return u; };   // dampers fall when key and pedal are both up
+  events.forEach((e, i) => {
+    const t = +e.t, { L, R } = stem(placeOf(e));
+    if (!(t >= 0 && t < total)) return warn(`event ${i} at t=${e.t} is outside 0..${total} s; skipped`);
+    const f0 = e.f0 ? +e.f0 : e.note ? noteToHz(e.note, +e.cents || 0) : null;
+    const g = 10 ** ((+e.gain_db || 0) / 20);
+    if (e.src === 'string') {
+      if (!f0) return warn(`event ${i}: string needs "note" or "f0"`);
+      // string "0.8" = v0.7 with bends. Before 2026-12-07 a string ignored "bend" (outtake string 006: Call and Response's
+      // guitar never bent its blue notes); v0.7 still does, so pieces made with it sound as they did.
+      // A bend stretches the string: every partial rises by the same ratio, so the plucked string is read at a varying
+      // rate, cubic-interpolated: y(t) = x(phi(t)), phi' = 2^(cents(t)/1200). Decay times shorten by the same ratio
+      // (at most 6% for a whole tone): the one way this differs from a real stretched string.
+      const ver0 = String(e.version ?? '0.7'), bendable = ver0 === '0.8', ver = bendable ? '0.7' : ver0;
+      if (!_SV[ver]) return warn(`event ${i}: no string version "${ver0}"`);
+      const s = new _SV[ver](sr);
+      s.pluck(f0, { pos: e.pos ?? 0.2, give: e.give ?? 0.09, vel: e.vel ?? 0.7, seed: e.seed ?? (7 + i) });
+      const pan = Math.max(-1, Math.min(1, +e.pan || 0)), gl = Math.cos((pan + 1) * Math.PI / 4) * Math.SQRT2, gr = Math.sin((pan + 1) * Math.PI / 4) * Math.SQRT2;
+      const a = Math.round(t * sr), n = Math.min(N - a, Math.round((e.len ?? 6) * sr)), fade = Math.round(0.03 * sr);
+      const bend = bendable && Array.isArray(e.bend) ? e.bend.filter(q => Array.isArray(q) && isFinite(q[0]) && isFinite(q[1])).sort((p, q) => p[0] - q[0]) : [];
+      if (!bend.length) {
+        for (let k = 0; k < n; k++) { const y = g * s.tick() * (k > n - fade ? (n - k) / fade : 1); L[a + k] += y * gl; R[a + k] += y * gr; }
+      } else {
+        const cAt = tt => { if (tt <= bend[0][0]) return bend[0][1]; if (tt >= bend[bend.length - 1][0]) return bend[bend.length - 1][1];
+          for (let k = 1; k < bend.length; k++) if (tt <= bend[k][0]) { const [p0, x0] = bend[k - 1], [p1, x1] = bend[k]; return x0 + (x1 - x0) * (tt - p0) / ((p1 - p0) || 1); } };
+        const maxR = 2 ** (Math.max(0, ...bend.map(q => q[1])) / 1200), src = new Float32Array(Math.ceil(n * maxR) + 8);
+        for (let k = 0; k < src.length; k++) src[k] = s.tick();
+        let ph = 0;
+        for (let k = 0; k < n; k++) {
+          const j = Math.floor(ph), u = ph - j, xm = src[Math.max(0, j - 1)], x0 = src[j], x1 = src[j + 1], x2 = src[j + 2];
+          const v = x0 + 0.5 * u * (x1 - xm + u * (2 * xm - 5 * x0 + 4 * x1 - x2 + u * (3 * (x0 - x1) + x2 - xm)));
+          const y = g * v * (k > n - fade ? (n - k) / fade : 1); L[a + k] += y * gl; R[a + k] += y * gr;
+          ph += 2 ** (cAt(k / sr) / 1200);
+        }
+      }
+      counts.string++;
+    } else if (e.src === 'stone') {
+      if (!f0) return warn(`event ${i}: stone needs "note" or "f0"`);
+      _SRC.stoneInto(L, R, sr, t, { ...e, f0, vel: (e.vel ?? 0.6) * g }); counts.stone++;
+    } else if (e.src === 'drop') {
+      _SRC.bubbleInto(L, R, sr, t, { ...e, vel: (e.vel ?? 0.6) * g }); counts.drop++;
+    } else if (e.src === 'synth') {
+      if (!f0) return warn(`event ${i}: synth needs "note", "f0" or "chord"`);
+      const patch = _SYN.resolvePatch(e, score.patches);
+      if (!patch) return warn(`event ${i}: no patch "${e.patch}" (presets: ${Object.keys(_SYN.SYNTH_PRESETS).join(', ')})`);
+      _SYN.synthInto(L, R, sr, t, { ...e, f0, patch_resolved: patch, gain: g, glide_from_hz: e.glide_from ? noteToHz(e.glide_from) : null, glide: e.glide ?? patch.glide, seed: e.seed ?? (11 + i) });
+      counts.synth++;
+    } else if (e.src === 'piano') {
+      if (!e.note && !e.midi) return warn(`event ${i}: piano needs "note" or "chord"`);
+      const rel = t + (e.len ?? 1), up = pedalUntil(t, rel);
+      const info = _PNO.pianoInto(L, R, sr, t, { ...e, gain: g, pedal_until: up - t, seed: e.seed ?? (23 + i) });
+      if (!info) return warn(`event ${i}: piano note "${e.note}" is outside A0..C8`);
+      counts.piano++;
+    } else if (e.src === 'gurdy') {
+      const info = _GUR.gurdyInto(L, R, sr, t, { ...e, gain: g, seed: e.seed ?? (17 + i) });
+      if (info && info.below) warn(`event ${i}: ${info.below} hurdy-gurdy note(s) below the open melody string: played open`);
+      counts.gurdy++;
+    } else if (e.src === 'cello') {
+      if (!_CLO.celloInto(L, R, sr, t, { ...e, gain: g, seed: e.seed ?? (29 + i) })) return warn(`event ${i}: cello needs "notes"`);
+      counts.cello++;
+    } else if (e.src === 'flute') {
+      if (!_FLU.fluteInto(L, R, sr, t, { ...e, gain: g, seed: e.seed ?? (31 + i) })) return warn(`event ${i}: flute needs "notes"`);
+      counts.flute++;
+    } else if (e.src === 'bird') {
+      if (!_SYR.birdInto(L, R, sr, t, { ...e, gain: g, seed: e.seed ?? (37 + i) })) return warn(`event ${i}: a bird needs a "song"`);
+      counts.bird++;
+    } else if (e.src === 'sing') {
+      const syl = Array.isArray(e.syl) ? e.syl.map(x => [x[0], x[1], typeof x[2] === 'string' ? noteToHz(x[2], +x[5] || 0) : +x[2], x[3], x[4]]) : null;
+      if (!f0 && !syl) return warn(`event ${i}: sing needs "note", "f0" or "syl"`);
+      if (!_SNG.singInto(L, R, sr, t, { ...e, f0, syl, gain: g, seed: e.seed ?? (41 + i) })) return warn(`event ${i}: nothing to sing in "${e.ph || 'syl'}"`);
+      counts.sing++;
+    } else if (e.src === 'harp') {
+      const r = _HRP.harpInto(L, R, sr, t, { ...e, gain: g, seed: e.seed ?? (43 + i) });
+      (r.warn || []).forEach(w => warn(`event ${i}: ${w}`));
+      if (!r.ok) return; counts.harp++;
+    } else if (e.src === 'washboard') { _PRC.washboardInto(L, R, sr, t, { ...e, gain: g, seed: e.seed ?? (47 + i) }); counts.washboard++;
+    } else if (e.src === 'stomp') { _PRC.stompInto(L, R, sr, t, { ...e, gain: g, seed: e.seed ?? (53 + i) }); counts.stomp++;
+    } else warn(`event ${i}: unknown src "${e.src}" (try string, stone, drop, synth, gurdy, piano, cello, flute, bird, sing, harp, washboard, stomp, phrase, strum)`);
+  });
+  (Array.isArray(score.layers) ? score.layers : []).forEach((l, i) => {
+    const { L, R } = stem(placeOf(l));
+    if (l.src === 'rain') { counts.rain += _SRC.rainInto(L, R, sr, { ...l, to: Math.min(l.to ?? total, total) }, l.seed ?? 11); }
+    else warn(`layer ${i}: unknown src "${l.src}" (try rain)`);
+  });
+  let L, R;
+  if (roomSpec) {
+    if (!Object.keys(stems).length) stem('stage');
+    const out = _ROOM.roomRender(stems, sr, roomSpec); L = out.L; R = out.R;
+    said.push(`in the stone hall, listening ${out.info.listener === 'mouth' ? 'by the cave mouth' : out.info.listener === 'near' ? 'near the stage' : 'from the middle'}${out.info.coupled ? '' : ' (the cave closed off)'}; sounds at ${Object.keys(stems).join(', ')}`);
+  } else { const d = stem('dry'); L = d.L; R = d.R; }
+  const N2 = L.length;
+  const G = 10 ** ((+score.gain_db || 0) / 20);
+  if (G !== 1) for (let k = 0; k < N2; k++) { L[k] *= G; R[k] *= G; }
+  let peak = 0; for (let k = 0; k < N2; k++) peak = Math.max(peak, Math.abs(L[k]), Math.abs(R[k]));
+  const gain = peak > 0.89 ? 0.89 / peak : 1;
+  if (gain < 1) { for (let k = 0; k < N2; k++) { L[k] *= gain; R[k] *= gain; } said.push(`turned down x${gain.toFixed(2)} to avoid clipping (raw peak ${peak.toFixed(2)})`); }
+  said.unshift(`rendered ${total} s: ${counts.string} string plucks, ${counts.stone} stones, ${counts.drop} drops, ${counts.rain} raindrops${counts.synth ? `, ${counts.synth} synth notes` : ''}${counts.gurdy ? `, ${counts.gurdy} hurdy-gurdy performance${counts.gurdy > 1 ? 's' : ''}` : ''}${counts.piano ? `, ${counts.piano} piano notes` : ''}${counts.cello ? `, ${counts.cello} cello line${counts.cello > 1 ? 's' : ''}` : ''}${counts.flute ? `, ${counts.flute} flute line${counts.flute > 1 ? 's' : ''}` : ''}${counts.bird ? `, ${counts.bird} bird song${counts.bird > 1 ? 's' : ''}` : ''}`);
+  return { L, R, sr, said, peak, gain };
+}
+
+if (typeof module !== 'undefined') module.exports = { renderScore, noteToHz, expandScore, chordNotes, synthChord };

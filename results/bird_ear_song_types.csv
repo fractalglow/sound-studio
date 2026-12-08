@@ -1,0 +1,4 @@
+,songs,auc_same_vs_different_type,median_same,median_different
+dry,19.0,0.995,0.919,0.644
+forest,19.0,0.984,0.889,0.576
+the real bird (types guessed from the whistle),20.0,0.946,0.92,0.41

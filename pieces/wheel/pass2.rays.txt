@@ -1,0 +1,19 @@
+RAYS: The Wheel, pass 2
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 268 sounds (266 pure, short, 2 harmonic), E5 to G#7, 69% in key, median step 2. Not melody: 69% in key, no more than chance would give (p = 0.00).
+  0:00.4 G5  0:01.8 A6  0:03.8 F#6  0:05.2 G6  0:05.8 A6  0:07.8 E6  0:09.0 E7  0:09.0 E7  0:09.1 E7  0:09.2 E6  0:09.4 E7  0:09.5 E7  0:09.6 G#7  0:09.6 G#7  0:09.7 G#7  0:09.8 A6 ...
+From below: 78 sounds (40 pure, short, 37 harmonic, 1 pure, long), C4 to G5, 96% in key, median step 2. MELODY.
+  0:00.4 G5  0:00.4 G4  0:01.8 D5  0:09.3 E5  0:09.3 E5  0:09.6 E5  0:09.6 E5  0:10.8 C5  0:10.9 C5  0:11.7 C5  0:13.6 A4  0:13.6 A4  0:13.6 A4  0:16.2 B4  0:16.4 B4  0:16.4 B4 ...
+From the left: 84 sounds (45 pure, short, 39 harmonic), G4 to A5, 98% in key, median step 2. MELODY.
+  0:00.4 G5  0:00.4 G4  0:01.8 D5  0:09.3 E5  0:09.3 E5  0:09.6 E5  0:09.6 E5  0:10.8 C5  0:10.9 C5  0:11.7 C5  0:13.6 A4  0:13.6 A4  0:13.6 A4  0:16.2 B4  0:16.4 B4  0:16.4 B4 ...
+From the right: 84 sounds (45 pure, short, 39 harmonic), G4 to A5, 98% in key, median step 2. MELODY.
+  0:00.4 G5  0:00.4 G4  0:01.8 D5  0:09.3 E5  0:09.3 E5  0:09.6 E5  0:09.6 E5  0:10.8 C5  0:10.9 C5  0:11.7 C5  0:13.6 A4  0:13.6 A4  0:13.6 A4  0:16.2 B4  0:16.4 B4  0:16.4 B4 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 1%
+  from above / from the right: 1%
+  from below / from the left: 84%
+  from below / from the right: 84%
+  from the left / from the right: 100%

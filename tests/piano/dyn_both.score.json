@@ -1,0 +1,1 @@
+{"title": "dyn_both", "length": 5.5, "events": [{"t": 0.02, "src": "piano", "note": "C4", "vel": 0.2, "len": 2}, {"t": 3.02, "src": "piano", "note": "C4", "vel": 0.95, "len": 2}], "gain_db": 0}

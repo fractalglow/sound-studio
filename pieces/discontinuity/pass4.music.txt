@@ -1,0 +1,59 @@
+MUSIC: Discontinuity Blues, pass 4
+Length 360.09 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 1600 pitched sounds kept; 1589 loud enough to weigh: 861 harmonic, 432 pure, short, 240 struck, 56 pure, long; 11 more too faint to weigh (40 dB under the loudest).
+Key: B minor (r = 0.66), next D major (0.65). Weak: below 0.7, treat as no clear key.
+Pulse: every 0.25 s (240.0 per minute); it catches 64% of sound onsets (a random grid would catch 32%).
+
+Lines (sounds that hang together): 101 of 4+ sounds; 8 heard as melody by the rule.
+  Texture: 31 lines of short pure (drop-like) sounds, 273 sounds in all, 80% in key, median steps 3.0, 4.0, 2.0, 6.0, 3.0, 7.0... semitones; none heard as melody.
+  Line 1: 28 sounds (28 pure, short), C#6 to G#8, centre, 3:10.1 to 3:33.5. In key 96%, on the pulse 18%, median step 3 semitones (6 steps, 15 leaps).
+    MELODY. 20% of its notes are tones of the chord beneath.
+    3:10.1 F#6  3:10.5 A6  3:10.9 A#6  3:11.7 A6  3:12.4 A6  3:13.2 F#6  3:13.5 E6  3:13.5 A6  3:13.9 A#6  3:14.7 A6  3:15.5 A6  3:15.7 E6  3:16.2 F#6  3:21.2 C#6  3:21.6 A6  3:22.3 F#6  3:22.7 A6  3:23.9 A6  3:24.6 A6  3:25.3 G#8  3:25.4 A6  3:27.6 F#6  3:27.9 F#6  3:28.4 A#6  3:28.7 F#6  3:29.1 A6  3:30.6 E6  3:33.5 E6
+  Line 2: 26 sounds (26 pure, short), D#5 to D#7, left 0.12, 2:10.4 to 2:46.3. In key 88%, on the pulse 42%, median step 4 semitones (7 steps, 15 leaps).
+    MELODY. 40% of its notes are tones of the chord beneath.
+    2:10.4 A6  2:12.5 A6  2:13.0 F#6  2:14.5 E6  2:14.6 A6  2:15.5 D#5  2:16.1 D#7  2:16.3 E6  2:17.1 D#7  2:17.8 A6  2:21.9 G6  2:22.0 D6  2:25.3 E6  2:26.5 F#6  2:28.0 D7  2:33.2 G6  2:33.6 F#6  2:34.3 D6  2:37.0 F#6  2:39.6 F#6  2:39.7 B5  2:41.8 B5  2:44.8 F#6  2:45.2 G6  2:45.6 F#6  2:46.3 D6
+    diminuendo 2:15.5 to 2:21.9, -19.3 dB
+    diminuendo 2:39.7 to 2:45.6, -11.1 dB
+  Line 3: 13 sounds (13 harmonic), C#2 to F#3, left 0.4, 1:58.3 to 2:11.0. In key 92%, on the pulse 92%, median step 2 semitones (6 steps, 3 leaps).
+    MELODY. 33% of its notes are tones of the chord beneath.
+    1:58.3 F#3  1:58.4 B2  1:59.8 B2  2:01.3 B2  2:02.1 A2  2:02.3 A2  2:02.8 B2  2:04.8 C#3  2:05.1 A2  2:08.1 A#2  2:08.8 G#2  2:10.5 A#2  2:11.0 C#2
+  Line 4: 11 sounds (11 harmonic), B2 to A3, right 0.17, 2:28.2 to 2:47.8. In key 100%, on the pulse 64%, median step 4 semitones (1 steps, 7 leaps).
+    MELODY. 14% of its notes are tones of the chord beneath.
+    2:28.2 F#3  2:32.8 F#3  2:34.3 F#3  2:38.1 A3  2:40.3 E3  2:40.8 C#3  2:42.2 F#3  2:43.4 E3  2:46.4 B2  2:47.0 E3  2:47.8 B2
+    crescendo 2:28.2 to 2:43.4, +14.8 dB
+  Line 5: 21 sounds (21 struck), A#1 to F2, centre, 2:47.0 to 3:27.0. In key 52%, on the pulse 100%, median step 1 semitones (7 steps, 4 leaps).
+    Not melody: 52% in key, no more than chance (67%) would give for 21 sounds (p = 0.94).
+  Line 6: 15 sounds (15 pure, short), E5 to D7, left 0.18, 0:15.6 to 0:42.6. In key 100%, on the pulse 13%, median step 3 semitones (1 steps, 11 leaps).
+    MELODY. 50% of its notes are tones of the chord beneath.
+    0:15.6 A6  0:18.6 F#6  0:21.2 D6  0:24.9 F#6  0:26.1 F#6  0:28.4 F#6  0:30.7 A6  0:30.7 D7  0:32.1 F#6  0:32.9 A6  0:37.0 F#6  0:38.0 E5  0:38.5 F#6  0:39.6 E6  0:42.6 C#6
+    crescendo 0:15.6 to 0:24.9, +10.9 dB
+    crescendo 0:28.4 to 0:32.9, +9.4 dB
+  Line 7: 9 sounds (9 harmonic), B1 to G2, right 1.0, 2:01.3 to 2:10.5. In key 100%, on the pulse 89%, median step 1 semitones (4 steps, 3 leaps).
+    MELODY. 14% of its notes are tones of the chord beneath.
+    2:01.3 G2  2:02.8 G2  2:04.8 C#2  2:07.1 D2  2:07.8 C#2  2:08.8 D2  2:09.2 B1  2:09.5 F#2  2:10.5 G2
+    crescendo 2:01.3 to 2:07.1, +8.3 dB
+  Line 8: 9 sounds (9 harmonic), C2 to G#2, left 1.0, 4:00.0 to 4:16.5. In key 56%, on the pulse 78%, median step 1.5 semitones (5 steps, 2 leaps).
+    Not melody: 56% in key, no more than chance (67%) would give for 9 sounds (p = 0.86).
+
+Chords: 67 named, 55 unnamed: 0:00.5 E7/D  0:06.5 F#sus4/C#  0:09.5 Bm  0:11.8 Daug  0:12.5 F#m7  0:12.9 C#5/G#  0:39.5 C#m7  0:41.0 F#5/C#  0:42.1 Bmaj7/F#  0:42.5 Bm/F#  0:48.5 Dsus2  0:50.0 Bmaj7  0:50.4 Bmaj7/F#  0:50.8 F#5/C#  0:51.5 B7  0:54.5 F#sus4/C#  0:57.5 Esus2  0:59.1 G#7/D#  0:59.8 F#5/C#  1:00.5 C#sus4  1:05.8 Gm7/D  1:07.3 G#dim/D  1:14.0 C#m7/B  1:14.5 C#sus4  1:20.0 C#sus4  1:23.8 Ddim  1:26.0 C#aug  1:29.0 Dm  1:31.3 C5  1:32.8 G#dim  1:35.8 Fdim  1:42.5 Fsus4  1:59.0 F#7/C#  2:04.3 C#dim  2:05.1 F5/C  2:08.4 Fm  2:19.3 Edim  2:23.1 Fm/C  2:26.8 A#7/D  2:28.2 Bdim/D
+  chords: crescendo 0:13.3 to 0:35.8, +11.8 dB
+  chords: crescendo 0:42.1 to 0:48.5, +6.7 dB
+  chords: diminuendo 0:57.5 to 1:05.8, -11.2 dB
+  chords: diminuendo 1:22.3 to 1:28.3, -12.5 dB
+  chords: crescendo 2:14.8 to 2:20.8, +6.2 dB
+  chords: crescendo 3:00.6 to 3:04.4, +6.8 dB
+  chords: crescendo 3:19.3 to 3:25.3, +12.3 dB
+  chords: diminuendo 3:56.1 to 4:08.8, -6.5 dB
+  chords: diminuendo 4:34.3 to 4:40.5, -9.7 dB
+  chords: diminuendo 5:22.3 to 5:35.8, -8.5 dB
+
+Roles (relational constitution: the same pitch made different things by what sounds with it):
+  D: seventh of E7/D (0:02.1); outside the chord of F#sus4/C# (0:06.5); outside the chord of F#5/C# (0:41.0); third of Bmaj7 (0:50.0); third of B7 (0:53.8); outside the chord of Esus2 (0:58.3); fifth of G#dim/D (1:07.3); outside the chord of C#sus4 (1:14.5) ...
+  B: fifth of E7/D (0:02.5); fourth (sus4) of F#sus4/C# (0:08.8); outside the chord of Daug (0:11.8); outside the chord of C#5/G# (0:12.9); outside the chord of Dsus2 (0:48.8); outside the chord of F#5/C# (0:50.8); outside the chord of C#sus4 (1:00.5); third of Gm7/D (1:06.5) ...
+  F#: outside the chord of E7/D (0:01.3); fifth of Bm (0:11.1); outside the chord of C#m7 (0:39.5); fifth of Bm/F# (0:43.3); fifth of B7 (0:53.8); root of F#sus4/C# (0:56.1); second (sus2) of Esus2 (0:58.3); seventh of Gm7/D (1:06.5) ...
+  G: outside the chord of C#5/G# (0:14.5); outside the chord of C#m7 (0:40.3); outside the chord of Bm/F# (0:42.5); outside the chord of Dsus2 (0:48.5); outside the chord of B7 (0:52.3); outside the chord of F#sus4/C# (0:54.5); outside the chord of C#m7/B (1:14.0); outside the chord of C#sus4 (1:16.3) ...
+  C: outside the chord of B7 (0:52.3); outside the chord of F#sus4/C# (0:56.4); third of G#dim/D (1:08.1); outside the chord of Ddim (1:24.6); root of C5 (1:32.1); fifth of Fdim (1:36.6); outside the chord of F#7/C# (2:00.6); fifth of F5/C (2:06.0) ...
+  G#: outside the chord of F#sus4/C# (0:08.1); outside the chord of Bm (0:09.5); fifth of C#5/G# (0:13.3); fifth of C#m7 (0:39.5); third of Esus2 (0:57.5); fifth of C#sus4 (1:20.8); fifth of Ddim (1:25.3); outside the chord of Dm (1:29.8) ...
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

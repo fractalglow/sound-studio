@@ -1,0 +1,14 @@
+JOURNEY: pass3.wav
+Measurements only.
+
+Key in each stretch (the ear's key finder on the sounds that start in it):
+  0:00.5-1:08.7  D major (r = 0.71), next B minor (0.65)
+  1:08.7-2:42.8  D major (r = 0.81), next B minor (0.77)
+  2:42.8-3:50.0  D major (r = 0.76), next G major (0.66)
+  3:50.0-4:44.0  A major (r = 0.88), next D major (0.80)
+
+Contour returns (up, up, down, up), with step sizes in semitones:
+  0:49.2  D6 F#6 C#7 F#6 C#7         steps [4, 7, -7, 7]  span 11 semitones
+  1:03.2  G#6 A6 F#7 F7 F#7          steps [1, 9, -1, 1]  span 10 semitones
+  1:03.2  B4 D5 A5 A4 A5             steps [3, 7, -12, 12]  span 12 semitones
+  1:04.0  A5 A6 B7 C#7 B7            steps [12, 14, -10, 10]  span 26 semitones

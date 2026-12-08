@@ -1,0 +1,37 @@
+{
+ "slug": "duet",
+ "title": "First Duet",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-05",
+ "aim": "The first piece for the studio's two new voices, the cello and the wooden flute: let each be heard alone first, then let them talk, then play together. D Dorian, unhurried, in the stone hall: the cello on the stage, the flute up in the gallery, so the bowed voice and the breathed one come from different heights. 1, the cello alone: a low line rising from D2, slurred, singing. 2, the flute answers alone from above: the cello's opening shape, higher, breathing. 3, talking: two-bar phrases passed back and forth, each answer turning the last one's ending upside down. 4, together: the cello holds long notes under the flute's melody, then both move against each other, and arrive on D, held while the hall keeps them.",
+ "idea": "Colin asked to expand the studio's palette with new instruments and chose the two I recommended: a singing bowed voice and a breathing one. Both were built today from causes (models/cello.js, models/flute.js) and tested against answers set in advance; this is the first music either has played.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "The piece stopped at 86.5 s while the last lines, which begin at 78.5 s and last 16 s, were still playing: the score library still set a piece's length from the last start. The third time this has happened (outtake sources 005).",
+   "decided": "Fixed in the library, not in this score: a piece now ends when its last sound ends."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The whole piece heard.",
+   "heard": "Rendered apart, second by second: the flute sat a median 7.7 dB over the cello where the cello holds long notes under it, and 9.4 dB over where the two are meant to move as equals. The ear's key finder reads D Dorian as C major, A minor and E minor: it has no modes, only keys, and this mode shares C major's notes. And my aim said the ending was two octaves apart; the notes I wrote, D2 and D5, are three. I kept the notes and corrected the aim. At the end, the flute's D5 measured 9.7 cents sharp of the cello's eighth harmonic in the hall, but 1.4 flat dry, and in tune in the hall without vibrato: a hall cannot change a pitch, so the ear's measure is being fooled by vibrato through the room (ear 038, open).",
+   "decided": "The cello 3 dB louder under the melody and 7 dB louder where they are equals."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "Two voices, balanced as written.",
+   "heard": "The flute now a median 4.7 dB over the cello where it carries the melody (from 3.9 under to 9.5 over), and 2.4 dB over where they move against each other (2.1 under to 7.3 over). Keys as before: C major, A minor, E minor through the middle; the last stretch, two Ds three octaves apart, reads F major at 0.86 and D minor next: two notes do not make a key.",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_cello_alone.score.json",
+  "the_flute_alone.score.json",
+  "the_whole_piece_with_no_room.score.json"
+ ],
+ "reading": "My reading, not a measurement. Both instruments did what their tests promised: the cello's slurs held without a dip and its separate strokes breathed between bows; the flute spoke on every note and stayed in tune across its range. What the duet taught me is about balance, not about either model: a breathed voice up in the gallery carries over a bowed one on the stage by more than I guessed, and the fix was to listen to them apart and set them where I meant them to be. I can't hear whether the cello sings. That is yours to say."
+}

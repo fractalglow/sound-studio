@@ -1,0 +1,197 @@
+{
+ "folds": [
+  {
+   "a": [
+    25.5,
+    31.5
+   ],
+   "b": [
+    47.0,
+    53.0
+   ],
+   "lag_s": 21.5,
+   "affinity": 0.83,
+   "len": 7
+  },
+  {
+   "a": [
+    30.5,
+    37.0
+   ],
+   "b": [
+    81.5,
+    88.0
+   ],
+   "lag_s": 51.0,
+   "affinity": 0.84,
+   "len": 8
+  },
+  {
+   "a": [
+    51.5,
+    57.0
+   ],
+   "b": [
+    56.0,
+    61.5
+   ],
+   "lag_s": 4.5,
+   "affinity": 0.91,
+   "len": 6
+  },
+  {
+   "a": [
+    57.5,
+    63.0
+   ],
+   "b": [
+    81.0,
+    86.5
+   ],
+   "lag_s": 23.5,
+   "affinity": 0.79,
+   "len": 6
+  }
+ ],
+ "mirror_folds": [
+  {
+   "a": [
+    20.0,
+    23.0
+   ],
+   "b": [
+    35.0,
+    38.0
+   ],
+   "affinity": 0.88,
+   "len": 6
+  },
+  {
+   "a": [
+    21.0,
+    24.5
+   ],
+   "b": [
+    26.5,
+    30.0
+   ],
+   "affinity": 0.87,
+   "len": 7
+  },
+  {
+   "a": [
+    48.5,
+    52.5
+   ],
+   "b": [
+    59.5,
+    63.5
+   ],
+   "affinity": 0.88,
+   "len": 8
+  }
+ ],
+ "uniform": 0.2731468128064609,
+ "direction": [
+  {
+   "kind": "outbound",
+   "from_s": 1.0,
+   "to_s": 3.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 5.0,
+   "to_s": 8.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 10.0,
+   "to_s": 12.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 12.5,
+   "to_s": 15.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 16.5,
+   "to_s": 20.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 20.0,
+   "to_s": 23.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 23.5,
+   "to_s": 26.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 28.5,
+   "to_s": 31.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 35.5,
+   "to_s": 38.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 43.0,
+   "to_s": 45.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 47.5,
+   "to_s": 50.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 50.0,
+   "to_s": 54.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 61.0,
+   "to_s": 66.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 66.5,
+   "to_s": 70.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 70.5,
+   "to_s": 72.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 73.0,
+   "to_s": 75.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 75.5,
+   "to_s": 78.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 78.5,
+   "to_s": 82.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 83.0,
+   "to_s": 85.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 85.5,
+   "to_s": 87.5
+  }
+ ]
+}

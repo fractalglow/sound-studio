@@ -1,0 +1,36 @@
+MUSIC: Call and Response, pass 2: the voice alone
+Length 281.67 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 159 pitched sounds kept; 157 loud enough to weigh: 138 harmonic, 18 pure, short, 1 pure, long; 2 more too faint to weigh (40 dB under the loudest).
+Key: G major (r = 0.78), next C major (0.66).
+Pulse: every 0.454 s (132.0 per minute); it catches 88% of sound onsets (a random grid would catch 18%).
+
+Lines (sounds that hang together): 18 of 4+ sounds; 9 heard as melody by the rule.
+  Line 1: 10 sounds (10 harmonic), E4 to E5, left 0.22, 1:35.1 to 1:41.9. In key 90%, on the pulse 0%, median step 2 semitones (6 steps, 2 leaps).
+    MELODY.
+    1:35.1 E4  1:35.7 G4  1:36.0 A4  1:36.6 C5  1:36.9 D5  1:37.8 D#5  1:38.3 E5  1:40.5 E5  1:41.4 D5  1:41.9 C5
+    crescendo 1:35.1 to 1:38.3, +15.2 dB
+  Line 2: 10 sounds (10 harmonic), A3 to A4, left 0.22, 1:49.6 to 1:56.4. In key 70%, on the pulse 0%, median step 2 semitones (6 steps, 2 leaps).
+    Not melody: 70% in key, no more than chance (58%) would give for 10 sounds (p = 0.34).
+  Line 3: 8 sounds (8 harmonic), D4 to E5, left 0.22, 0:36.9 to 0:42.3. In key 100%, on the pulse 88%, median step 2 semitones (5 steps, 2 leaps).
+    MELODY.
+    0:36.9 E5  0:37.8 D5  0:38.4 C5  0:38.7 A4  0:39.6 G4  0:40.5 E4  0:41.4 D4  0:42.3 E4
+    diminuendo 0:36.9 to 0:41.4, -10.9 dB
+  Line 4: 8 sounds (8 harmonic), A4 to A5, left 0.22, 2:04.2 to 2:10.5. In key 100%, on the pulse 0%, median step 3 semitones (3 steps, 4 leaps).
+    MELODY.
+    2:04.2 A5  2:06.0 G5  2:06.9 E5  2:07.8 D5  2:08.4 C5  2:08.7 A4  2:09.6 C5  2:10.5 A4
+    diminuendo 2:06.0 to 2:09.6, -16.0 dB
+  Line 5: 8 sounds (8 harmonic), D4 to C5, left 0.22, 3:18.7 to 3:24.2. In key 75%, on the pulse 0%, median step 3 semitones (2 steps, 4 leaps).
+    Not melody: 75% in key, no more than chance (58%) would give for 8 sounds (p = 0.28).
+  Line 6: 7 sounds (7 harmonic), E4 to C5, left 0.22, 0:07.8 to 0:13.3. In key 100%, on the pulse 100%, median step 3 semitones (2 steps, 4 leaps).
+    MELODY.
+    0:07.8 A4  0:08.7 C5  0:10.1 A4  0:10.5 G4  0:11.4 E4  0:12.8 G4  0:13.3 A4
+    diminuendo 0:07.8 to 0:11.4, -6.4 dB
+  Line 7: 7 sounds (7 harmonic), A3 to F4, left 0.22, 0:22.3 to 0:27.8. In key 86%, on the pulse 100%, median step 3 semitones (2 steps, 4 leaps).
+    Not melody: 86% in key, no more than chance (58%) would give for 7 sounds (p = 0.14).
+  Line 8: 7 sounds (7 harmonic), D4 to C5, left 0.22, 1:06.0 to 1:11.4. In key 71%, on the pulse 0%, median step 3 semitones (2 steps, 4 leaps).
+    Not melody: 71% in key, no more than chance (58%) would give for 7 sounds (p = 0.38).
+
+Chords: none (no 3+ harmonic pitch classes starting together that fit a chord).
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

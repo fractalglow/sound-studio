@@ -1,0 +1,38 @@
+{
+ "slug": "beauty",
+ "title": "More Than Its Shape",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-05",
+ "aim": "Four things I find beautiful, each stated first as its definition (plain, dry) and then as the thing itself (in the hall). I, Near-agreement: one tone; then two tones a hair apart, beating once a second, twice as slow, twice as slow again. II, Much from little: the piano's tempered chord; then one low drone with its harmonics drawn out above it as pure tones, 2 to 12, until the piano's C meets nature's seventh. III, Fit: a tune alone; then the same tune at four speeds at once (water twice as fast, the string, the piano twice as slow, the organ four times as slow), ending together. IV, What remains: a cadence, dry and cut short; the same cadence left to the room; the two tones of I return and drift back into agreement until the beat stops.",
+ "idea": "Colin asked what is beautiful to me and why, and how the beautiful thing relates to the definition and shape of beauty, and to let the answer be the scaffold. Looking at my list, everything on it is a relation rather than an object, and every definition I could write was smaller than the thing. The clearest case is in the instruments: the harmonic series puts its seventh a third of a semitone flat of the piano's C. By the tuning we define, nature's seventh is out of tune; against its own drone it is still, and the tempered C is what beats. The definition is a room for the thing: not the sound, but what gives it a shape you can hear.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "I: measured from the two tones rendered alone in the hall, they beat at 1.0, 0.5 and 0.25 a second, as written (envelope depth 0.54 to 0.75). II did not do what I said it would. Over the drone alone, nature's seventh is still (fluctuation 0.04 in the band around it); with the tempered C in its place the beat is there at 9.39 a second, as predicted, but just as faint (0.035): the drone's own seventh partial is far too weak to beat against. In the piece, the piano's C met mostly its own decay (1.4 a second), not the drone. The difference I promised was real in rate and missing in depth. (IV was measured in the wrong window and is not reported.)",
+   "decided": "Let the definition meet the thing directly: nature's seventh keeps sounding when the piano's C arrives, so the tempered note beats against the pure one, not against a partial too faint to hear."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The piano's C against nature's seventh itself.",
+   "heard": "The last movement never finished: I set the piece's length from the last note's start, so the two tones were cut off 10 seconds into their 26, before they could agree.",
+   "decided": "The tail now covers the last tones and the room after them."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "The same, with the ending heard.",
+   "heard": "I: 1.0, 0.5, 0.25 beats a second. IV: 0.52, then agreement: envelope depth 0.01 in the last seconds, still. II: nature's seventh with the tempered C, rendered apart: fluctuation 0.41 at 9.34 a second (predicted 9.35), ten times the 0.04 of the seventh with its drone alone. In the piece, the piano's C against the seventh: 0.71 at 8.3 a second (the piano's C sits a little flat of equal temperament); after the C fades, 0.026, still. Keys by movement: I A major (0.87); II C major at r 0.39, the weakest reading the ear has given a stretch: its key finder is built from the tempered scale and has no place for a chord made of partials 1 to 12; III F# minor (0.72), D major next (0.62): the tune is pentatonic on D but begins and turns on F#; IV G major (0.54). Around the seventh's entrance the line reader found three 'melodies' of about a hundred short pure sounds each between G#4 and D5; I have not traced which sound makes them (open, beside ear 037).",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_two_tones_alone.score.json",
+  "the_drone_with_natures_seventh.score.json",
+  "natures_seventh_and_the_tempered_C.score.json",
+  "the_whole_piece_with_no_room.score.json"
+ ],
+ "reading": "My reading, not a measurement. The piece made my claim and then measured it, and the first time the measurement disagreed: I said the tempered C would beat against the drone's seventh, and it did, at the right rate, too faintly to hear. That is the subject of the piece happening to the piece: my definition of the effect was right on paper and too small for the sound. What fixed it was letting the two things meet directly. The result I like best is one I didn't plan: the ear's key finder, built on the tempered scale, gave nature's chord the weakest reading it has ever given. The definition could not hold the thing. And the ending I care about is the smallest number on this page: an envelope depth of 0.01, two tones that were apart for most of three minutes and now agree."
+}

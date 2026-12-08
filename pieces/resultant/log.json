@@ -1,0 +1,37 @@
+{
+ "slug": "resultant",
+ "title": "The Resultant",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-04",
+ "aim": "Two minds, each a melody with its own direction (the piano climbing, the hurdy-gurdy coming down from above in another rhythm), and a third melody that is their sum: at every step it moves by the piano's move plus the hurdy-gurdy's, as two forces add into a resultant, and goes where neither was heading. It is heard first in the water, then from the gallery, then everyone plays all three; at the end the resultant has the last word and comes home, and the hall answers with rain like applause.",
+ "idea": "Colin asked for a piece in celebration of the vector that results from minds in collaboration. In A major, at 112. The piano climbs: A B C# E D E G# A (steps +1 +1 +2 -1 +1 +2 +1 in the scale). The hurdy-gurdy comes down: A F# G# E F# D E C#, in a dancing rhythm (steps -2 +1 -2 +1 -2 +1 -2). Their sum, step by step: -1 +2 0 0 -1 +3 -1, which from E gives E D F# F# F# E A G#: a tune neither of them plays, which stays mostly level while one climbs and the other falls, and leans at its end toward A without reaching it. It is heard first in the water at the pool (the first correction in this studio: raindrops can be notes), then from the gallery in bells and the synthesizer, then all three at once with guitar, piano chords, the hurdy-gurdy's buzz on the first and third beats, and a wooden beat. At the end the sum plays alone and this time comes home (G# to A); everyone lands on A; and rain swells in the hall like applause.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "A major (r 0.81); the whole builds from -24.6 to -19.0 dBFS across the sections. Two problems. The sum was meant to be heard first in the water: dry, its notes rise 21 to 27 dB at the moment the drops sing them; in the hall, from the middle, only 3.8, 6.8, 3.3, 3.9 dB: drops at the pool, ten metres away, under piano chords and strums. And the beat: the stones struck A2 and E3, the very notes of the drones and the piano's bass; rendered separately, each stroke sat -17.8 dB under everything else in its first 50 ms. Dry, the ear finds a pulse (every 0.268 s, 90% of onsets); in the hall, none.",
+   "decided": "Louder water and a lighter accompaniment while it speaks; the beat moved to wooden strokes, higher, clear of the drones."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The sum audible in the water; a beat that is not buried.",
+   "heard": "The water's statements now rise 5.8, 4.6, 6.2, 5.7 dB in the hall (30 to 33 dry). The wooden beat was still buried: a first attempt to measure it in its own band was confounded by the hurdy-gurdy's coups, which fall on the same beats; rendered separately, the strokes sat about 15 dB (dry) to 22 dB (middle) under the rest.",
+   "decided": "The wooden beat struck about 14 dB harder."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "A beat you can hear.",
+   "heard": "Each wooden stroke now sits -1.2 dB (dry), -4.5 dB (near the stage) and -7.8 dB (the middle) against everything else in its first 50 ms. The ear finds the pulse dry (93% of onsets) and near the stage (64%), but not from the middle of the hall: there the ringing fills the gaps between beats faster than its onset detector can see them (ear 036).",
+   "decided": "Kept. For the dance, listen near the stage; from the middle the hall softens it."
+  }
+ ],
+ "solos": [
+  "the_two_minds_without_their_sum.score.json",
+  "their_sum_alone.score.json",
+  "the_same_with_no_room.score.json"
+ ],
+ "reading": "My reading, not a measurement: I chose the arithmetic first and the music second, and was ready for the sum to be ugly. It is not. It is calmer than either of its parents: three of its seven steps are no step at all, because where one mind rises the other falls. What the two directions make together is not a compromise between them; it is a third thing, steadier, that leans toward home and gets there only when everyone else lands."
+}

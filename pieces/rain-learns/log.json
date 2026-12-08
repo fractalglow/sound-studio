@@ -1,0 +1,44 @@
+{
+ "slug": "rain-learns",
+ "title": "Rain Learns the Tune",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-03",
+ "idea": "Made after Colin's correction that any sound can be a note: whether it is heard as music depends on how it relates to the rest. A song in A minor that turns to C major for its refrain: intro, verse, refrain, verse, refrain, bridge, a last refrain that builds, outro. Guitar strums carry the chords, a lead string the tune, a wooden bar the bass. The rain begins as weather, the world of the first piece, and section by section tunes itself: to the chords' tones, then to the scale, then to the pulse; in the bridge it plays a line of its own, and in the last refrain it sings the tune back, half a beat behind.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "The whole form, the rain's journey, the tune in the same register as the strums, four strums a bar.",
+   "heard": "The tune survived as 5 notes. Lines the ear called melody were fragments of the strums. Key read E minor or G major. The render had to turn the piece down x0.44. The ear also lost the tuned rain: it split drops into two kinds and threw out drops sung on chord tones as the guitar's overtones.",
+   "decided": "Two causes, both mine: the arrangement buried the tune (same register, a wall of 24 plucks a bar), and the ear had a gate in a new place. Fixed the ear first (a drop rising on a ringing partial is a new sound; one place for all short pure sounds), checked it against the calibration set, then rearranged."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The tune an octave up, above the chords; three softer strums a bar.",
+   "heard": "The tune is one line of 44 notes, E5 to E6, 100% in key, 91% on the pulse. Verse phrase (9 notes) and refrain phrase (9 notes) both found returning; the 11-chord progression returns; pulse 84 per minute. The bridge's water line heard as melody, every note a chord tone. The last refrain's chords crescendo +11.9 dB. But the tune broke into fragments in the last refrain, where the rain's echo was nearly as loud as the tune.",
+   "decided": "An echo should be softer than what it echoes."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "The rain's echo softer.",
+   "heard": "The last refrain's tune is a line again, with its own crescendo (+6.2 dB). But the picture showed the loudness nearly flat at about -20 dB from 0:06 to 1:31: verses as loud as refrains, the low end heavy.",
+   "decided": "A crescendo means little when nothing around it is quieter. Colin heard exactly this lack in the first piece."
+  },
+  {
+   "n": 4,
+   "score": "pass4.score.json",
+   "intent": "A dynamic shape: verses soft, refrains fuller, the bridge falls away, the last refrain builds to the loudest point. A lighter bass bar.",
+   "heard": "Level by 4 s: intro -45, verse about -28, refrains -22 to -23, bridge down to -35, last refrain -28 to -21 to -18 dB (the loudest), outro -38. The ear's lines now break where sections change loudness, so it links fewer returns: a limit of the ear.",
+   "decided": "Finished, and left for Colin's ears. I did not adjust the ear to make my own piece read better."
+  }
+ ],
+ "solos": [
+  "the_rain_alone.score.json",
+  "the_tune_alone.score.json",
+  "the_accompaniment_alone.score.json"
+ ],
+ "reading": "My reading, not a measurement: a song about how a sound becomes music: not by what it is, but by what it answers to. The rain never changes its nature; it is always water. It changes its relations: to the chords, the scale, the pulse, and at last to the tune itself.",
+ "listener": "Colin, listening, 2026-12-03: \"This latest piece sounds much more musical to my ear.\" (He listened to the layers too.)"
+}

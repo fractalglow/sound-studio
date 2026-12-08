@@ -1,0 +1,82 @@
+{
+ "middle": {
+  "II_pairs": {
+   "D3": {
+    "want": 1.0,
+    "got": 1.0
+   },
+   "A3": {
+    "want": 1.5,
+    "got": 1.49
+   },
+   "D4": {
+    "want": 2.0,
+    "got": 2.0
+   },
+   "F#4": {
+    "want": 3.0,
+    "got": 3.0
+   }
+  },
+  "III_shared_A4": {
+   "want": 1.27,
+   "got": [
+    0.44,
+    0.44,
+    0.49,
+    null,
+    0.34,
+    0.34
+   ]
+  },
+  "IV_miss": {
+   "first_over_A": 0.61,
+   "second_over_Cm": 0.78
+  },
+  "IV_Eb5_dB": {
+   "first": 52.2,
+   "second": 52.8,
+   "C#5_first": 29.3
+  }
+ },
+ "dry": {
+  "II_pairs": {
+   "D3": {
+    "want": 1.0,
+    "got": 1.0
+   },
+   "A3": {
+    "want": 1.5,
+    "got": 1.49
+   },
+   "D4": {
+    "want": 2.0,
+    "got": 2.0
+   },
+   "F#4": {
+    "want": 3.0,
+    "got": 3.0
+   }
+  },
+  "III_shared_A4": {
+   "want": 1.27,
+   "got": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    0.34
+   ]
+  },
+  "IV_miss": {
+   "first_over_A": 1.13,
+   "second_over_Cm": 1.08
+  },
+  "IV_Eb5_dB": {
+   "first": 51.7,
+   "second": 50.6,
+   "C#5_first": 35.0
+  }
+ }
+}

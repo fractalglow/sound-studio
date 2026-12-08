@@ -1,0 +1,1 @@
+rendered 100 s: 127 string plucks, 27 stones, 0 drops, 228 raindrops

@@ -1,0 +1,68 @@
+MUSIC: Phase and Mirror, pass 2
+Length 281.74 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 1376 pitched sounds kept; 982 loud enough to weigh: 631 pure, short, 245 harmonic, 91 struck, 15 pure, long; 394 more too faint to weigh (40 dB under the loudest).
+Key: D major (r = 0.8), next B minor (0.57).
+Pulse: every 0.25 s (240.0 per minute); it catches 57% of sound onsets (a random grid would catch 32%). Weak.
+
+Lines (sounds that hang together): 41 of 4+ sounds; 13 heard as melody by the rule.
+  Texture: 12 lines of short pure (drop-like) sounds, 144 sounds in all, 92% in key, median steps 0.0, 3.0, 0.0, 0.0, 0.0, 0.0... semitones; none heard as melody.
+  Line 1: 77 sounds (77 pure, short), C#6 to D#7, left 0.16, 2:41.6 to 2:55.7. In key 99%, on the pulse 31%, median step 0 semitones (18 steps, 9 leaps).
+    MELODY.
+    2:41.6 E6  2:41.7 E6  2:41.8 E6  2:41.9 E6  2:42.1 E6  2:42.1 E6  2:42.2 D6  2:42.6 D6  2:44.1 E6  2:44.3 E6  2:44.6 E6  2:44.6 E6  2:45.1 D6  2:45.1 D6  2:45.2 E6  2:45.3 A6  2:45.6 A6  2:45.6 A6  2:45.7 C#6  2:45.7 C#6  2:45.8 C#6  2:46.0 D6  2:46.1 E6  2:47.6 E6  2:47.7 E6  2:47.8 E6  2:47.9 A6  2:48.0 E6  2:48.0 D6  2:48.0 E6  2:48.3 D6  2:48.6 D7  2:48.6 C#7  2:48.7 D7  2:48.8 D#7  2:48.8 D7  2:49.4 C#7  2:49.5 A6  2:49.7 E6  2:49.8 E6 ...
+    diminuendo 2:45.7 to 2:49.4, -11.1 dB
+    returns (transposed +2 semitones): 5 notes at 2:51.7-2:52.6 come back at 2:52.6-2:52.8: D6 E6 E6 E6 E6
+  Line 2: 84 sounds (84 pure, short), G#4 to D#7, centre, 2:42.1 to 3:11.4. In key 93%, on the pulse 36%, median step 0 semitones (16 steps, 14 leaps).
+    MELODY.
+    2:42.1 A6  2:42.2 A6  2:42.3 E6  2:42.4 D6  2:42.8 E6  2:43.7 F#6  2:43.7 F#6  2:43.8 F#6  2:44.0 B5  2:44.1 E5  2:44.3 E5  2:44.4 E5  2:44.5 E5  2:44.6 E5  2:44.6 F#5  2:44.7 F#5  2:44.9 E5  2:45.1 D5  2:45.1 D5  2:45.2 D5  2:45.4 D5  2:45.6 D5  2:45.8 D5  2:45.8 D5  2:46.3 D5  2:46.4 C#5  2:46.4 D5  2:46.4 D#5  2:46.7 C#5  2:47.2 A4  2:47.5 A4  2:47.5 A4  2:48.8 D5  2:49.2 D5  2:49.2 D5  2:50.7 D5  2:50.9 D5  2:51.0 D5  2:51.6 D5  2:51.9 D5 ...
+    crescendo 2:42.3 to 2:45.8, +37.1 dB
+    crescendo 2:46.4 to 2:50.7, +8.1 dB
+    diminuendo 3:05.8 to 3:09.3, -31.0 dB
+    returns (transposed +12 semitones): 5 notes at 2:44.3-2:44.6 come back at 3:08.4-3:09.3: E5 E5 E5 E5 F#5
+  Line 3: 54 sounds (54 pure, short), B5 to F7, left 0.13, 2:41.6 to 2:55.8. In key 94%, on the pulse 24%, median step 0 semitones (5 steps, 21 leaps).
+    MELODY.
+    2:41.6 C#7  2:42.0 C#7  2:42.1 D7  2:42.2 D#7  2:42.2 A6  2:42.3 A6  2:42.5 A6  2:42.6 A6  2:42.7 A6  2:42.8 A6  2:42.9 A6  2:43.0 A6  2:43.0 A6  2:43.3 C#7  2:43.8 F#6  2:44.7 F#6  2:44.7 F#6  2:45.1 C#7  2:45.3 E6  2:45.4 A6  2:45.4 C#7  2:45.6 D6  2:45.7 D6  2:45.7 D6  2:47.0 B5  2:47.0 B5  2:47.9 D6  2:47.9 D6  2:48.0 A6  2:48.1 A6  2:48.3 E6  2:48.5 E6  2:48.5 E6  2:48.6 D7  2:48.7 D7  2:48.8 C#7  2:50.5 C#7  2:50.9 A6  2:50.9 C#7  2:51.3 A6 ...
+    diminuendo 2:45.7 to 2:48.8, -12.4 dB
+  Line 4: 37 sounds (37 pure, short), D5 to A6, left 0.12, 3:02.6 to 3:20.8. In key 92%, on the pulse 54%, median step 0 semitones (5 steps, 9 leaps).
+    MELODY.
+    3:02.6 A6  3:05.8 E6  3:05.8 E6  3:05.9 E6  3:05.9 E6  3:06.1 F6  3:06.3 F6  3:06.5 F6  3:06.5 F#6  3:06.8 A6  3:07.2 E6  3:07.3 E6  3:07.5 E6  3:07.5 E6  3:07.8 E6  3:07.9 F#6  3:08.3 A6  3:08.4 A6  3:09.0 D5  3:09.8 D5  3:10.1 D5  3:10.2 D5  3:10.3 D5  3:10.5 A5  3:10.5 E6  3:10.8 F#6  3:11.5 E6  3:12.1 E6  3:12.1 E6  3:17.1 A6  3:17.6 E6  3:20.2 E6  3:20.3 E6  3:20.3 E6  3:20.4 E6  3:20.7 E6  3:20.8 E6
+    crescendo 3:06.3 to 3:10.3, +30.9 dB
+    diminuendo 3:17.6 to 3:20.8, -9.9 dB
+    returns (transposed +1 semitones): 4 notes at 3:05.8-3:06.1 come back at 3:06.1-3:06.5: E6 E6 E6 F6
+  Line 5: 46 sounds (46 pure, short), A4 to A6, centre, 2:30.4 to 2:53.5. In key 93%, on the pulse 35%, median step 1 semitones (12 steps, 12 leaps).
+    MELODY.
+    2:30.4 D6  2:32.2 E6  2:36.1 A6  2:36.6 D6  2:38.1 E6  2:39.1 D5  2:39.6 D5  2:41.6 E5  2:42.1 D5  2:42.1 D6  2:42.6 D6  2:43.9 B5  2:44.1 B5  2:44.1 E5  2:44.2 E5  2:44.4 E5  2:44.7 E5  2:45.4 D#5  2:46.3 D5  2:46.6 B4  2:46.9 B4  2:47.6 A4  2:47.9 D5  2:48.2 F#5  2:49.3 D5  2:49.4 D5  2:50.4 E5  2:50.6 F#5  2:50.7 F#5  2:50.8 F#5  2:50.8 F#5  2:50.9 F#5  2:51.0 D5  2:51.6 D5  2:51.9 C5  2:52.0 D5  2:52.1 D5  2:52.1 D5  2:52.2 D5  2:52.3 D5 ...
+    crescendo 2:36.1 to 2:39.6, +28.9 dB
+    crescendo 2:42.1 to 2:47.9, +20.2 dB
+    returns (transposed -4 semitones): 6 notes at 2:50.4-2:50.9 come back at 2:51.9-2:52.3: E5 F#5 F#5 F#5 F#5 F#5
+  Line 6: 38 sounds (38 pure, short), E6 to D#7, centre, 2:45.6 to 2:55.8. In key 97%, on the pulse 26%, median step 0 semitones (6 steps, 9 leaps).
+    MELODY.
+    2:45.6 D7  2:45.7 D7  2:45.9 A6  2:45.9 A6  2:46.0 A6  2:46.3 A6  2:46.5 E6  2:46.6 E6  2:46.7 E6  2:46.8 E6  2:46.9 F#6  2:47.4 E6  2:47.5 C#7  2:47.6 A6  2:47.8 A6  2:47.9 C#7  2:47.9 D#7  2:48.2 D7  2:48.2 C#7  2:48.6 D7  2:48.6 D7  2:48.7 D7  2:48.8 D7  2:48.8 A6  2:49.4 E6  2:49.5 E6  2:49.6 E6  2:49.6 E6  2:50.0 E6  2:50.5 E6  2:51.7 A6  2:53.7 A6  2:53.8 A6  2:53.8 A6  2:53.8 A6  2:54.0 A6  2:55.4 A6  2:55.8 F#6
+    returns (transposed +5 semitones): 5 notes at 2:45.9-2:46.5 come back at 2:48.6-2:48.8: A6 A6 A6 A6 E6
+  Line 7: 35 sounds (35 pure, short), D6 to F#7, centre, 2:45.1 to 2:52.1. In key 100%, on the pulse 31%, median step 1.5 semitones (3 steps, 15 leaps).
+    MELODY.
+    2:45.1 A6  2:45.2 A6  2:45.2 A6  2:45.3 E6  2:45.5 A6  2:45.6 D6  2:45.6 D7  2:45.7 A6  2:45.8 A6  2:46.0 C#7  2:47.9 C#7  2:48.0 D6  2:48.0 E6  2:48.1 D7  2:48.1 D7  2:48.2 D7  2:48.2 D7  2:48.2 C#7  2:48.3 A6  2:48.6 D7  2:48.6 A6  2:48.7 A6  2:48.7 A6  2:48.7 A6  2:48.8 A6  2:48.8 A6  2:49.8 E6  2:49.9 E6  2:50.1 E6  2:50.1 E6  2:51.3 E6  2:51.6 A6  2:51.7 D7  2:52.0 F#7  2:52.1 E7
+    returns (transposed -5 semitones): 6 notes at 2:48.6-2:48.8 come back at 2:48.8-2:51.3: D7 A6 A6 A6 A6 A6
+  Line 8: 19 sounds (19 pure, short), G#4 to D7, centre, 0:01.6 to 0:30.1. In key 95%, on the pulse 37%, median step 2 semitones (7 steps, 7 leaps).
+    MELODY. 25% of its notes are tones of the chord beneath.
+    0:01.6 F#5  0:03.1 E6  0:05.7 F#6  0:06.1 E6  0:07.2 E6  0:08.1 E6  0:09.1 E6  0:11.7 F#6  0:12.1 E6  0:12.6 D7  0:15.3 E6  0:15.6 D6  0:17.1 G#4  0:18.6 C#5  0:21.6 D5  0:23.1 A4  0:24.6 C#5  0:27.3 D5  0:30.1 D5
+    crescendo 0:15.3 to 0:18.6, +29.7 dB
+
+Chords: 14 named, 29 unnamed: 0:12.5 D/F#  0:18.6 F#aug  0:21.6 C#sus4/G#  1:00.6 G#m7/D#  1:02.4 C#5/G#  1:09.6 G#m7  1:12.6 G#m7/B  1:15.6 Fdim/G#  1:36.6 Dsus2  1:39.6 Amaj7/G#  2:00.6 B5/F#  2:33.6 B5/F#  3:40.8 C#5/G#  3:45.6 Edim/A#
+  chords: crescendo 0:00.5 to 0:21.6, +20.6 dB
+  chords: crescendo 0:42.5 to 1:00.6, +16.0 dB
+  chords: crescendo 1:02.4 to 1:12.6, +19.2 dB
+  chords: diminuendo 1:21.6 to 1:30.6, -20.2 dB
+  chords: crescendo 1:45.6 to 2:14.0, +11.3 dB
+  chords: diminuendo 2:21.6 to 2:30.6, -10.6 dB
+  chords: diminuendo 3:30.6 to 3:42.5, -12.8 dB
+
+Roles (relational constitution: the same pitch made different things by what sounds with it):
+  D: root of D/F# (0:12.5); fifth of F#aug (0:18.6); outside the chord of C#sus4/G# (0:21.6); outside the chord of G#m7/D# (1:00.6); outside the chord of C#5/G# (1:02.4); outside the chord of G#m7 (1:09.6); outside the chord of G#m7/B (1:12.6); outside the chord of Fdim/G# (1:15.6) ...
+  F#: third of D/F# (0:13.6); fourth (sus4) of C#sus4/G# (0:22.6); outside the chord of C#5/G# (1:02.4); seventh of G#m7 (1:11.0); outside the chord of Fdim/G# (1:15.6); outside the chord of Amaj7/G# (1:39.6); outside the chord of Edim/A# (3:45.6)
+  G#: outside the chord of D/F# (0:12.5); outside the chord of F#aug (0:18.6); fifth of C#5/G# (1:03.5); outside the chord of Dsus2 (1:36.6)
+  B: outside the chord of D/F# (0:14.5); outside the chord of C#sus4/G# (0:23.8); root of B5/F# (2:02.5)
+  D#: outside the chord of C#sus4/G# (0:21.6); fifth of G#m7 (1:11.0); outside the chord of B5/F# (2:33.6)
+  C#: root of C#sus4/G# (0:22.6); outside the chord of Dsus2 (1:36.6); outside the chord of B5/F# (2:33.6)
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

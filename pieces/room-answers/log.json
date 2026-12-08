@@ -1,0 +1,37 @@
+{
+ "slug": "room-answers",
+ "title": "The Room Answers",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-04",
+ "aim": "Write the silences for the room. A short phrase, then rest, and the hall answers, and after the hall the cave; the calls grow and the rests shorten until the room's answers sound under the next call and become part of the harmony; one deep note for the cave; then a quiet chord high up, and the room has the last word.",
+ "idea": "The first piece for the piano, and the first written for the stone hall rather than played in it afterwards, after Colin said that depth adds its own context. In E flat, at 56 a minute. I: four calls of one bar each, a little louder each time, every one followed by a bar and a half of rest. II: the calls lengthen into four bars of melody over slow chords, the pedal changed each bar, so the hall is still sounding the last chord under the next. III: E flat in the two lowest octaves, struck hard, and a chord above it, held three bars, for the cave's long low ringing. IV: a quiet chord high up, let go after a bar and a half; the rest is the room. The piano stands on the stage; you hear it from the middle of the hall unless you choose otherwise.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed, pedal held through each rest.",
+   "heard": "The whole piece came out near -50 dBFS: the new piano's output was set far too low (piano 007). The ear found the key (E flat major, r 0.94) and the melodies; the closing chord measured 15 dB under everything else.",
+   "decided": "Raised the piano's output fourteen times (in the model, for every piece); closing chord a little louder."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The same, audible.",
+   "heard": "Levels now: the calls -37 dBFS on average, II -25, the deep note -31, the closing chord -45. But in the rests the room was not answering. Measured against the same score rendered dry, the rests were within 2 to 4 dB of the dry piano: what sounded there was the piano's own strings, still ringing with the pedal down. One second after each call: call 1: hall -47.1, dry -47.6 dBFS; call 2: hall -43.6, dry -43.9 dBFS; call 3: hall -41.0, dry -44.4 dBFS; call 4: hall -40.2, dry -42.9 dBFS.",
+   "decided": "The room cannot answer while the piano is still talking. Keys and pedal now let go as each call ends, and the closing chord is let go after a bar and a half."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "The rests belong to the room.",
+   "heard": "Rendered dry, every rest is silent within half a second. In the hall, half a second after each call ends: -47.5, -36.8, -38.3, -39.9 dBFS; then the room falls about 12.5 dB a second (a decay time near 4.8 s, the hall and the cave together) and is gone into the background about 5 s later. That is the answer, and it is only the room. The key is still read as E flat major (0.94).",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_piano_with_no_room.score.json",
+  "the_calls_alone.score.json",
+  "the_deep_note_alone.score.json"
+ ],
+ "reading": "My reading, not a measurement: the lesson of pass 2 is the piece. I wrote rests for the room and then filled them with the piano's own ringing, because the pedal felt like part of playing. To let the space answer, the instrument has to stop. \"The piano with no room\" plays the same score dry: in it, every rest is silence."
+}

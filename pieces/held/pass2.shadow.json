@@ -1,0 +1,42 @@
+{
+ "folds": [],
+ "mirror_folds": [],
+ "uniform": 0.34624413145539906,
+ "direction": [
+  {
+   "kind": "balanced",
+   "from_s": 5.5,
+   "to_s": 7.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 12.5,
+   "to_s": 14.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 15.0,
+   "to_s": 17.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 17.5,
+   "to_s": 19.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 19.5,
+   "to_s": 24.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 28.5,
+   "to_s": 34.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 35.5,
+   "to_s": 38.0
+  }
+ ]
+}

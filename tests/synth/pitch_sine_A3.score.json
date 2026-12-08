@@ -1,0 +1,1 @@
+{"title": "pitch_sine_A3", "length": 3, "events": [{"t": 0.05, "src": "synth", "patch": "pure", "note": "A3", "len": 2}], "gain_db": 0, "patches": {"pure": {"osc": [{"wave": "sine"}], "amp": {"a": 0.01, "d": 1, "s": 1, "r": 0.5}}}}

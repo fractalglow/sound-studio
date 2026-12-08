@@ -1,0 +1,12 @@
+SHADOWMAP: Call and Response, pass 2: the voice alone
+4:41.7 in 564 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 5% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (2): stretches that return.
+  0:08.5-0:15.0 folds onto 3:33.5-3:40.0 (205 s later, affinity 0.84)
+  1:21.0-1:27.0 folds onto 4:15.5-4:21.5 (174.5 s later, affinity 0.87)
+Mirror folds (1): stretches that return reversed.
+  3:33.5-3:37.5 mirrors 3:51.5-3:55.5 (affinity 0.88)
+Most compressed time (resembles most of the rest): 0:07.5-0:08.0, 0:11.5-0:13.5, 0:24.0-0:26.5, 0:36.5-0:38.0, 0:38.5-0:39.0, 0:54.5-0:56.0
+Most open time (resembles least): 0:14.0-0:14.5, 0:22.5-0:23.0, 0:28.0-0:29.0, 0:42.0-0:44.0, 0:57.5-0:58.5, 1:11.5-1:13.0
+Direction, relative to G major's tonic triad: outbound 0:22.0-0:24.5; inbound 0:26.5-0:29.0; outbound 0:41.0-0:43.5; inbound 0:52.5-0:55.0; balanced 1:05.5-1:08.5; inbound 1:08.5-1:12.5; outbound 1:21.5-1:24.0; balanced 1:24.0-1:26.0; outbound 1:36.5-1:39.0; outbound 1:51.5-1:54.0; inbound 2:04.0-2:07.0; outbound 2:07.0-2:10.0; balanced 2:35.5-2:37.5; outbound 2:48.0-2:51.0

@@ -1,0 +1,1 @@
+{"title": "fm", "length": 2.5, "events": [{"t": 0, "src": "synth", "patch": "b", "note": "A4", "len": 2}], "gain_db": 0, "patches": {"b": {"osc": [{"wave": "fm", "ratio": 3.5, "index": 2.5}], "amp": {"a": 0.002, "d": 1, "s": 1, "r": 0.5}}}}

@@ -1,0 +1,19 @@
+RAYS: Call and Response, pass 2: the guitar alone
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 118 sounds (118 harmonic), A3 to A5, 98% in key, median step 3. MELODY.
+  0:04.6 E4  0:05.0 G4  0:05.5 G#4  0:06.0 A4  0:15.1 A4  0:16.0 C5  0:17.3 A4  0:17.8 G4  0:18.7 E4  0:20.1 G4  0:20.5 A4  0:29.6 D4  0:30.5 F4  0:31.9 D4  0:32.3 C4  0:33.2 A3 ...
+From below: 104 sounds (104 harmonic), A3 to G5, 98% in key, median step 3. MELODY.
+  0:04.6 E4  0:05.0 G4  0:05.5 G#4  0:06.0 A4  0:15.1 A4  0:16.0 C5  0:17.3 A4  0:17.8 G4  0:18.7 E4  0:20.1 G4  0:20.5 A4  0:29.6 D4  0:30.5 F4  0:31.9 D4  0:32.3 C4  0:33.2 A3 ...
+From the left: 117 sounds (117 harmonic), A3 to G5, 98% in key, median step 2.5. MELODY.
+  0:04.6 E4  0:05.0 G4  0:05.5 G#4  0:06.0 A4  0:15.1 A4  0:16.0 C5  0:17.3 A4  0:17.8 G4  0:18.7 E4  0:20.1 G4  0:20.5 A4  0:29.6 D4  0:30.5 F4  0:31.9 D4  0:32.3 C4  0:33.2 A3 ...
+From the right: 117 sounds (117 harmonic), A3 to G5, 98% in key, median step 2.5. MELODY.
+  0:04.6 E4  0:05.0 G4  0:05.5 G#4  0:06.0 A4  0:15.1 A4  0:16.0 C5  0:17.3 A4  0:17.8 G4  0:18.7 E4  0:20.1 G4  0:20.5 A4  0:29.6 D4  0:30.5 F4  0:31.9 D4  0:32.3 C4  0:33.2 A3 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 68%
+  from above / from the left: 94%
+  from above / from the right: 94%
+  from below / from the left: 73%
+  from below / from the right: 73%
+  from the left / from the right: 100%

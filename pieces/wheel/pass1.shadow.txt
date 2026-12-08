@@ -1,0 +1,10 @@
+SHADOWMAP: The Wheel, pass 1
+1:35.5 in 191 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 7% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds: none (no stretch of 3 s returns with affinity >= 0.75 standing 0.15 above its surroundings).
+Mirror folds (1): stretches that return reversed.
+  0:11.5-0:15.0 mirrors 0:22.5-0:26.0 (affinity 0.77)
+Most compressed time (resembles most of the rest): 0:05.0-0:10.0, 0:10.5-0:11.0, 0:25.0-0:25.5, 0:32.5-0:33.0, 0:35.0-0:35.5, 0:36.0-0:37.5
+Most open time (resembles least): 0:14.0-0:16.0, 0:48.0-0:48.5, 0:51.5-0:54.0, 0:58.5-0:59.5, 1:00.5-1:01.0, 1:09.5-1:10.0
+Direction, relative to C major's tonic triad: outbound 0:07.5-0:09.5; outbound 0:11.0-0:13.5; inbound 0:16.0-0:18.5; inbound 0:20.5-0:23.0; inbound 0:24.0-0:26.0; inbound 0:39.0-0:41.0; outbound 0:41.0-0:43.0; inbound 0:43.5-0:46.5; outbound 0:51.0-0:54.0; inbound 0:59.5-1:02.0; outbound 1:02.0-1:05.0; outbound 1:05.5-1:08.5; inbound 1:10.5-1:14.0; outbound 1:14.5-1:18.0

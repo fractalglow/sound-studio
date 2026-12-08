@@ -1,0 +1,17 @@
+SHADOWMAP: The Resultant, pass 3
+1:35.4 in 191 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 32% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (2): stretches that return.
+  0:09.0-0:15.0 folds onto 0:26.0-0:32.0 (17 s later, affinity 0.83)
+  1:04.5-1:10.0 folds onto 1:08.5-1:14.0 (4 s later, affinity 0.9)
+Mirror folds (8): stretches that return reversed.
+  0:06.5-0:11.0 mirrors 0:34.5-0:39.0 (affinity 0.86)
+  0:08.0-0:12.0 mirrors 1:09.5-1:13.5 (affinity 0.89)
+  0:08.5-0:12.0 mirrors 1:05.5-1:09.0 (affinity 0.9)
+  0:17.5-0:20.5 mirrors 1:07.0-1:10.0 (affinity 0.87)
+  0:19.0-0:23.0 mirrors 0:25.5-0:29.5 (affinity 0.88)
+  0:26.0-0:29.0 mirrors 1:06.0-1:09.0 (affinity 0.82)
+Most compressed time (resembles most of the rest): 0:09.0-0:10.0, 0:19.0-0:20.0, 0:28.0-0:28.5, 1:00.5-1:01.0, 1:02.0-1:06.5, 1:08.0-1:10.0
+Most open time (resembles least): 0:06.0-0:06.5, 0:13.5-0:16.0, 0:22.5-0:24.0, 1:13.5-1:15.5, 1:16.5-1:19.5
+Direction, relative to A major's tonic triad: outbound 0:01.0-0:04.0; outbound 0:05.5-0:07.5; inbound 0:07.5-0:10.5; outbound 0:13.0-0:16.0; inbound 0:16.0-0:19.0; outbound 0:19.0-0:21.0; inbound 0:21.0-0:23.0; balanced 0:23.0-0:25.0; outbound 0:25.0-0:27.0; inbound 0:31.5-0:34.0; outbound 0:35.0-0:38.0; inbound 0:38.0-0:40.0; outbound 0:40.5-0:44.0; inbound 0:44.0-0:49.5

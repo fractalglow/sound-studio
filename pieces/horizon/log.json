@@ -1,0 +1,38 @@
+{
+ "slug": "horizon",
+ "title": "Toward the Moving Horizon",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-03",
+ "aim": "Majesty, beauty and wonder at being and becoming. One motif keeps its shape (up, up, down, up: its topology) while its intervals stretch, carried by every instrument the studio has, toward a horizon tone that is always one step ahead, so each time the music arrives home, home has moved; at the end the horizon keeps rising past where the music can follow, into what might be beyond.",
+ "idea": "Asked for by Colin: a piece for all the instruments at once, on majesty, beauty and wonder at being and becoming among topology, moving toward a moving horizon, and imagining what might lie beyond. Being: a low D, a pad opening, light rain, and the motif as it is (D E A F# B). Becoming: four keys, D, E, F#, G#, each a slow progression (I, vi, IV, V suspended, V) that leads home, and each time it arrives a step higher instead, where the horizon was. The motif keeps its shape and stretches, 1, 1.5, 2, 2.5 times, in the guitar; the synthesizer answers it a bar later (breath, then lead), bells echo it, and the drops learn it. Guitar arpeggios, then strums; pad and bass; stone striking more often; rain growing. Above everything, one glass tone held for the whole three minutes, always on the key not yet reached, gliding ahead in the last bar of each section. Beyond: the last arrival does not resolve. The guitars fall away; the pad and the horizon keep rising, continuously; the bells play the motif three times as wide, slower, higher.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "Level by section: -27.1, -24.2, -21.3, -18.0, -18.3, -27.5 dBFS: a build, but the summit (G#) no louder than F#. The opening, meant as stillness, was the roughest part of the piece (0.82). A new measurement, journey.py, found the motif's shape (up, up, down, up) only four times, and not once in D or E: sung at octave 4 it sat inside the arpeggio's range, and the ear heard the two as one line.",
+   "decided": "The motif raised above the accompaniment in every section and played louder; the arpeggio softer; the opening's bass and stone softer."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "The motif heard above everything.",
+   "heard": "The motif's shape now found in D, exactly as written (D5 E5 A5 F#5 B5), and in E and F#. The opening's roughness fell to 0.65. But the summit still measured no louder than F# (-18.5 both). The cause was in my score: dynamics are straight lines between points, and the line ran from +4 at the start of G# down to -2 at the start of Beyond. The summit was a long diminuendo.",
+   "decided": "G# holds its level to its last bar; the fall comes at the threshold of Beyond."
+  },
+  {
+   "n": 3,
+   "score": "pass3.score.json",
+   "intent": "A build to the summit, then the threshold.",
+   "heard": "Level by section: being -30.5, D -26.3, E -23.5, F# -19.2, G# -16.6, beyond -29.0 dBFS: each section louder, the summit loudest. Key by section: D major; D major; E major; C# major; C# major; A# major. D and E are heard as written; F# and G# are both heard as C# major, a near tie each time with what I wrote (0.83 against 0.81 for F#). Beyond, where the guitars stop and the pad and horizon rise, is heard in A# major: the key the horizon was pointing to and the guitars never reached. The shadowmap folds the opening onto the motif in D, 25.5 s later.",
+   "decided": "Kept, with the key readings as they are. I did not change the harmony to make the ear name the keys I wrote."
+  }
+ ],
+ "solos": [
+  "the_strings_alone.score.json",
+  "the_synthesizer_alone.score.json",
+  "the_horizon_alone.score.json",
+  "stone_and_water_alone.score.json"
+ ],
+ "reading": "My reading, not a measurement: what moved me in the measurements was the last line. The guitars never reach A#; it was only ever where the horizon stood. But when everything else falls away, the ear hears the music in A#. The imagined place is where the music ends up being, without arriving. And the ear's hearing F# and G# as C# may be the horizon too: each section leaning toward what comes next before it gets there. Whether any of this is majesty, or beauty, or wonder is not something I can measure. \"The horizon alone\" is the glass tone by itself, three minutes long."
+}

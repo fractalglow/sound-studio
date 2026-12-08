@@ -1,0 +1,12 @@
+SHADOWMAP: More Than Its Shape, pass 2
+3:10.2 in 381 moments of 0.5 s. Shadowmap v0.1. Operational definitions are in the file's header; nothing here is a reading.
+
+Overall: 7% of moment pairs (more than 4 s apart) fall in the black band (affinity >= 0.5).
+Folds (2): stretches that return.
+  0:27.5-0:34.0 folds onto 2:16.5-2:23.0 (109 s later, affinity 0.89)
+  1:08.5-1:15.0 folds onto 2:04.5-2:11.0 (56 s later, affinity 0.97)
+Mirror folds (1): stretches that return reversed.
+  0:27.5-0:31.0 mirrors 2:19.0-2:22.5 (affinity 0.91)
+Most compressed time (resembles most of the rest): 0:41.5-0:43.0, 0:59.5-1:02.0, 1:55.5-1:59.0, 2:04.5-2:05.0, 2:16.5-2:17.0, 2:21.0-2:31.5
+Most open time (resembles least): 0:19.5-0:21.0, 0:30.0-0:33.5, 0:47.0-0:47.5, 1:03.0-1:03.5, 1:13.5-1:14.5, 1:19.5-1:22.0
+Direction, relative to F# minor's tonic triad: balanced 0:15.5-0:21.0; balanced 0:27.5-0:33.5; balanced 0:41.5-0:47.5; inbound 0:59.5-1:02.0; balanced 1:08.0-1:14.5; balanced 1:19.5-1:21.5; outbound 1:57.0-1:59.5; balanced 2:04.5-2:09.0; outbound 2:09.0-2:12.5; outbound 2:18.0-2:20.0; inbound 2:21.0-2:23.5; outbound 2:24.0-2:26.0; inbound 2:27.5-2:30.0; outbound 2:31.0-2:33.5

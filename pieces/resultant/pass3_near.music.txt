@@ -1,0 +1,45 @@
+MUSIC: x
+Length 95.4 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 496 pitched sounds kept; 365 loud enough to weigh: 205 pure, short, 101 harmonic, 53 struck, 6 pure, long; 131 more too faint to weigh (40 dB under the loudest).
+Key: A major (r = 0.79), next F# minor (0.6).
+Pulse: every 0.268 s (223.9 per minute); it catches 64% of sound onsets (a random grid would catch 30%).
+
+Lines (sounds that hang together): 22 of 4+ sounds; 3 heard as melody by the rule.
+  Texture: 9 lines of short pure (drop-like) sounds, 189 sounds in all, 66% in key, median steps 0.0, 1.0, 0.0, 0.0, 5.0, 1.0... semitones; none heard as melody.
+  Line 1: 11 sounds (11 harmonic), F#2 to D#3, left 0.39, 0:27.2 to 0:47.6. In key 91%, on the pulse 100%, median step 1 semitones (2 steps, 3 leaps).
+    MELODY.
+    0:27.2 D#3  0:29.4 B2  0:30.4 A2  0:31.5 F#2  0:32.6 F#2  0:36.9 F#2  0:37.9 B2  0:39.0 A2  0:41.1 A2  0:43.3 A2  0:47.6 A2
+    crescendo 0:27.2 to 0:31.5, +10.6 dB
+    crescendo 0:36.9 to 0:41.1, +9.2 dB
+  Line 2: 8 sounds (8 harmonic), D2 to B3, left 0.27, 0:58.3 to 1:12.3. In key 100%, on the pulse 88%, median step 7 semitones (0 steps, 6 leaps).
+    Not melody: median step 7 semitones.
+  Line 3: 7 sounds (7 harmonic), D2 to C#3, left 0.28, 0:25.1 to 0:41.1. In key 100%, on the pulse 86%, median step 1 semitones (1 steps, 2 leaps).
+    MELODY.
+    0:25.1 B2  0:25.7 C#3  0:27.2 F#2  0:28.3 D2  0:32.6 D2  0:36.9 D2  0:41.1 D2
+  Line 4: 7 sounds (7 harmonic), F#2 to G#3, right 0.29, 0:56.2 to 1:08.0. In key 100%, on the pulse 100%, median step 5 semitones (0 steps, 5 leaps).
+    MELODY. 0% of its notes are tones of the chord beneath.
+    0:56.2 A2  0:58.3 D3  1:02.6 D3  1:04.7 A2  1:05.8 F#2  1:06.9 D3  1:08.0 G#3
+    diminuendo 1:04.7 to 1:08.0, -7.2 dB
+  Line 5: 5 sounds (5 harmonic), A4 to A4, left 0.5, 0:17.6 to 0:30.4. In key 100%, on the pulse 100%, median step 0 semitones (0 steps, 0 leaps).
+    Not melody: only 1 pitch class(es) carry 8%+; 100% in key, no more than chance (58%) would give for 5 sounds (p = 0.07).
+  Line 6: 4 sounds (4 harmonic), D3 to G#3, right 0.78, 0:05.8 to 0:10.1. In key 50%, on the pulse 100%, median step 3 semitones (0 steps, 3 leaps).
+    Not melody: 50% in key, no more than chance (58%) would give for 4 sounds (p = 0.80).
+  Line 7: 7 sounds (7 struck), F#2 to G#3, left 0.43, 0:05.2 to 0:11.2. In key 57%, on the pulse 100%, median step 5.5 semitones (0 steps, 5 leaps).
+    Not melody: 57% in key, no more than chance (58%) would give for 7 sounds (p = 0.68); median step 5.5 semitones.
+  Line 8: 5 sounds (5 struck), B2 to A3, right 0.3, 0:13.3 to 0:21.9. In key 100%, on the pulse 100%, median step 5 semitones (1 steps, 3 leaps).
+    Not melody: 100% in key, no more than chance (58%) would give for 5 sounds (p = 0.07).
+
+Chords: 9 named, 2 unnamed: 0:00.4 Amaj7/E  0:05.8 F#5  0:07.9 E5  0:10.1 F#5  0:12.2 E  0:14.4 F#5  0:21.9 F7/D#  1:01.5 D#m7/F#  1:08.0 E5/B
+  chords: diminuendo 0:00.4 to 0:07.9, -8.2 dB
+  chords: crescendo 0:12.2 to 0:34.7, +6.5 dB
+
+Roles (relational constitution: the same pitch made different things by what sounds with it):
+  A: root of Amaj7/E (0:02.6); outside the chord of F#5 (0:06.9); outside the chord of E5 (0:09.0); outside the chord of E (0:13.3); third of F7/D# (0:21.9); outside the chord of E5/B (1:09.0)
+  G: seventh of Amaj7/E (0:00.4); third of E (0:12.2); outside the chord of F#5 (0:14.4)
+  G#: outside the chord of E5 (0:07.9); third of F7/D# (0:21.9); outside the chord of E5/B (1:08.0)
+  B: fifth of E (0:12.2); outside the chord of F#5 (0:16.5); outside the chord of F7/D# (0:24.3)
+  D: outside the chord of F#5 (0:06.9); seventh of D#m7/F# (1:02.6)
+  F#: outside the chord of E5 (0:07.9); third of D#m7/F# (1:02.6)
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

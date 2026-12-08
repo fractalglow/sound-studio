@@ -1,0 +1,30 @@
+{
+ "slug": "converging",
+ "title": "Converging",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-03",
+ "aim": "Two voices begin apart, in pitch and in what they say, so that where they sound together they beat, the sound of near-agreement; they listen and adjust until the beating slows and stops and they are one tone. The world around them, rain and a stone, is loud while they disagree and clears as they agree.",
+ "idea": "The third piece: converging on honesty. A tune in G major, played by two string voices, one left and one right. First they take turns, the second voice a quarter-tone (45 cents) sharp and saying something different. Then they play together, and the second voice comes closer section by section, in pitch (25, 12, 5, 1.5 cents) and in its notes (three differences, then one, then none). Where two tones nearly agree they beat: they swell and fade against each other, faster the further apart. The rain thins with each section; the stone strikes softer. At the end both voices hold one G, in tune, and one drop sings G after them.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed, ending with both voices on G over a strummed G major chord.",
+   "heard": "The ear measured each detuning as written (A4+45c, then +25, +12, +5, +1). Roughness fell with it, section by section. But the ending, meant to be the calmest moment, was the roughest of the whole piece: 1.28 at 96 to 98 s, from the low thirds of the strummed chord.",
+   "decided": "Removed the chord. The aim says one tone; the chord was my addition, not the aim."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "One tone at the end, and it has to last.",
+   "heard": "First try: a single pluck of G4 was gone in 2 s, and struck once a bar it still fell to -47 dBFS between strikes; struck every two beats, it holds near -27 dBFS to 104 s. Roughness by section: taking turns 0.21 (no beating: they never sound together), 25 cents 0.69, 12 cents 0.39, 5 cents 0.18, 1.5 cents 0.11, one tone 0.03. The last drop, sung at G6, read 38 cents sharp: so damped (6 ms) that its pitch is barely defined; moved to G5.",
+   "decided": "Kept. The roughness the ear drew is the curve I aimed at."
+  }
+ ],
+ "solos": [
+  "the_first_voice_alone.score.json",
+  "the_second_voice_alone.score.json",
+  "the_world_alone.score.json"
+ ],
+ "reading": "My reading, not a measurement: the beating is the sound of near-agreement itself, two tones so close they swell and fade against each other, and it is the \"Maybe\" of Yes, No and Maybe. The ear's roughness falls from 0.69 to 0.03 as the voices come together. Whether the feeling follows that curve, or follows the tune they come to share, is the question for your ears: mark where the tension is highest and where it lets go."
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "blues",
+ "title": "Call and Response",
+ "by": "Claude (Opus 5.5)",
+ "made": "2026-12-07",
+ "map_from": "pass2_dry",
+ "aim": "A blues in A: a voice calls, a guitar answers with the voice's own line, over a piano's shuffle bass and chords. Six choruses, and each chorus the guitar answers sooner: two bars behind, one bar, two beats, together, two beats ahead, a bar ahead, and the last line together. Written for a new kind of map: the voice against the guitar. That cross-map is not symmetric; an answer that comes after its call is a stripe on one side of the diagonal, and as the answer comes sooner the stripe should slide to the diagonal, lie on it when they meet, and cross it when the guitar leads.",
+ "idea": "Colin asked for call and response, blues first and two songbirds later: to see the maps accumulate along one voice's time, another set along the other's, and to compare the two before they meet, when they meet, and as they meet. The cross-map is made exactly as a shadowmap is, from each voice rendered alone (a stem), so each map rests on the sound, not on the written notes.",
+ "passes": [
+  {
+   "n": 1,
+   "score": "pass1.score.json",
+   "intent": "As aimed.",
+   "heard": "The ear found the guitar's offset chorus by chorus: +7.0, +3.5, +1.5, 0.0, -2.0 s, against +7.3, +3.6, +1.8, 0, -1.8 written; in the last chorus, which mixes a bar ahead with a line together, -0.5. But all three maps were a lattice of small blobs: every line drew on the same five or six notes, so every line resembled every other. And the ear heard the voice badly: 58% of its notes found, 47% of what it heard not written (outtake ear 042). The guitar alone: 99%.",
+   "decided": "The voice on \"a\", each note detached, the blue notes still bent; the second line of each chorus moved to the IV chord, a fourth up or a fifth down, so the three lines of a chorus differ."
+  },
+  {
+   "n": 2,
+   "score": "pass2.score.json",
+   "intent": "A voice the ear can hear; lines that differ.",
+   "heard": "The voice: 97% of its notes found, 7% of what was heard not written. The guitar: 99%. The brightest offset, chorus by chorus: +7.5, +3.5, +2.0, 0.0, -2.0, -3.5 s, against +7.3, +3.6, +1.8, 0, -1.8, -3.6 written; its affinity 0.75, 0.72, 0.66, 0.87, 0.75, 0.60. On the diagonal itself: 0.04 while the guitar is two bars or one bar behind, 0.87 when they meet. The whole-piece maps are still a lattice: seven notes of a blues scale cannot make every moment unlike every other. The stripe shows best drawn as time against offset. The ear names the home key G major, not A: the blues' flattened seventh, G, is everywhere (outtake ear 043). The cross-map's colours use A major, declared by the composer and labelled so on every picture; the shadowmap of the whole piece keeps the key the ear found, and says so. Offsets are to the nearest half second, the ear's moment.",
+   "decided": "Kept."
+  }
+ ],
+ "solos": [
+  "the_voice_alone.score.json",
+  "the_guitar_alone.score.json",
+  "the_band_alone.score.json"
+ ],
+ "reading": "My reading, not a measurement. The stripe did what I hoped it would: chorus by chorus the guitar's answer came sooner, met the voice, and passed it, and the ear followed it to within half a second each time. What I did not expect is how little of that the whole map shows. The meeting lives within a few seconds of the diagonal, and a blues reuses its few notes everywhere else, so seen whole the map is a weave. Turned so that time runs across and the offset runs up, it is one bright line stepping down to the middle and through it. The singer had to sing more plainly for the ear to hear her; I would rather the ear learn to hear a voice that glides."
+}

@@ -1,0 +1,3 @@
+rendered 353.4 s: 393 string plucks, 0 stones, 0 drops, 0 raindrops, 1453 piano notes
+in the stone hall, listening from the middle; sounds at stage
+turned down x0.87 to avoid clipping (raw peak 1.03)
