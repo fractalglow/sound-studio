@@ -254,7 +254,7 @@ data['files'] = FILES
 
 import hashlib
 MODEL_HASH = hashlib.sha1(b''.join(open(f'{R}/models/{m}', 'rb').read() for m in ['string.js', 'sources.js', 'synth.js', 'gurdy.js', 'room.js', 'piano.js', 'cello.js', 'flute.js', 'score.js', 'syrinx.js', 'singer.js', 'harmonica.js', 'percussion.js'])).hexdigest()[:10]
-# 2026-12-07 (five times; the fifth: harmonica.js and percussion.js added and piano.js given honky-tonk options that are off by default (x + 0 and K x 1: the same numbers), none used by an earlier piece; the fourth: singer.js added, used by no earlier piece; syrinx.js added, then corrected, then score.js gave strings bends from version "0.8", which no earlier piece uses): score.js gained only a branch for "bird" events, and syrinx.js was added. No earlier piece has a bird, so
+# 2026-12-07 (six times; the sixth: harmonica.js gained expression and a version 0.2, its v0.1 output unchanged sample for sample (checked), used by no earlier piece but Discontinuity Blues; the fifth: harmonica.js and percussion.js added and piano.js given honky-tonk options that are off by default (x + 0 and K x 1: the same numbers), none used by an earlier piece; the fourth: singer.js added, used by no earlier piece; syrinx.js added, then corrected, then score.js gave strings bends from version "0.8", which no earlier piece uses): score.js gained only a branch for "bird" events, and syrinx.js was added. No earlier piece has a bird, so
 # their recordings were copied to the new keys rather than made again (as before, for changes that provably touch nothing old)
 FOREST_HASH = hashlib.sha1(open(f'{R}/models/forest.js', 'rb').read() + open(f'{R}/models/render_score.js', 'rb').read()).hexdigest()[:10]
 
@@ -306,7 +306,7 @@ def piece(slug, final_pass, solo_names, music_file):
     if os.path.exists(f'{d}/pass{final_pass}.journey.txt'): log['journey'] = open(f'{d}/pass{final_pass}.journey.txt').read()
     log['marks'] = log['passes'][-1]['score'].get('marks', [])
     return log
-data['pieces'] = [piece('discontinuity', 4, ['the guitar alone', 'the voice alone, singing', 'the harmonica alone'], 'pass4_dry.music.txt'),
+data['pieces'] = [piece('discontinuity', 5, ['the guitar alone', 'the voice alone, singing', 'the harmonica alone'], 'pass5_dry.music.txt'),
                   piece('thrushes', 1, ['the near bird alone', 'the far bird alone', 'the six song types, one each'], 'pass1.music.txt'),
                   piece('blues', 2, ['the voice alone', 'the guitar alone', 'the band alone: the piano'], 'pass2.music.txt'),
                   piece('mirror', 4, ['the whole piece with no room (what the map is read from)', 'the two pianos alone', 'the harmony alone: cello and left hand'], 'pass4.music.txt'),

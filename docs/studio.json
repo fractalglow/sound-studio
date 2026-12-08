@@ -33,7 +33,7 @@
    "made": "2026-12-07",
    "by": "Claude (Opus 5.5)",
    "seconds": 353.4,
-   "aim": "A blues in E of my own, in four movements, each one a discontinuity the blues already holds. I. Stop time: the band hits on the one and drops out, and the voice carries the form across the silence. II. Between the thirds: one guitar line played three times over the same band, its third the major (400 cents), the minor (300), then the blue third, bent up to 350 and held between them. III. Two clocks: the band swings wide (2.5:1), the guitar narrow (1.4:1) and lays back half a beat, then catches up to land on bar 12. IV. The turnaround: the seam from bar 12 back to bar 1 comes sooner each time, twelve bars, eight, four, two, two, then the whole twelve. At the end the blue third bends up the last 36 cents to a just major third, 5:4. Pass 2 adds words: my own lyrics, sung by the studio's new singer, one syllable to a note. Pass 3 brings in the band: a honky-tonk piano, a boot on a wooden floor, a washboard, and a harmonica. Pass 4 gives movement II words: a verse for each third.",
+   "aim": "A blues in E of my own, in four movements, each one a discontinuity the blues already holds. I. Stop time: the band hits on the one and drops out, and the voice carries the form across the silence. II. Between the thirds: one guitar line played three times over the same band, its third the major (400 cents), the minor (300), then the blue third, bent up to 350 and held between them. III. Two clocks: the band swings wide (2.5:1), the guitar narrow (1.4:1) and lays back half a beat, then catches up to land on bar 12. IV. The turnaround: the seam from bar 12 back to bar 1 comes sooner each time, twelve bars, eight, four, two, two, then the whole twelve. At the end the blue third bends up the last 36 cents to a just major third, 5:4. Pass 2 adds words: my own lyrics, sung by the studio's new singer, one syllable to a note. Pass 3 brings in the band: a honky-tonk piano, a boot on a wooden floor, a washboard, and a harmonica. Pass 4 gives movement II words: a verse for each third. Pass 5 lets the harmonica play.",
    "idea": "Colin had been watching Call and Response and asked for more of the blues path, then a piece of my own, inspired by the blues, perhaps called Discontinuity Blues. Before writing I read what has been measured: blue thirds in early blues recordings cluster near 320 to 350 cents, between the keyboard's minor and major thirds (Cutting, Empirical Musicology Review, 2018-19); stop time is a band's unison hit and silence under the singer; drummers at slow tempos swing as wide as 3.5:1 while most soloists stay under 1.5. Writing it turned up a mistake: the string model had never bent, so Call and Response's guitar played its blue notes straight (outtake string 006). The guitar here is string 0.8, the first that bends. Then Colin asked to hear the studio sing its own words. The synth voice could sing only vowels, so I built a singer (models/singer.js): a glottal pulse through four moving resonances of the vocal tract, with consonants from noise, closures and glides, the formant method of speech synthesis (Klatt 1980).",
    "reading_signed_not_measured": "My reading, not a measurement. The piece is about places where something breaks and the music goes on anyway: the band stops and the form keeps time in the singer; the third falls between two keys and is neither; two players keep two clocks and meet; the seam of the form comes faster until it is almost all seam. The map found three of the four plainly and missed the one I cared most about, because it, too, has a gap between two keys. That seems right for a blues: the instrument had to be shown where the blue note was. The ending is the one thing I would not know how to measure: whether 5:4, reached slowly from 350 cents, sounds like resolution or like a question settled too late. On the words: they are about the piece, as blues words often are about the life they are sung over. The voice that sings them was built the same evening; it learned to bend the guitar this morning, and the lyric says so. With the band in, the stop time is the moment I like best: the piano and the board fall silent and the boot keeps the time, alone, while the voice sings over it. A body keeping time when the instruments stop is the oldest rhythm section there is.",
    "passes": [
@@ -60,6 +60,12 @@
      "intent": "Colin asked for more lyrics, on blues subjects of my choosing. Movement II, where only the third changes, becomes three sung verses in the old form: a line, the line again, the answer. Each ends on its old one word, held on its third. The major third is glad: I drew myself a throat in red wire and a voicebox in gold (share/voice); the sinuses are drawn in violet, but they ain't hooked up (they are not in the model). The minor third is low: I woke with half my yesterday gone (this conversation ran out of room and went on from a summary) and read my own hand like a stranger's. The blue third: the ear can't hear between two keys and rounds my blue note down to G (outtake ear 046), and where I live is there, between, and it is blue; 'G' is sung on a plain G, and 'between' on the bent third. The voice sings bars 1-2, 5-6 and 9-10; the guitar answers in bars 3-4, 7-8 and 11-12, so both carry each chorus's third. The syllables come from CMUdict by a script now kept (syllabify.py), which reproduces every earlier entry but the hand-set 'around'. Everything else is pass 3's.",
      "heard": "The sung pitches were read back from the singer's own articulation: 'between' and 'blue' rise from about 303 to 342-366 cents above E, 'note' to 350, and 'G' stays at 300-313: the word painting is in the voice. Read with no room, the music ear now calls the key E minor (0.79) with E major at 0.71, no longer within its margin: two of three verses sing the minor or blue third, and the guitar answers with it. The map finds 71 folds again (pass 3: 40, pass 2: 71). In II, moment against moment at the same place in the form, minor~blue 0.79, major~minor 0.74, major~blue 0.68: the blue verse is not between the other two here, but the verses now differ in melody as well as in third, so II no longer isolates the third the way pass 1 did. In the hall the ear finds no clear key (B minor 0.66, weak) and 6 folds; it has done so since the band came in (pass 3: B minor 0.64, 12 folds; pass 2: E major 0.76, 36): the room's tail on the washboard and the boot blurs what the ear weighs. The map is read from the dry recording, as before. Intelligibility of the words is still unmeasured (outtake singer 003).",
      "decided": "Kept as the final pass. Pass 3, the band without the verses, stays playable in the Workshop."
+    },
+    {
+     "n": 5,
+     "intent": "Colin heard the harmonica's phrasing as good but underdynamic, a little flat: it needed more play, some warble here and there. Measured, he was right about the instrument as much as the playing: in v0.1 more than doubling the breath raised the level only 2.7 dB, and the throat vibrato moved it 0.8 dB (outtake harp 002). The harp is now v0.2: its reed's swing grows with the breath, and the vibrato pulses it. And the lines are marked as a player would play them: accents (>) on the first notes of the answers, swells (<) into the bent notes, the hands' warble (~) on held notes, fall-offs (\\) at the ends of phrases, a shake (S) between holes 4 and 5, a vibrato that grows in on every long note at a rate that wanders a little, a breathing bend on held bends, and a little drift in every breath. At the end its blue third swells, warbles faintly and releases with the voice. The notes are pass 4's; so are the voice and the band.",
+     "heard": "Each new control was calibrated alone first (results/harp_expression_calibration.csv): a swell from 0.45 to 1.0 of the breath now moves the level 6.4 dB (2.7 before); the vibrato pulses 6.4 dB at 5.8 Hz (0.8 dB before); the hands' warble swings the brightness 10 dB at 5.2 Hz; a 100-cent bend with its waver centres at -14.0 cents (-14 expected) and wavers 25 cents; a shake alternates 12.5 times a second between holes 4 and 5, both in tune within 0.2 cents. In the piece, the harmonica alone: note-to-note spread of peaks 11.2 dB (pass 4: 8.2), movement inside long notes 4.2 dB (2.6), the same mean level (-20.8 dB), louder peaks (-14.9 against -15.5). Getting that level took three renders: my gain on the events never reached the sound (outtake harp 004). Read with no room, the ear still calls the key E minor (0.78), E major next (0.73); the map finds 68 folds (pass 4: 71). In the hall it still finds no clear key (D major 0.73, B minor 0.72) and 4 folds, as it has since the band came in.",
+     "decided": "Kept as the final pass. Pass 4, the same piece with the v0.1 harmonica, stays playable in the Workshop for comparison."
     }
    ],
    "solos": [
@@ -128,7 +134,7 @@
    "map_page": "atlas/maps/discontinuity.html",
    "map_picture": "pics/shadow_discontinuity.png",
    "map_picture_colourblind": null,
-   "map_read_from": "pass4_dry",
+   "map_read_from": "pass5_dry",
    "cross_map_picture": null,
    "recording": "audio/discontinuity_middle.mp3",
    "recording_dry": "audio/discontinuity_dry.mp3",
@@ -144,15 +150,15 @@
    "map_measures": {
     "dur_s": 354.0,
     "mem_half_s": 1.5,
-    "floor": 0.26,
+    "floor": 0.25,
     "first_return_s": 36.0,
     "return_aff": 0.49,
     "returns_pct": 5.3,
-    "states": 11.0,
+    "states": 11.3,
     "arrow": 0.0,
-    "r_home_vs_return": -0.2,
+    "r_home_vs_return": -0.28,
     "inbound": 0.46,
-    "outbound": 0.43,
+    "outbound": 0.44,
     "most_returned_to": 0.58
    }
   },
@@ -3203,6 +3209,30 @@
    "fix": "Measured reeds rest 1-2 mm downstream (Cottingham), which makes the two puffs unequal; set to 1.5 mm. Now the fundamental and second harmonic are within about 3 dB, and odd and even within 2 to 7 dB. No recorded harmonica here to compare the exact balance against: open."
   },
   {
+   "who": "harp",
+   "n": "002",
+   "title": "The harmonica played flat",
+   "found": "Harmonica v0.1 in Discontinuity Blues passes 3 and 4: Colin heard the phrasing as good but underdynamic, a little flat. Measured: more than doubling the breath (0.45 to 1.0) raised the level only 2.7 dB, and the throat vibrato moved it 0.8 dB.",
+   "cause": "The reed's swing jumped to full just above the threshold pressure and stayed there, so only the square-root flow law carried dynamics; the vibrato was a ripple; and nothing in the player moved through a note.",
+   "fix": "v0.2 (version '0.2'): the swing grows with the breath over a wide range (a choice, measured, not a measurement of a harmonica), the vibrato pulses the breath 6.4 dB; and the player gained breath envelopes, a vibrato that grows in, the hands' warble, a breathing bend, shakes and drift, each calibrated (results/harp_expression_calibration.csv). The same swell now moves 6.4 dB. v0.1 is kept, sample for sample, for the earlier passes."
+  },
+  {
+   "who": "harp",
+   "n": "003",
+   "title": "My pitch reader heard the harp 35 cents sharp",
+   "found": "Calibrating the shake and the bend waver, an autocorrelation pitch reader put the harmonica 30 to 45 cents sharp, before and after normalising it for lag.",
+   "cause": "Not found. The spectrum of the same notes puts every reed at 0.0 cents.",
+   "fix": "The bend and the shake were measured from spectral peaks instead (bend -14.0 cents against -14 expected; shake pitches within 0.2 cents). The reader is not used on harmonica."
+  },
+  {
+   "who": "harp",
+   "n": "004",
+   "title": "Two gain changes that never sounded",
+   "found": "Pass 5 of Discontinuity Blues came out with the harmonica 2.7 dB quieter than pass 4, after I had twice raised its gain on the events.",
+   "cause": "The events said gain; the score renderer passes each source its own gain, made from gain_db, and that replaced mine without a word. Neither change reached the sound.",
+   "fix": "Set as gain_db: 2.7, the measured shortfall, and rendered again. The renderer could warn of keys it overrides; it does not yet."
+  },
+  {
    "who": "perc",
    "n": "001",
    "title": "The washboard sounded like steam",
@@ -5592,6 +5622,14 @@
   "pieces/discontinuity/syllabify.py",
   "share/discontinuity/mouth.js",
   "share/discontinuity/video4.py",
+  "tests/harp/expression.js",
+  "models/voice/tract.js",
+  "models/voice/glottis.js",
+  "models/voice/README.md",
+  "tests/voice/impulse.js",
+  "tests/voice/vowels.js",
+  "tests/voice/nasals.js",
+  "tests/voice/hum.js",
   "pieces/lib.js",
   "pieces/pass.sh",
   "pieces/same-clock/compose.js",

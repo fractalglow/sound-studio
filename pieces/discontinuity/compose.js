@@ -27,6 +27,10 @@
 // half my yesterday gone and reading it back in my own hand; the blue third sings of the ear that cannot hear between
 // two keys, and lands "down to G" on a plain G. The voice sings bars 1-2, 5-6 and 9-10; the guitar answers in the others,
 // so both carry the chorus's third. Everything else is pass 3's.
+// Pass 5 (2026-12-07): the harmonica plays. Colin heard its phrasing as good but underdynamic, a little flat. The harp is
+// now v0.2 (its swing grows with the breath; the throat vibrato pulses it), and the lines carry marks: > accent, < swell,
+// ~ the hands' warble, \ a fall-off, S a shake with the hole above. Long notes get a vibrato that grows in, bent ones a
+// breathing bend, and every breath a little drift. The notes are pass 4's; the voice and the band are pass 4's.
 // Instruments: the guitar is string "0.8", the first that bends (outtake string 006). The voice is the synth voice,
 // sung on "a" and detached, as Call and Response learned the ear needs.
 const { Score, midi, name } = require('../lib.js');
@@ -85,16 +89,31 @@ const HONKY = pass >= 3 ? { mistune: 14, felt: 1.8 } : {};
 // or a note name, found on the harp (plain, else bent)
 function harp(t, line, o = {}) {
   if (!want('harp')) return;
-  let u = 0;
-  line.trim().split(/\s+/).forEach((tk, j) => {
-    const [h, dd] = tk.split(':'), d = dd === 'l' ? (o.sw ?? SOLO_SW) : dd === 's' ? 1 - (o.sw ?? SOLO_SW) : +dd;
+  let u = 0; const toks = line.trim().split(/\s+/);
+  toks.forEach((tk, j) => {
+    const [h0, dd] = tk.split(':'), d = dd === 'l' ? (o.sw ?? SOLO_SW) : dd === 's' ? 1 - (o.sw ?? SOLO_SW) : +dd;
+    let h = h0, mk = ''; while (h.length && '*~<>\\S'.includes(h[h.length - 1])) { mk += h[h.length - 1]; h = h.slice(0, -1); }
+    if (pass < 5) mk = mk.replace(/[~<>\\S]/g, '');                 // the marks are pass 5's; earlier passes read as they were
     if (h !== 'r') {
-      const wah = h.endsWith('*'), hh = h.replace('*', ''), m = /^(\d+)([bd])(?:-(\d+))?(?:\^(\d+))?$/.exec(hh), len = d * B * 0.92;
+      const wah = mk.includes('*'), hh = h, m = /^(\d+)([bd])(?:-(\d+))?(?:\^(\d+))?$/.exec(hh), len = d * B * 0.92;
       const ev = { t: +(t + u * B).toFixed(4), src: 'harp', key: 'A', len: +len.toFixed(3), vel: (o.vel ?? 0.55) * (j === 0 ? 1.05 : 1), pan: 0.12, vib: o.vib ?? 0.25, seed: 1500 + j };
+      if (pass >= 5) {                                            // the player: vibrato grows in on long notes, the breath drifts, the marks
+        Object.assign(ev, { version: '0.2', gain_db: 2.7, drift: 0.6, vib: len > 0.5 ? 0.55 : 0.2, vibOn: Math.min(0.35, len * 0.4), vibRate: 5.4 + 0.6 * ((j * 7) % 5) / 4 });
+        const last = j === toks.filter(x => !x.startsWith('r')).length - 1 || (o.expr && j === toks.length - 1);
+        if (mk.includes('>') || (o.expr && j === 0)) ev.breath = [[0, 1.35], [0.09, 0.85], [len, 0.8]];
+        if (mk.includes('<')) ev.breath = [[0, 0.5], [len * 0.8, 1.15], [len, 1.0]];
+        if (mk.includes('~') || (o.expr && last && len > 0.6)) { ev.warble = 0.65; ev.warbleRate = 4.6; }
+        if (mk.includes('\\')) { const f0 = Math.max(0, len - 0.3); ev.breath = [...(ev.breath || [[0, 1]]), [f0, 1], [len, 0.25]]; ev._fall = f0; }
+        if (mk.includes('S')) { ev.shake = 6.5; }
+      }
       const chord = /^(?:\d+[bd]){2,}$/.test(hh) ? [...hh.matchAll(/(\d+)([bd])/g)] : null;
       if (chord) { ev.holes = chord.map(c => +c[1]); ev.dir = chord[0][2] === 'b' ? 'blow' : 'draw'; }
-      else if (m) { ev.hole = +m[1]; ev.dir = m[2] === 'b' ? 'blow' : 'draw'; if (m[3]) ev.bend = [[0, -m[3]]]; if (m[4]) ev.bend = [[0, -m[4]], [0.12, 0]]; }
+      else if (m) { ev.hole = +m[1]; ev.dir = m[2] === 'b' ? 'blow' : 'draw'; if (m[3]) ev.bend = [[0, -m[3]]]; if (m[4]) ev.bend = [[0, -m[4]], [0.12, 0]];
+        if (ev.shake) { ev.holes = [ev.hole, Math.min(10, ev.hole + 1)]; delete ev.hole; }
+        if (pass >= 5 && m[3] && len > 0.5) ev.bendVib = 18; }
       else { const th = third(hh); ev.note = th.note; if (th.bend) ev.bend = [[0, 0], [0.12, th.bend[th.bend.length - 1][1] - 100]], ev.note = th.note.replace('G4', 'G#4'); }
+      if (ev._fall !== undefined) { const b0 = ev.bend ? ev.bend[ev.bend.length - 1][1] : 0; ev.bend = [...(ev.bend || [[0, 0]]), [ev._fall, b0], [len, b0 - 120]]; }
+      delete ev._fall;
       if (wah) ev.cup = [[0, 0.9], [len * 0.6, 0.1]]; else ev.cup = [[0, 0.35]];
       S.add(ev);
     }
@@ -132,7 +151,7 @@ for (let ch = 0; ch < 2; ch++) {
   [CALL_A, CALL_A, CALL_B].forEach((l, ln) => { const t0 = t + ln * 4 * BAR;
     if (pass >= 2) singLine(t0, l, `I.${ch + 1}.${ln < 2 ? 'A' : 'B'}`); else if (want('voice')) voice(t0, l);
     if (want('guitar') && (ch === 1 || (ln === 2 && pass < 3))) guitar(t0 + 8 * B, ANSWER, { vel: 0.5 });
-    if (pass >= 3 && ch === 0) harp(t0 + 8 * B, ln < 2 ? '4d:l 3d^100:s 2d:1 3d-50:1.5 2d:3.5 r:1' : '2d*:1 3d-50:1 4d:1 5d:0.5 4d:0.5 3d-100:2 2d:2'); });
+    if (pass >= 3 && ch === 0) harp(t0 + 8 * B, ln === 0 ? '4d>:l 3d^100:s 2d:1 3d-50<:1.5 2d~\\:3.5 r:1' : ln === 1 ? '4dS>:l 3d^100:s 2d:1 3d-50~:1.5 2d<~:3.5 r:1' : '2d*>:1 3d-50:1 4d:1 5d:0.5 4d:0.5 3d-100~:2 2d<\\:2'); });
   t += 12 * BAR;
 }
 t += 2 * B;                                                // a half bar of nothing: the first seam between movements
@@ -170,7 +189,7 @@ const RUN2 = { 1: 'B4:l A4:s G4/:l E4:s G4/:2', 7: 'E5:l D5:s B4:l G4/:s E4:2', 
 S.mark(t, 'III. Two clocks: the band swings wide, the guitar narrow and laid back');
 const lay = bar => u => { const x = bar + u / 4; return x <= 8 ? 0.5 * x / 8 : Math.max(0, 0.5 * (1 - (x - 8) / 3.5)); };   // beats behind the band
 FORM.forEach((c, b) => { band(t + b * BAR, c); feet(t + b * BAR, [0, 2]); board(t + b * BAR); if (want('guitar')) guitar(t + b * BAR, RUN2[b] ?? RUN[c], { lay: lay(b), vel: 0.58 }); });
-if (pass >= 3) { harp(t + 8 * BAR, '4d:2 3d-100:2', { vel: 0.45 }); harp(t + 10 * BAR, '4d:l 5d:s 4d:l 5d:s 4d:l 5d:s 4d:l 5d:s 1d2d3d*:4', { vel: 0.5 }); }
+if (pass >= 3) { harp(t + 8 * BAR, '4dS<:2 3d-100~:2', { vel: 0.45 }); harp(t + 10 * BAR, '4d>:l 5d:s 4d:l 5d:s 4d>:l 5d:s 4d:l 5d:s 1d2d3d*<~:4', { vel: 0.5 }); }
 t += 12 * BAR;
 S.mark(t, 'III. and they land together');
 band(t, 'E'); if (want('guitar')) guitar(t, 'E4:l G4/:s E4:3');
@@ -186,7 +205,7 @@ CUTS.forEach(([n, label, bars], k) => {
   bars.forEach((b, j) => { const tb = t + j * BAR, last = k === CUTS.length - 1 && j === bars.length - 1;
     if (last) return;
     band(tb, FORM[b]); feet(tb, [0, 2]); board(tb); if (want('guitar')) guitar(tb, HEAD[b]); if (pass < 2 && want('voice')) voice(tb, HEAD[b], { vel: 0.38 });
-    if (pass >= 3 && [2, 3, 6, 7, 11].includes(b)) harp(tb, HEAD[b], { vel: 0.5 }); });
+    if (pass >= 3 && [2, 3, 6, 7, 11].includes(b)) harp(tb, HEAD[b], { vel: 0.5, expr: pass >= 5 }); });
   if (pass >= 2) for (const [g0, gn, key] of [[0, 2, 'IV.1'], [4, 2, 'IV.5'], [8, 3, 'IV.9']]) {   // the sung bars of the head, as many as this cut keeps
     const here = bars.map((b, j) => [b, j]).filter(([b]) => b >= g0 && b < g0 + gn && !(k === CUTS.length - 1 && b === 11));
     if (!here.length) continue;
@@ -200,7 +219,8 @@ t -= BAR;
 S.mark(t, 'the end: the blue third bends up to 5:4');
 if (want('all')) ['E2', 'B2', 'D3', 'F#3', 'G#3'].forEach((n, j) => S.add({ t: +(t + 0.01 * j).toFixed(4), src: 'piano', note: n, vel: 0.36, len: 5.5, ...HONKY }));
 if (pass >= 3) { feet(t, [0], { v: 0.7 }); if (want('all')) S.add({ t: +t.toFixed(4), src: 'washboard', act: 'tap', vel: 0.6, pan: 0.35 });
-  if (want('harp')) S.add({ t: +(t + 0.4).toFixed(4), src: 'harp', key: 'A', hole: 3, dir: 'draw', len: 4.4, vel: 0.5, pan: 0.12, vib: 0.4, bend: [[0, -50], [1.2, -50], [3.2, -14]], cup: [[0, 0.8], [3.2, 0.1]], seed: 1999 }); }
+  if (want('harp')) S.add({ t: +(t + 0.4).toFixed(4), src: 'harp', key: 'A', hole: 3, dir: 'draw', len: 4.4, vel: 0.5, pan: 0.12, vib: 0.4, bend: [[0, -50], [1.2, -50], [3.2, -14]], cup: [[0, 0.8], [3.2, 0.1]], seed: 1999,
+    ...(pass >= 5 ? { version: '0.2', gain_db: 2.7, drift: 0.6, vib: 0.5, vibOn: 0.6, bendVib: 12, breath: [[0, 0.6], [1.2, 0.9], [3.2, 1.15], [4.4, 0.7]], warble: 0.35, warbleRate: 4.2 } : {}) }); }
 if (want('guitar')) S.add({ t: +(t + 0.4).toFixed(4), src: 'string', version: '0.8', note: 'G4', len: 6, vel: 0.62, pan: 0.3, pos: 0.16, bend: [[0, 50], [1.2, 50], [3.2, 86]], seed: 777 });
 if (want('voice') && pass < 2) S.add({ t: +(t + 0.4).toFixed(4), src: 'synth', patch: 'voice', note: 'G4', len: 4.2, vel: 0.36, vowel: 'a', pan: -0.2, bend: [[0, 50], [1.2, 50], [3.2, 86]], seed: 978 });
 if (pass >= 2) { const END = [[0, 50], [1.2, 50], [3.2, 86]]; SUNG.push({ t: +(t + 0.4).toFixed(3), len: 4.2, text: 'home', key: 'end', note: 'G4', line: 'home' });

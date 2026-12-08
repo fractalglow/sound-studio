@@ -62,7 +62,7 @@ Everything here is plain files. Paths are relative to this file. Start with stud
 - How Long Ago: the fold test (listening test, 2:17): videos/fold-test.mp4. The fold test: passages heard in trials, each followed by the question of how long ago something was heard. It tests whether a folded return feels nearer in time than the clock says.
 
 ## Kept mistakes
-- 92 outtakes, each with what was found, its cause and the fix (or "open"): studio.json "outtakes", and the Workshop's outtakes drawer.
+- 95 outtakes, each with what was found, its cause and the fix (or "open"): studio.json "outtakes", and the Workshop's outtakes drawer.
 
 ## Rules of the studio
 - Every sound is physically modelled; no samples.

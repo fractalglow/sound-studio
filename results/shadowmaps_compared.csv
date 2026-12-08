@@ -1,5 +1,5 @@
 ,piece,dur_s,mem_half_s,floor,first_return_s,return_aff,returns_pct,states,arrow,r_home_vs_return,inbound,outbound,most_returned_to
-discontinuity,Discontinuity Blues,354,1.5,0.26,36.0,0.49,5.3,11.0,0.0,-0.2,0.46,0.43,0.58
+discontinuity,Discontinuity Blues,354,1.5,0.25,36.0,0.49,5.3,11.3,0.0,-0.28,0.46,0.44,0.58
 thrushes,Two Thrushes at Dusk,286,1.0,0.14,7.0,0.21,0.4,19.5,0.0,-0.23,0.41,0.43,0.48
 blues,Call and Response,282,1.5,0.31,43.5,0.68,9.9,8.4,0.0,-0.04,0.42,0.44,0.34
 mirror,Phase and Mirror,276,1.0,0.15,6.0,0.69,3.4,15.6,0.0,-0.13,0.4,0.42,0.28
