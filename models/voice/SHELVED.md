@@ -2,7 +2,8 @@
 
 Set aside by Colin's choice, to get back to the music. Nothing is deleted and nothing in the music depends on it: every
 piece is sung by **singer v0.2** (`models/singer.js`), the studio's voice. This folder, its tests (`tests/voice/`) and its
-notes (`README.md` here, outtakes voice 001-023) stay as they are, and run as they are. Git tag: `voice-lab-v1.5`.
+notes (`README.md` here, outtakes voice 001-023) stay as they are, and run as they are. The shelved state is kept on
+GitHub as the branch `voice-lab-v1.5` (a tag could not be pushed from here).
 
 ## What it is
 
