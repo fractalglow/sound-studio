@@ -6,6 +6,14 @@
 // The lips radiate into open air: a piston's radiation load, a resistance in parallel with an inertance (Flanagan 1972).
 // The glottis end takes a volume flow, the voicebox's output. What is heard is the lips' flow, differentiated (the far-field
 // pressure of a small source).
+// The nose (step 2): a second tube, 11.6 cm, from the velopharyngeal port to the nostrils, its volume 25.5 cm^3 (the mean
+// of four speakers, Dang, Honda and Suzuki, JASA 1994); its profile along the way is a choice (their areas are printed only
+// as graphs): widest in the middle, where the two passages and the turbinates are, narrowing to the nostrils. The velum
+// opens a port between the throat and the nose (velum: its area, cm^2; 0 closes it). The nasal walls are mucosa over a large
+// folded surface: their wall area is taken as a multiple of a round tube's (a choice). The sinuses hang off the nose as
+// Helmholtz resonators, a cavity behind a narrow neck, with one speaker's measured volumes, necks and places (their Sub.4:
+// sphenoidal 8.36 and 5.74 cm^3 at 4.2 cm, maxillary 11.0 and 9.92 cm^3 at 6.0 and 6.3 cm). The frontal sinuses' openings
+// were not measured; they are left out. What is heard is the flow from the lips and the nostrils together, differentiated.
 // Shapes: measured area functions (story2008.json, MRI of one adult speaker, 44 sections), resampled to this tube's sections,
 // and scaled in length for other voices. The simulation runs at four times 44.1 kHz and is filtered down.
 'use strict';
@@ -20,10 +28,23 @@ function resample(areas, n) {                                   // an area funct
   return out;
 }
 
+const NASAL = { L: 11.6, V: 25.5, n: 24, port: 0.6, wallFactor: 2.5, atCm: 9.0, atOfLen: 17.0,
+  // profile (relative), back to front: nasopharynx, the turbinates' middle, the narrowing to the nostrils; scaled to V
+  shape: x => x < 3.9 / 11.6 ? 2.0 + 1.0 * x / (3.9 / 11.6) : x < 8.3 / 11.6 ? 3.0 : 3.0 - 1.9 * (x - 8.3 / 11.6) / (3.3 / 11.6),
+  sinuses: [ { name: 'sphenoidal R', V: 8.36, r: 0.098, l: 0.391, at: 4.2 }, { name: 'sphenoidal L', V: 5.74, r: 0.130, l: 0.293, at: 4.2 },
+             { name: 'maxillary R', V: 11.0, r: 0.154, l: 0.451, at: 6.0 }, { name: 'maxillary L', V: 9.92, r: 0.128, l: 0.375, at: 6.3 } ] };
 class Tract {
   constructor(o = {}) {
     this.N = o.sections || 40;
     const N = this.N;
+    this.nasal = !!o.nasal; this.velum = 0; this.sinusOn = o.sinuses !== false;
+    if (this.nasal) {                                           // the nose: its tube, the port, the sinuses
+      const M = NASAL.n; this.An = new Float64Array(M); let v = 0;
+      for (let i = 0; i < M; i++) { this.An[i] = NASAL.shape((i + 0.5) / M); v += this.An[i] * NASAL.L / M; }
+      for (let i = 0; i < M; i++) this.An[i] *= NASAL.V / v;
+      this.pn = new Float64Array(M); this.un = new Float64Array(M + 1); this.vwn = new Float64Array(M); this.xwn = new Float64Array(M);
+      this.iLn = 0; this.sin = NASAL.sinuses.map(q => ({ ...q, A: Math.PI * q.r * q.r, k: Math.min(M - 1, Math.floor(q.at / NASAL.L * M)), u: 0, p: 0 }));
+    }
     this.A = new Float64Array(N).fill(1); this.L = 17;           // areas (cm^2) and length (cm)
     this.p = new Float64Array(N); this.u = new Float64Array(N + 1);   // pressures in sections, flows at boundaries (u[0]: glottis, u[N]: lips)
     this.vw = new Float64Array(N); this.xw = new Float64Array(N);     // wall velocity and displacement
@@ -31,33 +52,60 @@ class Tract {
     this.walls = o.walls !== false;
     this.fir = lowpass(); this.hist = new Float64Array(this.fir.length); this.hpos = 0;
   }
-  shape(areas, length) {                                       // set the tube: areas glottis to lips (any count), and length in cm
-    const a = resample(areas, this.N); for (let i = 0; i < this.N; i++) this.A[i] = Math.max(0.01, a[i]); this.L = length;
+  shape(areas, length, o = {}) {                               // set the tube: areas glottis to lips (any count), length in cm; o.velum: port area
+    const a = resample(areas, this.N); for (let i = 0; i < this.N; i++) this.A[i] = a[i] <= 0 ? 0 : Math.max(0.01, a[i]); this.L = length;
+    if (o.velum !== undefined) this.velum = Math.max(0, o.velum);
   }
   // one step of the simulation, given the glottal flow (cm^3/s); returns the lips' flow
   step(ug) {
     const N = this.N, A = this.A, p = this.p, u = this.u, dx = this.L / N;
     u[0] = ug;
     for (let j = 1; j < N; j++) {                              // flows between sections: air's mass, pushed by the pressure difference
-      const Aj = 0.5 * (A[j - 1] + A[j]), Lj = RHO * dx / Aj, Rj = 8 * Math.PI * MU * dx / (Aj * Aj);
+      if (A[j - 1] <= 0 || A[j] <= 0) { u[j] = 0; continue; }  // a closure: nothing passes
+      // the air between two section centres: half of each section, in series (an averaged area hid a narrow neighbour and
+      // let the step outrun the physics when the lips sealed: outtake voice 004)
+      const Lj = RHO * dx / 2 * (1 / A[j - 1] + 1 / A[j]), Rj = 8 * Math.PI * MU * dx / 2 * (1 / (A[j - 1] * A[j - 1]) + 1 / (A[j] * A[j]));
       u[j] = (u[j] * (Lj / DT - Rj / 2) + (p[j - 1] - p[j])) / (Lj / DT + Rj / 2);
     }
+    let uv = 0, kv = -1, uNose = 0;
+    if (this.nasal) {                                          // the nose
+      const M = NASAL.n, An = this.An, pn = this.pn, un = this.un, dn = NASAL.L / M;
+      kv = Math.min(N - 1, Math.round(NASAL.atCm * this.L / NASAL.atOfLen / dx));       // the port opens off this section of the throat
+      if (this.velum > 0.0005) { const Lp = RHO * NASAL.port / this.velum, Rp = 8 * Math.PI * MU * NASAL.port / (this.velum * this.velum);
+        un[0] = (un[0] * (Lp / DT - Rp / 2) + (p[kv] - pn[0])) / (Lp / DT + Rp / 2); } else un[0] = 0;
+      uv = un[0];
+      for (let j = 1; j < M; j++) { const Lj = RHO * dn / 2 * (1 / An[j - 1] + 1 / An[j]), Rj = 8 * Math.PI * MU * dn / 2 * (1 / (An[j - 1] * An[j - 1]) + 1 / (An[j] * An[j]));
+        un[j] = (un[j] * (Lj / DT - Rj / 2) + (pn[j - 1] - pn[j])) / (Lj / DT + Rj / 2); }
+      { const Al = An[M - 1], Lh = RHO * dn / 2 / Al, Rr = 128 * RHO * C / (9 * Math.PI * Math.PI * Al), Lr = 8 * RHO / (3 * Math.PI * Math.sqrt(Math.PI * Al));
+        const a = DT * Rr / Lr, Reff = Rr / (1 + a);
+        un[M] = (Lh / DT * un[M] + pn[M - 1] + Reff * this.iLn) / (Lh / DT + Reff); this.iLn = (this.iLn + a * un[M]) / (1 + a); }
+      uNose = un[M];
+      const sinU = new Float64Array(M);
+      if (this.sinusOn) for (const q of this.sin) {             // each sinus: air in its neck, springiness in its cavity
+        const Ln = RHO * q.l / q.A, Rn = 8 * Math.PI * MU * q.l / (q.A * q.A);
+        q.u = (q.u * (Ln / DT - Rn / 2) + (pn[q.k] - q.p)) / (Ln / DT + Rn / 2); q.p += DT * q.u / (q.V / (RHO * C * C)); sinU[q.k] += q.u; }
+      for (let i = 0; i < M; i++) { const Ci = An[i] * dn / (RHO * C * C), S = NASAL.wallFactor * 2 * Math.sqrt(Math.PI * An[i]) * dn;
+        this.vwn[i] += DT * (pn[i] - WALL.r * this.vwn[i] - WALL.k * this.xwn[i]) / WALL.m; this.xwn[i] += DT * this.vwn[i];
+        pn[i] += DT * (un[i] - un[i + 1] - sinU[i] - S * this.vwn[i]) / Ci; }
+    }
     { // the lips: half a section of air, then the radiation load (resistance Rr in parallel with inertance Lr)
+      if (A[N - 1] <= 0) { u[N] = 0; this.iL *= 0.999; this.prad = 0; } else {
       const Al = A[N - 1], Lh = RHO * dx / 2 / Al, Rr = 128 * RHO * C / (9 * Math.PI * Math.PI * Al), Lr = 8 * RHO / (3 * Math.PI * Math.sqrt(Math.PI * Al));
       // solved implicitly together: with small lips the load reacts faster than one step, and an explicit update overshoots
       // (outtake voice 001: /u/, lips 0.16 cm^2, blew up)
       const a = DT * Rr / Lr, Reff = Rr / (1 + a);
       u[N] = (Lh / DT * u[N] + p[N - 1] + Reff * this.iL) / (Lh / DT + Reff);
-      this.iL = (this.iL + a * u[N]) / (1 + a); this.prad = Rr * (u[N] - this.iL);
+      this.iL = (this.iL + a * u[N]) / (1 + a); this.prad = Rr * (u[N] - this.iL); }
     }
     for (let i = 0; i < N; i++) {                              // pressures: air's springiness, filled by the flows in and out, and by the walls moving
       const Ci = A[i] * dx / (RHO * C * C);
       let uw = 0;
       if (this.walls) { const S = 2 * Math.sqrt(Math.PI * A[i]) * dx;      // wall area of this section
         this.vw[i] += DT * (p[i] - WALL.r * this.vw[i] - WALL.k * this.xw[i]) / WALL.m; this.xw[i] += DT * this.vw[i]; uw = S * this.vw[i]; }
-      p[i] += DT * (u[i] - u[i + 1] - uw) / Ci;
+      if (Ci > 0) p[i] += DT * (u[i] - u[i + 1] - uw - (i === kv ? uv : 0)) / Ci;
     }
-    return u[N];
+    this.uNose = uNose;
+    return u[N] + uNose;                                        // the lips and the nostrils radiate together
   }
   // run a buffer of glottal flow at 44.1 kHz (each sample held for the four sub-steps); returns sound at 44.1 kHz
   run(ug44) {
@@ -81,4 +129,4 @@ function lowpass() {                                             // windowed sin
 // the vowels as measured, with their measured lengths
 const STORY = (() => { try { return require('./story2008.json').vowels; } catch (e) { return null; } })();
 function vowelShape(v) { const d = STORY[v]; return { areas: d.area_cm2, length: d.dx_cm * d.area_cm2.length }; }
-module.exports = { Tract, resample, vowelShape, STORY, FS, OS, C, RHO };
+module.exports = { Tract, resample, vowelShape, STORY, NASAL, FS, OS, C, RHO };

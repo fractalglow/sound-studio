@@ -1,0 +1,13 @@
+,v0.1 dynamics,v0.2 dynamics
+swell 0.45 to 1.0: level change (dB),2.7,6.4
+plain note level (dB re full scale),-19.7,-22.4
+"vibrato: level swing after onset (dB, 5-95 pct)",0.8,6.4
+vibrato rate (Hz),5.8,5.8
+vibrato: swing before onset (dB),0.8,0.8
+warble: brightness swing (dB),10.3,10.0
+warble rate (Hz),5.21,5.21
+drift: slow wander (dB),0.46,1.17
+bend 100 cents with waver: mean pitch re G4 (cents; expected about -14),-14.0,-14.1
+"bend waver: swing (cents, 5-95 pct; asked up to 28)",24.8,24.6
+shake pitches (cents re B4 and D5),"0.1, 0.2","0.1, 0.2"
+shake: pitch changes per second (asked 13),12.5,12.5
