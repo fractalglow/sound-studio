@@ -145,11 +145,11 @@ breathiness, aspiration and the sound of an inhale. Settings glide toward their 
 the tract (the bifurcations Titze describes). No subglottal tract: the lungs are a steady pressure. Growl's false-fold
 rattle is imposed. Falsetto here is a setting, not a register the folds fall into; the break between registers is a switch.
 
-## Step 4: consonants (in progress; v1.4)
+## Step 4: consonants (in progress; v1.5)
 
 **Files.** `speech.js` (phonemes to movements of the tube), `tract.js` turbulence and jet losses, tests
 `tests/voice/consonants.js`, `fric_scan.sh`, `fric_level.py`, `cv_tokens.js` (`fit_fricatives.py`, v1.0's fit); results
-`results/fricatives_check_v14.csv`, `cv_recognition_v14.csv`, `voice_bandwidths_v13.csv`, `voicebox_check_v13.csv`; tests `losses.js`, `voice_read.py`, `locus_shapes.js`; `locus_v14.csv` (v1.3: `fricatives_check_v13.csv`, `cv_recognition_v13.csv`; v1.2: `fricatives_check_v12.csv`, `cv_recognition_v12.csv`; v1.1: `fricatives_check_v11.csv`, `cv_recognition_v11.csv`; v1.0: `fricatives_check.csv`, `cv_recognition.csv`).
+`results/fricatives_check_v14.csv`, `cv_recognition_v14.csv`, `voice_bandwidths_v13.csv`, `voicebox_check_v13.csv`; tests `losses.js`, `voice_read.py`, `locus_shapes.js`, `approx_shapes.js`, `say.js`; `locus_v15.csv`, `cv_recognition_v15.csv` (v1.4: `locus_v14.csv`, v1.3: `fricatives_check_v13.csv`, `cv_recognition_v13.csv`; v1.2: `fricatives_check_v12.csv`, `cv_recognition_v12.csv`; v1.1: `fricatives_check_v11.csv`, `cv_recognition_v11.csv`; v1.0: `fricatives_check.csv`, `cv_recognition.csv`).
 
 **How it speaks.** Vowels set the tube's underlying shape, gliding from vowel to vowel; each consonant is a narrowing or a
 closure laid over that shape at its place (a smooth dip, flat across the nearest section, after Story 2005's superposition
@@ -231,19 +231,33 @@ tested from 10 to 100 cm^2/s; lip openings near 35 cm^2/s were measured in the f
 (tongue tip), 25 ms (tongue body). /t/ now opens with 15 ms of burst at 4-7 kHz before the tract rings; /k/ with a burst
 near the vowel's level at 3-4 kHz. The ringing remains, 3-9 dB below the vowel.
 
+**The semivowels (v1.5).** y, w and r had been small dips laid on whatever vowel they stood in, so they took that vowel's
+throat with them: /y/ between two /ɑ/s kept F2 at 958 Hz, /w/ between two /i/s kept F2 at 2074 Hz, /r/ between two /i/s kept
+F3 at 2984 Hz (outtake voice 022; `tests/voice/approx_shapes.js` freezes the tube mid-consonant and reads its resonances). They
+are vowel gestures held short, so they now carry the tongue body with them, wherever they stand: y the measured /i/, w the
+measured /u/ with its lips, r one steady shape (American /r/ coarticulates little: Boyce and Espy-Wilson 1997), the one the
+planner makes over /ɑ/ with r's narrowings. Readings, in /ɑ/ and /i/ alike: y F2 2182-2206 Hz; w F1 330, F2 725; r F3
+1665 Hz, where American /r/'s F3 is put in the region of 1600 Hz and other segments' between 2100 and 3000; /l/ (unchanged)
+F3 2425-2629 Hz, where prevocalic /l/'s is put around 2500. The r-coloured vowel (er) carries r's shape at 0.7.
+
+Tried and left off: closing k, g and ng where the vowel already has its tongue body (fronted before /i/, back before /u/ and
+/ɑ/) made /g/ follow the vowel more, not less: its locus slope went from 0.91 to 1.04, against speakers' 0.79 (outtake voice
+023; kept as an option). What /g/ lacks is the "velar pinch", F2 and F3 drawn together at release, which a fixed place gives
+weakly and a following place gives less. Open.
+
 **Intelligibility.** 22 consonants before /a/ (p b t d k g f v th dh s z sh m n l r w y h ch jh), three pitches each, by this
 voice and by singer v0.2, recognized by PocketSphinx restricted to the 22 syllables (chance 4.5%): v1.0 7 of 66, v1.1 8,
-v1.2 7, v1.3 9, v1.4 10, singer v0.2 13. v1.4 gets every /sh/ and /r/; its /s/, heard as sh in v1.3, is now heard as l. No
-voice yet gets a stop; most of v1.4's errors are heard as l, w or n. Two things in the voice may pull it that way and are
-open: this speaker's /ɑ/ has F2 at 957 Hz, below the usual published averages for American men (about 1100 Hz and up, from
-memory, not checked here), so its onsets sit low, as w's and l's do. The test's code is kept (`tests/voice/voice_read.py`), and each
-syllable is heard on its own (outtake voice 019). The recognizer works at 16 kHz and was trained on recorded speech, and there
-is no human recording here beside either voice, so these figures say as much about it as about the voices. A listener is the
-test that matters.
+v1.2 7, v1.3 9, v1.4 10, v1.5 10, singer v0.2 13. v1.5 gets every /sh/, /r/ and /y/ (y none before); its /w/, 2 of 3 in
+v1.4, is now heard as n. No voice yet gets a stop; most errors are heard as l, w or n. This speaker's /ɑ/ has F2 at 957 Hz,
+below the usual published averages for American men (about 1100 Hz and up, from memory, not checked here), so its onsets sit
+low, as w's and l's do: open. The test's code is kept (`tests/voice/voice_read.py`), each syllable heard on its own (outtake
+voice 019). The recognizer works at 16 kHz and was trained on recorded speech, and there is no human recording here beside
+either voice, so these figures say as much about it as about the voices. A listener is the test that matters.
 
 **First sentence (v1.4).** "Your ears are the better judge here," from the conversation, spoken by the tube
 (`tests/voice/say.js`: ARPAbet with chosen durations, a pitch line of a few anchors, 2.45 s). Not a test: a listening. One
-reading: PocketSphinx, left free with its whole English vocabulary, wrote it down as "for oriental rug he". Kept.
+reading: PocketSphinx, left free with its whole English vocabulary, wrote it down as "for oriental rug he". Kept. The same
+sentence by v1.5, with the semivowels as gestures: "you're you're not you're".
 
 **Outtakes.**
 - voice 008, every fricative hissed at 6-9 kHz, sh above f: one fixed wide noise band. Now each jet's noise peaks where its
@@ -274,6 +288,9 @@ reading: PocketSphinx, left free with its whole English vocabulary, wrote it dow
   ("ə-ba"), and a first voiceless one started with 10 ms of voice. Now it is in place, and the folds apart, before the sound.
 - voice 021, the tongue body stayed in the vowel under t, d, s and the rest: /d/'s locus equation had slope 0.98 (speakers'
   0.54). A tongue-body gesture added under coronals.
+- voice 022, y, w and r were dips on the vowel and took its throat with them (/y/ in /ɑ/ F2 958 Hz, /r/ in /i/ F3 2984 Hz).
+  Now each carries its own tongue body.
+- voice 023, tried: velars closing where the vowel's tongue body is. /g/ followed the vowel more (locus slope 1.04). Left off.
 
 **Open.** Intelligibility of words is still unmeasured (outtake singer 003). The voicebox does not yet feel the tract
 pushing back. No nose, no sinuses, no consonants yet.

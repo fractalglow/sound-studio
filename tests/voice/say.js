@@ -1,4 +1,4 @@
-// Voice v1.4, listening: one spoken sentence through the tube. Phonemes (ARPAbet) with durations in seconds, and a speaking
+// Voice v1.4 and later, listening: one spoken sentence through the tube. Phonemes (ARPAbet) with durations in seconds, and a speaking
 // pitch: a few anchors (phoneme index -> Hz) joined smoothly, falling at the end, with a slight drift. Nothing here is fitted.
 // usage: node say.js out.wav
 const { plan } = require('../../models/voice/speech.js'); const { phonate } = require('../../models/voice/larynx.js'); const fs = require('fs');
