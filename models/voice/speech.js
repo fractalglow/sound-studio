@@ -15,21 +15,22 @@ const V = { iy: 'i', ih: 'ɪ', ey: 'e', eh: 'ɛ', ae: 'æ', ah: 'ʌ', aa: 'ɑ', 
 const DIPH = { ay: ['aa', 'iy'], aw: ['aa', 'uh'], oy: ['ao', 'iy'] };
 const PLACE = { lips: [0, 0.45], teeth: [0.7, 0.2], labiodental: [0.3, 0.45], dental: [1.0, 0.6], alveolar: [1.8, 0.6], postalveolar: [2.8, 0.7], palatal: [4.2, 1.1], velar: [6.2, 1.2] };
 // consonant: place(s) and target area (cm^2), voiced?, nasal?, kind; stops close (0), fricatives narrow, approximants open a little.
-// Fricative areas (v1.3, with jet losses, the incisors, and the noise at their gap): f and th at 0.1 cm^2, the area the noise strength was set at (their levels are then
+// Fricative areas (v1.4, with jet losses, the incisors, the noise at their gap, and the tongue body): f and th at 0.1 cm^2, the area the noise strength was set at (their levels are then
 // readings); s and sh each set so its level against the vowel is the published one (Jongman, Wayland and Wong 2000), read off
-// a scan of level against area (tests/voice/fric_scan.sh). Their spectra are the test. (v1.0: f .100, th .150, s .112, sh .136; v1.1: s .184, sh .210; v1.2: s .205, sh .115.)
+// a scan of level against area (tests/voice/fric_scan.sh). Their spectra are the test. (v1.0: f .100, th .150, s .112, sh .136; v1.1: s .184, sh .210; v1.2: s .205, sh .115; v1.3: s .254, sh .153.)
 // The incisors (v1.2; sh and zh since v1.3): MRI does not see teeth, so the measured shapes have none. For s, z, sh, zh, t and
 // d, whose jaw rises to bring the tongue to the ridge, the upper and lower incisors leave a gap the jet must pass through 0.7 cm behind the lips
 // (0.4 cm^2: a choice; 0.35-0.6 cm^2 put /s/'s peak at 5-6 kHz, without them it sat at 4-5 kHz).
 const TEETH = 0.4;
+const CORONAL = new Set(['t', 'd', 'n', 's', 'z', 'sh', 'zh', 'ch', 'jh', 'th', 'dh', 'l']), CORONAL_BODY = 0.6;   // set so /d/'s locus equation slope is 0.54 (Sussman et al. 1991; tests/voice/locus_shapes.js)
 const C = {
   p: { at: [['lips', 0]], voiced: false, kind: 'stop', vot: 0.058 }, b: { at: [['lips', 0]], voiced: true, kind: 'stop' },
   t: { at: [['alveolar', 0], ['teeth', TEETH]], voiced: false, kind: 'stop', vot: 0.070 }, d: { at: [['alveolar', 0], ['teeth', TEETH]], voiced: true, kind: 'stop' },
   k: { at: [['velar', 0]], voiced: false, kind: 'stop', vot: 0.080 }, g: { at: [['velar', 0]], voiced: true, kind: 'stop' },
   f: { at: [['labiodental', 0.100]], voiced: false, kind: 'fric' }, v: { at: [['labiodental', 0.100]], voiced: true, kind: 'fric' },
   th: { at: [['dental', 0.100]], voiced: false, kind: 'fric' }, dh: { at: [['dental', 0.100]], voiced: true, kind: 'fric' },
-  s: { at: [['alveolar', 0.254], ['teeth', TEETH]], voiced: false, kind: 'fric' }, z: { at: [['alveolar', 0.254], ['teeth', TEETH]], voiced: true, kind: 'fric' },
-  sh: { at: [['postalveolar', 0.153], ['lips', 1.2], ['teeth', TEETH]], voiced: false, kind: 'fric' }, zh: { at: [['postalveolar', 0.153], ['lips', 1.2], ['teeth', TEETH]], voiced: true, kind: 'fric' },
+  s: { at: [['alveolar', 0.275], ['teeth', TEETH]], voiced: false, kind: 'fric' }, z: { at: [['alveolar', 0.275], ['teeth', TEETH]], voiced: true, kind: 'fric' },
+  sh: { at: [['postalveolar', 0.179], ['lips', 1.2], ['teeth', TEETH]], voiced: false, kind: 'fric' }, zh: { at: [['postalveolar', 0.179], ['lips', 1.2], ['teeth', TEETH]], voiced: true, kind: 'fric' },
   h: { at: [], voiced: false, kind: 'fric' },
   m: { at: [['lips', 0]], voiced: true, nasal: true, kind: 'nasal' }, n: { at: [['alveolar', 0]], voiced: true, nasal: true, kind: 'nasal' },
   ng: { at: [['velar', 0]], voiced: true, nasal: true, kind: 'nasal' },
@@ -61,12 +62,24 @@ function plan(ph, o = {}) {
     if (k <= 0) return k === 0 ? vowels[0].v : vowels[vowels.length - 1].v;
     const A = vowels[k - 1], B = vowels[k], a = cs[k - 1] + (A.glide ? 0 : A.d * 0.25), b = cs[k] - (B.glide ? 0 : B.d * 0.25), x = sm((tt - a) / Math.max(1e-3, b - a));
     return { a: A.v.a.map((y, j) => y * (1 - x) + B.v.a[j] * x), L: A.v.L * (1 - x) + B.v.L * x }; };
+  // the tongue body under a coronal (v1.4): to touch the ridge or teeth with the tip, the tongue body rises and comes
+  // forward; the vowel underlay is drawn toward a fronted body (the measured /e/, a choice) by CORONAL_BODY, over the throat
+  // and mouth but not the lips, coming in with the consonant and leaving more slowly than the tip (60 ms). Without it the
+  // tip alone moved F2 not at all: /d/'s locus equation had slope 0.98, where twenty speakers' is 0.54 (outtake voice 021).
+  const body = shapeOf('e'), wBody = o.coronalBody ?? CORONAL_BODY;
+  const bodyW = tt => { let w = 0; for (const s of seg) { if (!s.c || !CORONAL.has(s.p)) continue;
+      const on = s === seg[0] ? 1 : sm((tt - (s.t - 0.035)) / 0.035), off = 1 - sm((tt - (s.t + s.d)) / 0.06); w = Math.max(w, on * off); }
+    return w * wBody; };
   const shape = tt => {
-    const u = under(tt), a = u.a.slice(), L = u.L, dx = L / N; let velum = 0;
+    const u0_ = under(tt), wb = bodyW(tt), L = u0_.L * (1 - wb) + body.L * wb, a = u0_.a.map((y, j) => j < N - 3 ? y * (1 - wb) + body.a[j] * wb : y);
+    const u = { a: a.slice(), L }, dx = L / N; let velum = 0;
     for (const s of seg) {
       if (!s.c && !s.rhotic) continue;
       const c = s.c || C.r, on = 0.035, rel = c.kind === 'stop' || c.kind === 'nasal' || c.kind === 'affricate' ? 0.025 : 0.04;
-      const m = s.rhotic ? 0.7 * sm((tt - s.t) / 0.04) * (1 - sm((tt - s.t - s.d) / 0.05)) : sm((tt - (s.t - on)) / on) * (1 - sm((tt - (s.t + s.d)) / rel));
+      // an utterance's first consonant is in place before the sound starts (it used to be still closing as the voice began,
+      // so every syllable opened with a short vowel: "ə-ba", heard as l, w or n: outtake voice 020)
+      const onF = s === seg[0] ? 1 : sm((tt - (s.t - on)) / on);
+      const m = s.rhotic ? 0.7 * sm((tt - s.t) / 0.04) * (1 - sm((tt - s.t - s.d) / 0.05)) : onF * (1 - sm((tt - (s.t + s.d)) / rel));
       const inRelease = c.kind === 'stop' && o.release !== 'v1.0' && tt > s.t + s.d && tt < s.t + s.d + 0.002 + 0.03 + rel;   // the three-stage release outlasts the old ramp
       if (m <= 0 && !inRelease) continue;
       for (const [pi, [place, target0]] of c.at.entries()) {
@@ -98,7 +111,7 @@ function plan(ph, o = {}) {
     if (rest <= 0.001) return q; if (typeof q === 'string') return { [q]: 1 - rest + 1e-6, rest: rest + 1e-6 }; return { ...Object.fromEntries(Object.entries(q).map(([k, w]) => [k, w * (1 - rest)])), rest: rest + 1e-6 }; };
   const quality0 = tt => { let vl = 0;
     for (const s of seg) { if (!s.c || s.c.voiced) continue; const a = s.t - 0.02, b = s.t + s.d + (s.c.vot ?? 0.02);
-      vl = Math.max(vl, sm((tt - a) / 0.03) * (1 - sm((tt - b) / 0.03))); }
+      vl = Math.max(vl, (s === seg[0] ? 1 : sm((tt - a) / 0.03)) * (1 - sm((tt - b) / 0.03))); }   // a first voiceless consonant starts with the folds already apart (outtake voice 020)
     const base = typeof o.quality === 'function' ? o.quality(tt) : (o.quality || 'modal');
     if (vl <= 0.001) return base;
     if (typeof base === 'string') return { [base]: 1 - vl + 1e-6, voiceless: vl + 1e-6 };

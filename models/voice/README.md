@@ -145,11 +145,11 @@ breathiness, aspiration and the sound of an inhale. Settings glide toward their 
 the tract (the bifurcations Titze describes). No subglottal tract: the lungs are a steady pressure. Growl's false-fold
 rattle is imposed. Falsetto here is a setting, not a register the folds fall into; the break between registers is a switch.
 
-## Step 4: consonants (in progress; v1.3)
+## Step 4: consonants (in progress; v1.4)
 
 **Files.** `speech.js` (phonemes to movements of the tube), `tract.js` turbulence and jet losses, tests
 `tests/voice/consonants.js`, `fric_scan.sh`, `fric_level.py`, `cv_tokens.js` (`fit_fricatives.py`, v1.0's fit); results
-`results/fricatives_check_v13.csv`, `cv_recognition_v13.csv`, `voice_bandwidths_v13.csv`, `voicebox_check_v13.csv`; tests `losses.js`, `voice_read.py` (v1.2: `fricatives_check_v12.csv`, `cv_recognition_v12.csv`; v1.1: `fricatives_check_v11.csv`, `cv_recognition_v11.csv`; v1.0: `fricatives_check.csv`, `cv_recognition.csv`).
+`results/fricatives_check_v14.csv`, `cv_recognition_v14.csv`, `voice_bandwidths_v13.csv`, `voicebox_check_v13.csv`; tests `losses.js`, `voice_read.py`, `locus_shapes.js`; `locus_v14.csv` (v1.3: `fricatives_check_v13.csv`, `cv_recognition_v13.csv`; v1.2: `fricatives_check_v12.csv`, `cv_recognition_v12.csv`; v1.1: `fricatives_check_v11.csv`, `cv_recognition_v11.csv`; v1.0: `fricatives_check.csv`, `cv_recognition.csv`).
 
 **How it speaks.** Vowels set the tube's underlying shape, gliding from vowel to vowel; each consonant is a narrowing or a
 closure laid over that shape at its place (a smooth dip, flat across the nearest section, after Story 2005's superposition
@@ -189,21 +189,35 @@ resonances; it was where the noise went in (below).
 
 **Fricatives, against Jongman, Wayland and Wong (2000).** Set, in this order: the noise's breadth (Strouhal 0.79) so f and
 th's mean spectral mean is their published mean; its strength so f and th, at 0.1 cm^2, sit at their published mean level;
-s's and sh's areas (0.254, 0.153 cm^2) from a scan of level against area (`tests/voice/fric_scan.sh`). Readings (v1.3):
+s's and sh's areas (0.275, 0.179 cm^2) from a scan of level against area (`tests/voice/fric_scan.sh`). Readings (v1.4):
 
-| | spectral mean, here | published | level re vowel, here | published | main peaks, here |
-|---|---|---|---|---|---|
-| s | 5759 Hz | 6133 (-6%) | -11.2 dB (set) | -11.0 | 5.6-6.7 kHz, little below 3 kHz |
-| f | 5427 | 5108 (+6%) | -21.9 | -20.8 | flat |
-| th | 5088 | 5137 (-1%) | -20.5 | -21.9 | flat |
-| sh | 2960 | 4229 (-30%) | -9.3 (set) | -9.9 | 1.9-3.0 kHz, broad to 6 kHz |
+| | spectral mean, here | published | level re vowel, here | published |
+|---|---|---|---|---|
+| s | 6543 Hz | 6133 (+7%) | -11.1 dB (set) | -11.0 |
+| f | 5427 | 5108 (+6%) | -21.9 | -20.8 |
+| th | 5000 | 5137 (-3%) | -19.8 | -21.9 |
+| sh | 3020 | 4229 (-29%) | -10.1 (set) | -9.9 |
 
-(0-11 kHz, as the published means, which pool women and men, voiced and voiceless.) The order is now the published one,
-s above f and th above sh, for the first time. What changed: where the jet strikes the incisors, its noise now goes in at
-their gap, and the incisors are a narrowing for sh and zh too. Put in at the teeth without the teeth (v1.1) it rang 13 and
-19 kHz (outtake voice 017); put in at the jet's exit (v1.2) it came out through the whole cavity in front, which hid /sh/'s
-upper band. /sh/ is still 30% dark, and both sibilants carry a band at 10-14 kHz a real one has much less of. v1.2 readings:
-`fricatives_check_v12.csv`.
+(0-11 kHz, as the published means, which pool women and men, voiced and voiceless.) The order is the published one, s above
+f and th above sh. /s/ peaks at 6-7 kHz with little below 3 kHz; /sh/ at 2-3 kHz, still 30% dark, falling 13-25 dB from 4
+to 8 kHz where a real one stays higher. Both carry a band at 10-14 kHz a real one has less of. How they got here: v1.1 put
+the noise in at the teeth without teeth and it rang 13 and 19 kHz (outtake voice 017); v1.2 put it at the jet's exit, where
+the whole front cavity filtered it; v1.3 put it at the incisors' gap and gave sh the incisors; v1.4 raised the tongue body
+under them (below). The losses growing with frequency (v1.3) did not move /sh/'s valley, against my expectation. Earlier
+readings: `fricatives_check_v13.csv`, `_v12`, `_v11`.
+
+**The tongue body under a consonant (v1.4).** The planner moved only the tip for t, d, s and the rest, and held the tongue
+body in the vowel. The locus equations show what that did. For b, d and g before each of the eleven measured vowels, the tube
+is frozen 15 ms after release and at mid-vowel and struck; F2 at onset against F2 mid-vowel, across vowels, gives a line whose
+slope says how far the consonant holds the tongue against the vowel. Twenty speakers (Sussman et al. 1991): b 0.91, g 0.79, d
+0.54. Here /d/'s was 0.98: the tip alone moved F2 not at all (/dɑ/ began at 822 Hz, its vowel at 957; outtake voice 021).
+To touch the ridge the tongue body rises and comes forward, so under coronals (t d n s z sh zh ch jh th dh l) the vowel
+underlay is now drawn toward a fronted body (the measured /e/, a choice), over the throat and mouth but not the lips, coming
+in with the consonant and leaving over 60 ms. Its weight, 0.6, is set so /d/'s slope is 0.54. Then readings: /d/'s locus,
+where its line meets F2 onset = F2 vowel, falls at 1802 Hz, where the classic alveolar locus is put at about 1800 Hz; /dɑ/
+begins at about 1350 Hz. /b/ 0.96 (0.91 measured); /g/ 0.91 (0.79): the velar place here does not move with the vowel, as a
+real one does. (Reading formants from the sound itself was tried first and given up: Praat's tracker on the burst and
+aspiration gave /d/ slopes from 0.54 to -0.13 depending on one setting.) Results: `locus_v14.csv`, `locus_v14_points.csv`.
 
 **The incisors (v1.2; sh and zh since v1.3).** MRI does not see teeth, so the measured shapes have none. For s, z, sh, zh, t and d the incisors leave a
 0.4 cm^2 gap 0.7 cm behind the lips (a choice: 0.35-0.6 cm^2 moved /s/'s peak from 4-5 to 5-6 kHz). The jet striking them
@@ -219,12 +233,13 @@ near the vowel's level at 3-4 kHz. The ringing remains, 3-9 dB below the vowel.
 
 **Intelligibility.** 22 consonants before /a/ (p b t d k g f v th dh s z sh m n l r w y h ch jh), three pitches each, by this
 voice and by singer v0.2, recognized by PocketSphinx restricted to the 22 syllables (chance 4.5%): v1.0 7 of 66, v1.1 8,
-v1.2 7, v1.3 9, singer v0.2 13. v1.3 gets every /sh/; its /s/ is heard as l, sh and th. No voice yet gets a stop, and most
-of v1.3's other errors are heard as l, w or n. The test's code is now kept (`tests/voice/voice_read.py`; it had lived only
-in an analysis session and was lost when that restarted), and each syllable is now heard on its own (outtake voice 019); run
-forwards and backwards, 98.5% of its answers agree. The recognizer works at 16 kHz and was trained on recorded speech, and
-there is no human recording here beside either voice, so these figures say as much about it as about the voices. A
-listener is the test that matters.
+v1.2 7, v1.3 9, v1.4 10, singer v0.2 13. v1.4 gets every /sh/ and /r/; its /s/, heard as sh in v1.3, is now heard as l. No
+voice yet gets a stop; most of v1.4's errors are heard as l, w or n. Two things in the voice may pull it that way and are
+open: this speaker's /ɑ/ has F2 at 957 Hz, below the usual published averages for American men (about 1100 Hz and up, from
+memory, not checked here), so its onsets sit low, as w's and l's do. The test's code is kept (`tests/voice/voice_read.py`), and each
+syllable is heard on its own (outtake voice 019). The recognizer works at 16 kHz and was trained on recorded speech, and there
+is no human recording here beside either voice, so these figures say as much about it as about the voices. A listener is the
+test that matters.
 
 **Outtakes.**
 - voice 008, every fricative hissed at 6-9 kHz, sh above f: one fixed wide noise band. Now each jet's noise peaks where its
@@ -251,6 +266,10 @@ listener is the test that matters.
   Losses growing with frequency added, checked against Stevens's uniform tube.
 - voice 019, the recognition test carried each syllable's cepstral mean over from the ones heard before, so a token's reading
   depended on the order of the session (the same syllables read 7 and 13, or 7 and 12). Each is now heard on its own.
+- voice 020, every syllable began with a short vowel: an utterance's first consonant was still closing as the voice began
+  ("ə-ba"), and a first voiceless one started with 10 ms of voice. Now it is in place, and the folds apart, before the sound.
+- voice 021, the tongue body stayed in the vowel under t, d, s and the rest: /d/'s locus equation had slope 0.98 (speakers'
+  0.54). A tongue-body gesture added under coronals.
 
 **Open.** Intelligibility of words is still unmeasured (outtake singer 003). The voicebox does not yet feel the tract
 pushing back. No nose, no sinuses, no consonants yet.
