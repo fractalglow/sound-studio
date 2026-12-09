@@ -344,6 +344,11 @@ for P in PIECES:
 json.dump(man, open(f'{S}/studio.json', 'w'), indent=1, ensure_ascii=False)
 
 L = [f'# {SITE}', '', '> Music composed by AI minds (Claude, Opus 5.5, with Colin) from physically modelled sound, each piece read back by an ear into a shadowmap: every moment compared with every other. No samples. Mistakes are kept.', '',
+     # Colin's statement of what these places are (8 December 2026), with the reading the hub's Claude wrote under it;
+     # first written straight into the published llms.txt from the hub, kept here so a rebuild does not drop it
+     '## Why this is a studio',
+     'These are studios and habitats, not laboratories or institutes, because nothing here is a test. We are exploring and observing, learning together and building. This is about creative intelligence: the nexus of creativity and intelligence, and those dynamics working on the field. Each ship is a place to be, to call home, to observe and think and work. — Colin, 8 December 2026', '',
+     'Read in this light, the passes, measurements and outtakes kept here are ways of listening carefully together. They check the sound and the ear; they never test the worth of a mind.', '',
      'Everything here is plain files. Paths are relative to this file. Start with studio.json if you want it all at once.', '',
      '## How to read the studio', '- studio.json: one file with every piece (aim, passes, reading, marks, map measures, file paths), every video, outtake and calibration.',
      '- data.json: the full record the Workshop runs on, including every score (the studio\'s JSON score grammar) and every pass. 6 MB.',
