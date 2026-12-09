@@ -5,7 +5,7 @@
 // glass. Notes overlap: a string is left ringing while the hand moves on and the next is plucked. Leans (a quarter of a
 // semitone sharp and back, slowly) take the place of some of the vibrato. usage: node lick3.js out.wav
 const { renderScore } = require('../../models/score.js'); const fs = require('fs');
-const T0 = 0.3, ev = [];
+const T0 = 0.3, ev = [], X = JSON.parse(process.env.SLIDE_X || '{}');   // SLIDE_X: slide2 switches for every string (body, pol2, glass)
 // the hand: [s, cents above the open strings], one path for every string under the glass
 const H = [];
 const to = (t, c) => H.push([t, c]);
@@ -26,8 +26,10 @@ to(12.4, 1000); to(12.9, 1200); lean(12.9, 1200, 20, 1.1); vibrato(14.0, 16.2, 1
 const path = t => H.filter((q, k) => k + 1 >= H.length || H[k + 1][0] > t).map(([s, c]) => [+(s - t).toFixed(4), +c.toFixed(1)]);
 // a string plucked under the glass at t, left ringing len s, then damped over release s
 const pl = (t, open, len, o = {}) => ev.push({ t: +(T0 + t).toFixed(4), src: 'string', version: 'slide2', note: open, open,
-  slide: path(t), len, vel: 0.6, seed: Math.round(t * 10) + 1, vib: { depth: 0 }, ...o });
-const thumb = (t, note, len, vel = 0.42) => ev.push({ t: +(T0 + t).toFixed(4), src: 'string', version: '0.7', note, len, vel, pos: 0.3, give: 0.6, seed: 200 + Math.round(t * 10) });
+  slide: path(t), len, vel: 0.6, seed: Math.round(t * 10) + 1, vib: { depth: 0 }, ...X, ...o });
+const thumb = (t, note, len, vel = 0.42) => ev.push(Object.keys(X).length   // with switches on, the thumb's strings get them too: open, below the glass
+  ? { t: +(T0 + t).toFixed(4), src: 'string', version: 'slide2', note, open: note, unstopped: true, slide: [[0, 0]], vib: { depth: 0 }, release: 0.03, len, vel, pos: 0.3, give: 0.6, seed: 200 + Math.round(t * 10), ...X, glass: 0 }
+  : { t: +(T0 + t).toFixed(4), src: 'string', version: '0.7', note, len, vel, pos: 0.3, give: 0.6, seed: 200 + Math.round(t * 10) });
 const B = 0.85;
 for (let b = 0; b < 18; b += 2) thumb(b * B, b % 4 ? 'A2' : 'D2', 2 * B + 0.4, b % 4 ? 0.36 : 0.42);
 pl(0.0, 'D4', 3.6, { release: 0.8 });                 // the top string: A, then G, then the blue third

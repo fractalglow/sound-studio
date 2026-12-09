@@ -199,6 +199,19 @@ function renderScore(score, sr = 44100, opts = {}) {
       //   the glass loses less: reflection 0.999 a trip, a choice by Colin's ear (0.995 left notes too short).
       //   a note ends when the fingers come back down on the string: it dies over "release" s (default 0.4, to -60 dB),
       //     not in v0.1's 30 ms fade.
+      //   three switches, each off unless asked (Colin, on lick3: "better, but it still sounds corny compared to the real
+      //     thing"; the string has always gone from its bridge straight to the room):
+      //   "body": true: a flat-top's body between the bridge and the air. Its modes as Russell measured them on a 1960s
+      //     Gibson Hummingbird dreadnought (59, 103, 188, 202, 223, 231, 262, 315, 385, 481, 749 Hz). Strongest where the
+      //     top and back move air in and out of the sound hole (103, 188, 202, 262), weaker where they move against each
+      //     other; those weights, Q 25 for every mode (Russell gives none), the rest of the top as a plain path 0.3 with
+      //     a roll-off above 5 kHz: choices.
+      //   "pol2": true: the string swings in two directions. The pluck sends some of it along the top, not into it; that
+      //     part pushes the bridge less, so it lasts longer (T60 x 1.6) and sits 2 cents apart (the bridge is stiffer
+      //     one way than the other): heard as the note blooming and slowly beating. Share 0.5: choices.
+      //   "unstopped": true: a string the glass does not touch (the thumb's open bass strings), so no loss to it.
+      //   "glass": level: the glass rubbing along a plain string while it moves, a hiss in 1.5-6 kHz that grows with its
+      //     speed (full at 0.3 m/s); 1 = 0.006 x vel, a choice.
       const isSlide2 = String(e.version) === 'slide2';
       if (isSlide2) e = { ...e, version: 'slide', pos: e.pos ?? 0.27, give: e.give ?? 0.6 };
       const isSlide = String(e.version) === 'slide', ver0 = isSlide ? '0.8' : String(e.version ?? '0.7'), bendable = ver0 === '0.8', ver = bendable ? '0.7' : ver0;
@@ -234,9 +247,13 @@ function renderScore(score, sr = 44100, opts = {}) {
             return cOf(x + dx * (1 + 0.06 * wAt(tt, 1)) * e2 * Math.sin(vph)); };
         }
         const maxR = 2 ** ((Math.max(0, ...bend.map(q => q[1])) + (vib ? Math.abs(vib.depth) * (isSlide2 ? 2.5 : 1) : 0)) / 1200), src = new Float32Array(Math.ceil(n * maxR) + 8);
-        for (let k = 0; k < src.length; k++) src[k] = s.tick();
-        const fOpen = isSlide ? (e.open ? noteToHz(e.open) : f0) : f0, wound = isSlide && (e.wound ?? fOpen < 196), lnR = Math.log(isSlide2 ? 0.999 : 0.995); let _rs = ((e.seed ?? (7 + i)) * 7919) % 2147483646 + 1; const rs = () => ((_rs = (_rs * 16807) % 2147483647) / 2147483647) * 2 - 1;
+        const s2 = isSlide2 && e.pol2 ? new _SV[ver](sr) : null;
+        if (s2) s2.pluck(f0 * 2 ** (2 / 1200), { pos: e.pos, give: e.give, vel: (e.vel ?? 0.7) * 0.5, seed: (e.seed ?? (7 + i)) + 101, t60: 7 * Math.pow(82.4069 / f0, 0.35) * 1.6 });
+        for (let k = 0; k < src.length; k++) src[k] = s.tick() + (s2 ? s2.tick() : 0);
+        const fOpen = isSlide ? (e.open ? noteToHz(e.open) : f0) : f0, wound = isSlide && (e.wound ?? fOpen < 196), lnR = Math.log(isSlide2 ? (e.unstopped ? 1 : 0.999) : 0.995); let _rs = ((e.seed ?? (7 + i)) * 7919) % 2147483646 + 1; const rs = () => ((_rs = (_rs * 16807) % 2147483647) / 2147483647) * 2 - 1;
         let ph = 0, amp = 1, xPrev = null, nextTick = 0, tk = 0;
+        const tmp = isSlide2 && e.body ? new Float32Array(n) : null, glass = isSlide2 ? +(e.glass || 0) : 0;
+        let gx = xPrev, gb1 = 0, gb2 = 0, gy1 = 0, gy2 = 0; const gw = 2 * Math.PI * 3000 / sr, gq = 0.7, gal = Math.sin(gw) / (2 * gq);
         for (let k = 0; k < n; k++) {
           const j = Math.floor(ph), u = ph - j, xm = src[Math.max(0, j - 1)], x0 = src[j], x1 = src[j + 1], x2 = src[j + 2];
           const v = x0 + 0.5 * u * (x1 - xm + u * (2 * xm - 5 * x0 + 4 * x1 - x2 + u * (3 * (x0 - x1) + x2 - xm)));
@@ -249,9 +266,22 @@ function renderScore(score, sr = 44100, opts = {}) {
               y += g * 0.018 * (e.vel ?? 0.7) * tk * rs(); tk *= 0.86;           // each tick a short scrape (level a choice)
             }
           }
+          if (glass) {                                                          // the glass rubbing a plain string
+            const x = 0.648 * (1 - fOpen / (f0 * ratio)), sp = gx === null ? 0 : Math.abs(x - gx) * sr; gx = x;
+            const w = rs(), b = (gal * w - gal * gb2 - (-2 * Math.cos(gw)) * gy1 - (1 - gal) * gy2) / (1 + gal); gb2 = gb1; gb1 = w; gy2 = gy1; gy1 = b;
+            y += g * glass * 0.006 * (e.vel ?? 0.7) * Math.min(1, sp / 0.3) * b;
+          }
           y *= isSlide2 ? (k > nHold ? Math.exp(-6.91 * (k - nHold) / (n - nHold)) * (k > n - fade ? (n - k) / fade : 1) : 1) : (k > n - fade ? (n - k) / fade : 1);
-          L[a + k] += y * gl; R[a + k] += y * gr;
+          if (tmp) tmp[k] = y; else { L[a + k] += y * gl; R[a + k] += y * gr; }
           ph += ratio;
+        }
+        if (tmp) {                                                              // the body: bridge force in, air out
+          const M = [[59, 0.15], [103, 1], [188, 1], [202, 1], [223, 0.3], [231, 0.3], [262, 1], [315, 0.3], [385, 0.2], [481, 0.25], [749, 0.2]];
+          const out = new Float32Array(n), Q = 25, lp = Math.exp(-2 * Math.PI * 5000 / sr);
+          for (let k = 0; k < n; k++) out[k] = 0.3 * tmp[k];
+          for (const [fm, gm] of M) { const w = 2 * Math.PI * fm / sr, al = Math.sin(w) / (2 * Q), c = Math.cos(w); let x1 = 0, x2 = 0, y1 = 0, y2 = 0;
+            for (let k = 0; k < n; k++) { const x = tmp[k], y = (al * x - al * x2 + 2 * c * y1 - (1 - al) * y2) / (1 + al); x2 = x1; x1 = x; y2 = y1; y1 = y; out[k] += gm * y; } }
+          let z = 0; for (let k = 0; k < n; k++) { z = (1 - lp) * out[k] + lp * z; L[a + k] += z * gl; R[a + k] += z * gr; }
         }
       }
       counts.string++;
