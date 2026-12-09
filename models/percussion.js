@@ -107,6 +107,15 @@ const _WB = (() => {
   modes.sort((A, B) => A.f - B.f);
   return { modes, ax, by, p, d, h, mu, Dx, Dy, H, eta: 0.04, mThimble: 0.005, R: 1 / (1 / 0.008 + 1 / 0.003), Estar: 1 / (2 * (1 - nu * nu) / E) };
 })();
+// The thimble: a brass cup (radius 8 mm, wall 0.3 mm, 4 g: choices) rings in its own shell modes, the ring frequency times
+// h/(R sqrt 12) x n(n^2-1)/sqrt(n^2+1) for n = 2, 3, 4, 5 (the inextensional bending of a thin cylinder): about 2.1, 5.8,
+// 11 and 18 kHz. A finger fills it, so it is well damped (loss factor 0.1, a choice); being small it radiates weakly,
+// sigma ~ (ka)^2 (k the air's wavenumber, a its radius), from its 10 cm^2 against the sheet's 760. (First tried with loss
+// 0.03 and no allowance for its size: it rang 27 dB over the whole board, outtake perc 006.)
+const _THIMBLE = (() => { const E = 1.0e11, rho = 8500, nu = 0.34, Rr = 0.008, h = 0.0003, fr = Math.sqrt(E / (rho * (1 - nu * nu))) / (2 * Math.PI * Rr), out = [];
+  const Sth = 2 * Math.PI * Rr * 0.02, Ssheet = 0.279 * 0.273;          // radiating areas: pressure goes as sqrt(sigma S) x velocity
+  for (let n = 2; n <= 5; n++) { const f = fr * h / (Rr * Math.sqrt(12)) * n * (n * n - 1) / Math.sqrt(n * n + 1), ka = 2 * Math.PI * f / 343 * Rr; out.push({ n, f, eta: 0.1, M: 0.004 / 2, rad: Math.min(1, ka) * Math.sqrt(Sth / Ssheet) }); }
+  return out; })();
 function _hertzTau(v) { const k = 4 / 3 * _WB.Estar * Math.sqrt(_WB.R); return 3.21 * Math.pow(_WB.mThimble / k, 0.4) * Math.pow(Math.max(1e-3, v), -0.2); }
 function washboard2Into(L, R, sr, t, o) {
   const vel = Math.max(0.02, Math.min(1, o.vel ?? 0.5)), gain = o.gain ?? 1, rnd = _pRng((o.seed ?? 5) * 7349 + Math.round(t * 1000));
@@ -114,7 +123,7 @@ function washboard2Into(L, R, sr, t, o) {
   const s0 = Math.round(t * sr); if (s0 >= L.length) return 0;
   const tap = (o.act ?? 'scrape') === 'tap', len = tap ? 0 : Math.max(0.03, +o.len || 0.2), rate = Math.max(5, +o.rate || 60);
   // the force on the sheet, and where it lands: impacts (half-sines, Hertz) and, through a scrape, friction
-  const tail = 0.35, n = Math.min(L.length - s0, Math.round((len + tail) * sr)); if (n <= 0) return 0;
+  const eta = o.eta ?? _WB.eta, tail = Math.min(2.0, 2.2 / (eta * 150) + 0.05), n = Math.min(L.length - s0, Math.round((len + tail) * sr)); if (n <= 0) return 0;
   const F = new Float64Array(n), X = new Float64Array(n);                 // force, and the stroke's position across the ribs (0..1)
   const y0 = 0.3 + 0.4 * (rnd() + 1) / 2;                                 // where along the ribs the thimble runs (fraction of b)
   let x = 0.25 + 0.15 * rnd(), impacts = 0;
@@ -139,13 +148,20 @@ function washboard2Into(L, R, sr, t, o) {
   const out = new Float64Array(n);
   for (const md of _WB.modes) {
     const w = 2 * Math.PI * md.f; if (w / sr > 2.9) continue;
-    const r = Math.exp(-0.5 * _WB.eta * w / sr), c1 = 2 * r * Math.cos(w / sr), c2 = -r * r, sy = Math.sin(md.n * Math.PI * y0);
+    const r = Math.exp(-0.5 * eta * w / sr), c1 = 2 * r * Math.cos(w / sr), c2 = -r * r, sy = Math.sin(md.n * Math.PI * y0);
+    const nn = Math.min(n, Math.round((len + 8 / (eta * w)) * sr));        // stop once the mode has died away
     let y1 = 0, y2 = 0;
     const g = Math.sin(w / sr) / (md.M * w * sr);                          // so a force impulse J leaves the mode swinging J/(M w) (without the sin, low modes rang 1/sin(w/sr) too loud: outtake perc 003)
-    for (let i = 0; i < n; i++) {
+    for (let i = 0; i < nn; i++) {
       const fx = F[i] ? F[i] * Math.sin(md.m * Math.PI * X[i]) * sy : 0;
       const y = c1 * y1 + c2 * y2 + g * fx; const v = (y - y1) * sr; out[i] += md.rad * v; y2 = y1; y1 = y;
     }
+  }
+  if (o.thimble !== false) for (const th of _THIMBLE) {                   // the thimble rings too, struck by the same blow
+    const w = 2 * Math.PI * th.f; if (w / sr > 2.9) continue;
+    const r = Math.exp(-0.5 * th.eta * w / sr), c1 = 2 * r * Math.cos(w / sr), c2 = -r * r, g = Math.sin(w / sr) / (th.M * w * sr), nn = Math.min(n, Math.round((len + 8 / (th.eta * w)) * sr));
+    let y1 = 0, y2 = 0;
+    for (let i = 0; i < nn; i++) { const y = c1 * y1 + c2 * y2 + g * F[i]; out[i] += th.rad * (y - y1) * sr; y2 = y1; y1 = y; }
   }
   const G = 2.75 * gain;                                                // the level against the piano (tests/perc/washboard.js)
   for (let i = 0; i < n; i++) { const yy = out[i] * G; L[s0 + i] += yy * gl; R[s0 + i] += yy * gr; }
@@ -217,4 +233,4 @@ function stomp2Into(L, R, sr, t, o) {
 }
 function washboardInto(L, R, sr, t, o) { return o.version === '0.2' ? washboard2Into(L, R, sr, t, o) : washboard1Into(L, R, sr, t, o); }
 function stompInto(L, R, sr, t, o) { return o.version === '0.2' ? stomp2Into(L, R, sr, t, o) : stomp1Into(L, R, sr, t, o); }
-if (typeof module !== 'undefined') module.exports = { washboardInto, washboard1Into, washboard2Into, stompInto, stomp1Into, stomp2Into, WASHBOARD: _WB, FLOOR: _FL, hertzTau: _hertzTau };
+if (typeof module !== 'undefined') module.exports = { washboardInto, washboard1Into, washboard2Into, stompInto, stomp1Into, stomp2Into, WASHBOARD: _WB, FLOOR: _FL, THIMBLE: _THIMBLE, hertzTau: _hertzTau };

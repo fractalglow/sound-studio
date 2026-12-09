@@ -44,6 +44,7 @@ const _SNG = typeof singInto !== 'undefined' ? { singInto } : require('./singer.
 const _HRP = typeof harpInto !== 'undefined' ? { harpInto } : require('./harmonica.js');
 const _PRC = typeof washboardInto !== 'undefined' ? { washboardInto, stompInto } : require('./percussion.js');
 const _FLU = typeof fluteInto !== 'undefined' ? { fluteInto } : require('./flute.js');
+const _ORG = typeof organInto !== 'undefined' ? { organInto, leslieRender } : require('./organ.js');
 
 function noteToHz(name, cents = 0) {
   const m = /^([A-Ga-g])([#b]?)(-?\d)$/.exec(String(name).trim());
@@ -154,7 +155,8 @@ function renderScore(score, sr = 44100, opts = {}) {
   const roomSpec = opts && 'room' in opts ? opts.room : (score.room || null);   // score.room false: dry, whatever the listener chose
   const stems = {}, stem = p => stems[p] || (stems[p] = { L: new Float32Array(N), R: new Float32Array(N) });
   const placeOf = e => roomSpec ? (e.dry ? 'dry' : e.place && /^(stage|gallery|mouth|cave)$/.test(e.place) ? e.place : _defaultPlace(e)) : 'dry';   // "dry": true keeps a sound out of the space
-  const counts = { string: 0, stone: 0, drop: 0, rain: 0, synth: 0, gurdy: 0, piano: 0, cello: 0, flute: 0, bird: 0, sing: 0, harp: 0, washboard: 0, stomp: 0 };
+  const counts = { string: 0, stone: 0, drop: 0, rain: 0, synth: 0, gurdy: 0, piano: 0, cello: 0, flute: 0, bird: 0, sing: 0, harp: 0, washboard: 0, stomp: 0, organ: 0 };
+  const organBus = {}, leslieTimeline = [];   // the organ's notes all go through one rotating loudspeaker (models/organ.js)
   const pedal = (Array.isArray(score.pedal) ? score.pedal : []).filter(p => Array.isArray(p) && p[1] > p[0]);
   const pedalUntil = (t0, rel) => { let u = rel; for (const [a, b] of pedal) if (a <= u && u < b) u = b; return u; };   // dampers fall when key and pedal are both up
   events.forEach((e, i) => {
@@ -169,26 +171,52 @@ function renderScore(score, sr = 44100, opts = {}) {
       // A bend stretches the string: every partial rises by the same ratio, so the plucked string is read at a varying
       // rate, cubic-interpolated: y(t) = x(phi(t)), phi' = 2^(cents(t)/1200). Decay times shorten by the same ratio
       // (at most 6% for a whole tone): the one way this differs from a real stretched string.
-      const ver0 = String(e.version ?? '0.7'), bendable = ver0 === '0.8', ver = bendable ? '0.7' : ver0;
+      // string "slide" (2026-12-08): a bottleneck slide, on v0.7's string. The slide stops the string where it rests on it, so
+      // the sounding length, and with it every partial, follows the slide: "slide": [[t, cents], ...] from the plucked note
+      // (any distance, up or down), read as a bend is. What the slide adds (Colin chose slide guitar for the blues):
+      //   the slide is not a fret: glass resting lightly on the string reflects less than wire pressed to wood, so each trip
+      //     along the string loses a little more (reflection 0.995 at the slide, a choice: a third of the low A's sustain; per second the loss grows with
+      //     the pitch, as each trip is shorter): slide notes die sooner than fretted ones, more so high up the neck.
+      //   the hand's vibrato: "vib": {"rate": Hz, "depth": cents, "after": s} rocks the slide, so the pitch swings about
+      //     the note (players rock it about 5-7 times a second; a choice of defaults: 5.5 Hz, 14 cents, after 0.12 s).
+      //   the slide on the windings: moving along a wound string (open note below G3, or "wound": true), the glass rides
+      //     the winding wire, 0.3 mm apart (a choice), and ticks at speed/0.3 mm: the rasp heard on slides along the low
+      //     strings, loudest when the slide moves fastest. Its speed comes from where the slide is: a scale of 648 mm,
+      //     the open string "open" (a note; else the plucked note is taken as open).
+      //   the strings behind the slide are taken as muted by the fingers trailing it, as players do.
+      const isSlide = String(e.version) === 'slide', ver0 = isSlide ? '0.8' : String(e.version ?? '0.7'), bendable = ver0 === '0.8', ver = bendable ? '0.7' : ver0;
       if (!_SV[ver]) return warn(`event ${i}: no string version "${ver0}"`);
       const s = new _SV[ver](sr);
       s.pluck(f0, { pos: e.pos ?? 0.2, give: e.give ?? 0.09, vel: e.vel ?? 0.7, seed: e.seed ?? (7 + i) });
       const pan = Math.max(-1, Math.min(1, +e.pan || 0)), gl = Math.cos((pan + 1) * Math.PI / 4) * Math.SQRT2, gr = Math.sin((pan + 1) * Math.PI / 4) * Math.SQRT2;
       const a = Math.round(t * sr), n = Math.min(N - a, Math.round((e.len ?? 6) * sr)), fade = Math.round(0.03 * sr);
-      const bend = bendable && Array.isArray(e.bend) ? e.bend.filter(q => Array.isArray(q) && isFinite(q[0]) && isFinite(q[1])).sort((p, q) => p[0] - q[0]) : [];
+      const bsrc = isSlide ? (e.slide ?? [[0, 0]]) : e.bend;
+      const bend = bendable && Array.isArray(bsrc) ? bsrc.filter(q => Array.isArray(q) && isFinite(q[0]) && isFinite(q[1])).sort((p, q) => p[0] - q[0]) : [];
       if (!bend.length) {
         for (let k = 0; k < n; k++) { const y = g * s.tick() * (k > n - fade ? (n - k) / fade : 1); L[a + k] += y * gl; R[a + k] += y * gr; }
       } else {
         const cAt = tt => { if (tt <= bend[0][0]) return bend[0][1]; if (tt >= bend[bend.length - 1][0]) return bend[bend.length - 1][1];
           for (let k = 1; k < bend.length; k++) if (tt <= bend[k][0]) { const [p0, x0] = bend[k - 1], [p1, x1] = bend[k]; return x0 + (x1 - x0) * (tt - p0) / ((p1 - p0) || 1); } };
-        const maxR = 2 ** (Math.max(0, ...bend.map(q => q[1])) / 1200), src = new Float32Array(Math.ceil(n * maxR) + 8);
+        const vib = isSlide ? { rate: 5.5, depth: 14, after: 0.12, ...(e.vib || {}) } : null;
+        const cents = tt => cAt(tt) + (vib && vib.depth ? vib.depth * Math.sin(2 * Math.PI * vib.rate * Math.max(0, tt - vib.after)) * Math.min(1, Math.max(0, (tt - vib.after) / 0.25)) : 0);
+        const maxR = 2 ** ((Math.max(0, ...bend.map(q => q[1])) + (vib ? Math.abs(vib.depth) : 0)) / 1200), src = new Float32Array(Math.ceil(n * maxR) + 8);
         for (let k = 0; k < src.length; k++) src[k] = s.tick();
-        let ph = 0;
+        const fOpen = isSlide ? (e.open ? noteToHz(e.open) : f0) : f0, wound = isSlide && (e.wound ?? fOpen < 196), lnR = Math.log(0.995); let _rs = ((e.seed ?? (7 + i)) * 7919) % 2147483646 + 1; const rs = () => ((_rs = (_rs * 16807) % 2147483647) / 2147483647) * 2 - 1;
+        let ph = 0, amp = 1, xPrev = null, nextTick = 0, tk = 0;
         for (let k = 0; k < n; k++) {
           const j = Math.floor(ph), u = ph - j, xm = src[Math.max(0, j - 1)], x0 = src[j], x1 = src[j + 1], x2 = src[j + 2];
           const v = x0 + 0.5 * u * (x1 - xm + u * (2 * xm - 5 * x0 + 4 * x1 - x2 + u * (3 * (x0 - x1) + x2 - xm)));
-          const y = g * v * (k > n - fade ? (n - k) / fade : 1); L[a + k] += y * gl; R[a + k] += y * gr;
-          ph += 2 ** (cAt(k / sr) / 1200);
+          const ratio = 2 ** (cents(k / sr) / 1200); let y = g * v * amp;
+          if (isSlide) {
+            const f = f0 * ratio; amp *= Math.exp(lnR * f / sr);                 // the slide's loss, once per trip along the string
+            if (wound) {                                                        // the glass ticking along the winding
+              const x = 0.648 * (1 - fOpen / f); if (xPrev !== null) { const sp = Math.abs(x - xPrev) * sr; nextTick -= sp / sr;
+                if (sp > 0.005 && nextTick <= 0) { tk = Math.min(1, sp / 0.3) * (0.6 + 0.4 * rs()); nextTick += 0.0003; } } xPrev = x;
+              y += g * 0.018 * (e.vel ?? 0.7) * tk * rs(); tk *= 0.86;           // each tick a short scrape (level a choice)
+            }
+          }
+          y *= (k > n - fade ? (n - k) / fade : 1); L[a + k] += y * gl; R[a + k] += y * gr;
+          ph += ratio;
         }
       }
       counts.string++;
@@ -233,8 +261,12 @@ function renderScore(score, sr = 44100, opts = {}) {
       if (!r.ok) return; counts.harp++;
     } else if (e.src === 'washboard') { _PRC.washboardInto(L, R, sr, t, { ...e, gain: g, seed: e.seed ?? (47 + i) }); counts.washboard++;
     } else if (e.src === 'stomp') { _PRC.stompInto(L, R, sr, t, { ...e, gain: g, seed: e.seed ?? (53 + i) }); counts.stomp++;
-    } else warn(`event ${i}: unknown src "${e.src}" (try string, stone, drop, synth, gurdy, piano, cello, flute, bird, sing, harp, washboard, stomp, phrase, strum)`);
+    } else if (e.src === 'organ') {
+      const p = placeOf(e), bus = organBus[p] || (organBus[p] = new Float32Array(N)); if (_ORG.organInto(bus, sr, t, { ...e, gain: g, seed: e.seed ?? (61 + i) })) counts.organ++;
+    } else if (e.src === 'leslie') { leslieTimeline.push({ t, speed: String(e.speed || 'slow') });
+    } else warn(`event ${i}: unknown src "${e.src}" (try string, stone, drop, synth, gurdy, piano, cello, flute, bird, sing, harp, washboard, stomp, organ, leslie, phrase, strum)`);
   });
+  for (const [p, bus] of Object.entries(organBus)) { const o = _ORG.leslieRender(bus, sr, leslieTimeline), { L, R } = stem(p); for (let k = 0; k < N; k++) { L[k] += o.L[k]; R[k] += o.R[k]; } }
   (Array.isArray(score.layers) ? score.layers : []).forEach((l, i) => {
     const { L, R } = stem(placeOf(l));
     if (l.src === 'rain') { counts.rain += _SRC.rainInto(L, R, sr, { ...l, to: Math.min(l.to ?? total, total) }, l.seed ?? 11); }
@@ -252,7 +284,7 @@ function renderScore(score, sr = 44100, opts = {}) {
   let peak = 0; for (let k = 0; k < N2; k++) peak = Math.max(peak, Math.abs(L[k]), Math.abs(R[k]));
   const gain = peak > 0.89 ? 0.89 / peak : 1;
   if (gain < 1) { for (let k = 0; k < N2; k++) { L[k] *= gain; R[k] *= gain; } said.push(`turned down x${gain.toFixed(2)} to avoid clipping (raw peak ${peak.toFixed(2)})`); }
-  said.unshift(`rendered ${total} s: ${counts.string} string plucks, ${counts.stone} stones, ${counts.drop} drops, ${counts.rain} raindrops${counts.synth ? `, ${counts.synth} synth notes` : ''}${counts.gurdy ? `, ${counts.gurdy} hurdy-gurdy performance${counts.gurdy > 1 ? 's' : ''}` : ''}${counts.piano ? `, ${counts.piano} piano notes` : ''}${counts.cello ? `, ${counts.cello} cello line${counts.cello > 1 ? 's' : ''}` : ''}${counts.flute ? `, ${counts.flute} flute line${counts.flute > 1 ? 's' : ''}` : ''}${counts.bird ? `, ${counts.bird} bird song${counts.bird > 1 ? 's' : ''}` : ''}`);
+  said.unshift(`rendered ${total} s: ${counts.string} string plucks, ${counts.stone} stones, ${counts.drop} drops, ${counts.rain} raindrops${counts.synth ? `, ${counts.synth} synth notes` : ''}${counts.gurdy ? `, ${counts.gurdy} hurdy-gurdy performance${counts.gurdy > 1 ? 's' : ''}` : ''}${counts.piano ? `, ${counts.piano} piano notes` : ''}${counts.cello ? `, ${counts.cello} cello line${counts.cello > 1 ? 's' : ''}` : ''}${counts.flute ? `, ${counts.flute} flute line${counts.flute > 1 ? 's' : ''}` : ''}${counts.bird ? `, ${counts.bird} bird song${counts.bird > 1 ? 's' : ''}` : ''}${counts.organ ? `, ${counts.organ} organ keys` : ''}`);
   return { L, R, sr, said, peak, gain };
 }
 

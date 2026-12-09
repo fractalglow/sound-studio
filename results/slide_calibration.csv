@@ -1,0 +1,12 @@
+test,held_cents_vs_asked,moving_max_lag_cents,T60_s,rate_Hz,depth_cents,frames,hf_with_vs_without_dB,whole_with_vs_without_dB
+pitch path,"[0.0, -0.0, 0.0]",5.9,,,,,,
+fretted A2,,,6.32,,,,,
+slide A2,,,4.2,,,,,
+fretted E3,,,5.49,,,,,
+slide E3,,,3.31,,,,,
+fretted A3,,,4.96,,,,,
+slide A3,,,2.77,,,,,
+"vibrato default (5.5 Hz, 14 cents)",,,,5.47,13.4,359.0,,
+"fast slide, wound string",,,,,,,,
+"fast slide, same string without the windings",,,,,,,,
+windings,,,,,,,3.2,0.01

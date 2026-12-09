@@ -353,7 +353,7 @@ details.out p{margin:6px 0 0;font-size:15px}details.out p b{color:var(--mute);fo
 <section class="band" id="outtakes" style="background:light-dark(#f1f3ef,#131917)"><div class="wrap">
   <h2>The outtakes drawer</h2>
   <p class="lede">Every mistake, with how it was found and what changed. The ear made thirty-five of its own, most of them while learning to hear music; the shadowmap and the rays, eight more while learning to see form. One (013) was not a measuring error but a wrong idea of mine, corrected by Colin: that some sounds are not notes. Several are open, and one is open on purpose.</p>
-  <div class="drawer"><div><h3>The ear</h3><div id="outEar"></div></div><div><h3>The string</h3><div id="outString"></div><h3 style="margin-top:22px">Water and stone</h3><div id="outSources"></div><h3 style="margin-top:22px">The cello and the flute</h3><div id="outCF"></div><h3 style="margin-top:22px">The bird and the forest</h3><div id="outBird"></div><h3 style="margin-top:22px">The singer</h3><div id="outSinger"></div><h3 style="margin-top:22px">The harmonica and the percussion</h3><div id="outHarp"></div><h3 style="margin-top:22px">The room</h3><div id="outRoom"></div><h3 style="margin-top:22px">The piano</h3><div id="outPiano"></div><h3 style="margin-top:22px">The hurdy-gurdy</h3><div id="outGurdy"></div><h3 style="margin-top:22px">The synthesizer</h3><div id="outSynth"></div><h3 style="margin-top:22px">The shadowmap</h3><div id="outShadow"></div><h3 style="margin-top:22px">The rays</h3><div id="outRays"></div></div></div>
+  <div class="drawer"><div><h3>The ear</h3><div id="outEar"></div></div><div><h3>The string</h3><div id="outString"></div><h3 style="margin-top:22px">Water and stone</h3><div id="outSources"></div><h3 style="margin-top:22px">The cello and the flute</h3><div id="outCF"></div><h3 style="margin-top:22px">The bird and the forest</h3><div id="outBird"></div><h3 style="margin-top:22px">The singer</h3><div id="outSinger"></div><h3 style="margin-top:22px">The harmonica and the percussion</h3><div id="outHarp"></div><h3 style="margin-top:22px">The organ</h3><div id="outOrgan"></div><h3 style="margin-top:22px">The room</h3><div id="outRoom"></div><h3 style="margin-top:22px">The piano</h3><div id="outPiano"></div><h3 style="margin-top:22px">The hurdy-gurdy</h3><div id="outGurdy"></div><h3 style="margin-top:22px">The synthesizer</h3><div id="outSynth"></div><h3 style="margin-top:22px">The shadowmap</h3><div id="outShadow"></div><h3 style="margin-top:22px">The rays</h3><div id="outRays"></div></div></div>
 </div></section>
 
 <style>
@@ -489,6 +489,11 @@ main img,section img{cursor:zoom-in}
 <script src="models/piano.js"></script>
 <script src="models/cello.js"></script>
 <script src="models/flute.js"></script>
+<script src="models/syrinx.js"></script>
+<script src="models/singer.js"></script>
+<script src="models/harmonica.js"></script>
+<script src="models/percussion.js"></script>
+<script src="models/organ.js"></script>
 <script src="models/score.js"></script>
 <script>
 {
@@ -622,7 +627,7 @@ fetch('data.json').then(r => r.json()).then(D => {
   document.querySelectorAll('audio').forEach(a => a.addEventListener('play', () => { lastAudio = a; document.querySelectorAll('audio').forEach(o => o !== a && o.pause()); }));
   const out = who => D.outtakes.filter(o => o.who === who).map(o => `<details class="out"><summary>${who} ${esc(o.n)}: ${esc(o.title)}</summary>
     <p><b>Found:</b> ${esc(o.found)}</p><p><b>Cause:</b> ${esc(o.cause)}</p><p><b>Fix:</b> ${esc(o.fix)}</p></details>`).join('');
-  $('#outEar').innerHTML = out('ear'); $('#outBird').innerHTML = out('bird'); $('#outSinger').innerHTML = out('singer'); $('#outHarp').innerHTML = out('harp') + out('perc'); $('#outString').innerHTML = out('string'); $('#outSources').innerHTML = out('sources'); $('#outShadow').innerHTML = out('shadow'); $('#outSynth').innerHTML = out('synth'); $('#outGurdy').innerHTML = out('gurdy'); $('#outPiano').innerHTML = out('piano'); $('#outRays').innerHTML = out('rays'); $('#outRoom').innerHTML = out('room'); $('#outCF').innerHTML = out('cello') + out('flute');
+  $('#outEar').innerHTML = out('ear'); $('#outBird').innerHTML = out('bird'); $('#outSinger').innerHTML = out('singer'); $('#outHarp').innerHTML = out('harp') + out('perc'); $('#outString').innerHTML = out('string') + out('slide'); $('#outOrgan').innerHTML = out('organ'); $('#outSources').innerHTML = out('sources'); $('#outShadow').innerHTML = out('shadow'); $('#outSynth').innerHTML = out('synth'); $('#outGurdy').innerHTML = out('gurdy'); $('#outPiano').innerHTML = out('piano'); $('#outRays').innerHTML = out('rays'); $('#outRoom').innerHTML = out('room'); $('#outCF').innerHTML = out('cello') + out('flute');
   if (D.pieces && D.pieces.length) { showPieces(D.pieces); renderHeard(); }
   EXAMPLE = D.example || ''; if (!$('#deskText').value) $('#deskText').value = EXAMPLE;
   if (D.piano_cal) $('#pcal tbody').innerHTML = D.piano_cal.map(c => `<tr><td>${esc(c.test)}</td><td>${esc(c.want)} ${esc(c.unit)}</td><td>${esc(c.got)} ${esc(c.unit)}</td><td class="${c.ok ? 'pass' : 'fail'}">${c.ok ? 'pass' : 'fail'}</td></tr>`).join('');

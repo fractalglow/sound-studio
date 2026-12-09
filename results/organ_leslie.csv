@@ -1,0 +1,9 @@
+rotor,setting,rate_Hz,swing_cents,level_pulse_dB,seconds
+horn (A5),slow,0.67,3.9,26.2,
+horn (A5),fast,6.67,29.4,22.4,
+horn (A5),back_to_slow,0.65,2.4,17.3,
+drum (A2),slow,0.66,4.0,9.7,
+drum (A2),fast,5.59,35.6,9.7,
+drum (A2),back_to_slow,0.73,5.1,9.7,
+horn (A5),spin_up_to_90pct,,,,1.0
+drum (A2),spin_up_to_90pct,,,,3.5
