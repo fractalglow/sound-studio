@@ -22,6 +22,11 @@
 //   phrase with "inst": "piano". "pedal": [[on, off], ...] at the top of the score lifts the dampers.
 // Space (models/room.js): "room": {"listener": "middle"} puts the whole score in the stone hall; any event may say
 //   "place": "stage" | "gallery" | "mouth" | "cave". Without "room" the studio is dry, as before.
+// Nylon guitar (models/nylon.js): {"t": 0, "src": "nylon", "note": "E4", "len": 3, "vel": 0.6, "touch": "both"|"nail"|"flesh",
+//   "pluck_m": 0.12, "string": "G3", "guitar": "g1"}: every note of one "guitar" goes through that guitar's body.
+// Unison: any string or nylon event (or phrase or strum) with "unison": 2 or 3 is played by that many players on as many
+//   guitars, each a little out of time and tune with the others (see expandScore); "players": [{...}, ...] changes one
+//   player's guitar ({"src": "string"} puts a steel guitar beside nylon ones); "part" names the line.
 // Washboard and stomp (models/percussion.js): {"src": "washboard", "act": "scrape"|"tap", "len", "rate"}, {"src": "stomp"}.
 // Piano honky-tonk: "mistune" (cents the unisons are pulled apart), "felt" (> 1, harder hammers).
 // Harmonica (models/harmonica.js): {"t": 0, "src": "harp", "key": "A", "hole": 2, "dir": "draw", "len": 1, "bend": [[t, cents]], "cup": [[t, 0..1]]}, or "note".
@@ -45,6 +50,7 @@ const _HRP = typeof harpInto !== 'undefined' ? { harpInto } : require('./harmoni
 const _PRC = typeof washboardInto !== 'undefined' ? { washboardInto, stompInto } : require('./percussion.js');
 const _FLU = typeof fluteInto !== 'undefined' ? { fluteInto } : require('./flute.js');
 const _ORG = typeof organInto !== 'undefined' ? { organInto, leslieRender } : require('./organ.js');
+const _NYL = typeof nylonInto !== 'undefined' ? { nylonInto, nylonBodyApply } : require('./nylon.js');
 
 function noteToHz(name, cents = 0) {
   const m = /^([A-Ga-g])([#b]?)(-?\d)$/.exec(String(name).trim());
@@ -136,6 +142,41 @@ function expandScore(score, warn) {
     S.forEach((e, j) => one(e, +f.t || 0, +f.gain_db || 0, `section ${f.section} event ${j}`));
   });
   if (dyn) out.forEach(e => { e.gain_db = (+e.gain_db || 0) + dynAt(+e.t || 0); });
+  return unisonExpand(out, warn);
+}
+// Unison (2026-12-09): two or three people playing one line, each on a guitar of their own. Nobody is exactly together:
+// in professional ensembles the spread between players' onsets has a standard deviation in the tens of milliseconds
+// (Rasch 1979: 49 ms in a string trio at about 79 bpm, 32 ms in a wind trio). Each player's offset from the written
+// time moves from note to note and is pulled back toward the others, as in Wing et al. 2014's correction model:
+//   o_j(m) = o_j(m-1) - alpha sum_k (o_j(m-1) - o_k(m-1)) + e_j(m),   alpha 0.15 per pair, e ~ N(0, "unison_ms", default 12 ms)
+// plus a lead or lag of their own (sd 6 ms). Each guitar is tuned a little apart (sd 3 cents, and 1 cent note to note),
+// plays a little harder or softer (sd 8 %) and plucks a little elsewhere (sd 10 %), and stands at its own place across
+// the stereo field (spread 0.5 either side of the part's pan). Those sizes are choices; what they produce is measured
+// (bench/guitars/unison_read.py). A nylon player's guitar has a body of its own.
+function unisonExpand(evs, warn) {
+  const uni = evs.filter(e => (+e.unison || 0) >= 2 && (e.src === 'string' || e.src === 'nylon'));
+  if (!uni.length) return evs;
+  const rest = evs.filter(e => !uni.includes(e)), out = [...rest], parts = {};
+  for (const e of uni) { const k = String(e.part ?? e.guitar ?? e.src); (parts[k] = parts[k] || []).push(e); }
+  for (const [part, es] of Object.entries(parts)) {
+    const n = Math.min(3, Math.max(2, Math.round(+es[0].unison))); if (+es[0].unison > 3) warn(`unison "${part}": at most 3 players; playing 3`);
+    let sd = ((+es[0].unison_seed || 7) * 7919 + part.length * 31) % 2147483646 + 1;
+    const u = () => ((sd = (sd * 16807) % 2147483647) / 2147483647), g = () => Math.sqrt(-2 * Math.log(u() + 1e-12)) * Math.cos(2 * Math.PI * u());
+    const eMs = (es[0].unison_ms ?? 12) / 1000, alpha = 0.15;
+    const bias = [...Array(n)].map(() => 0.006 * g()), tune = [...Array(n)].map(() => 3 * g());
+    const onsets = [...new Set(es.map(e => Math.round(+e.t * 1000)))].sort((a, b) => a - b);
+    const off = {}; let o = [...Array(n)].map(() => eMs * g());
+    for (const t of onsets) { off[t] = o.map((x, j) => x + bias[j]);
+      o = o.map((x, j) => x - alpha * o.reduce((s2, y, k) => s2 + (k === j ? 0 : x - y), 0) + eMs * g()); }
+    for (const e of es) for (let j = 0; j < n; j++) {
+      const pl = Array.isArray(e.players) && e.players[j] ? e.players[j] : {}, src = pl.src ?? e.src;
+      const pan = Math.max(-1, Math.min(1, (+e.pan || 0) + (n === 2 ? (j ? 0.5 : -0.5) : (j - 1) * 0.5)));
+      const ev = { ...e, ...pl, src, t: Math.max(0, +e.t + off[Math.round(+e.t * 1000)][j]), cents: (+e.cents || 0) + tune[j] + g(), vel: (e.vel ?? (src === 'nylon' ? 0.6 : 0.7)) * (1 + 0.08 * g()),
+        pan, seed: (e.seed ?? 31) + 1000 * (j + 1), guitar: `${part}#${j + 1}`, guitar_seed: (+e.unison_seed || 7) * 10 + j + 1, unison: undefined, players: undefined, player: j + 1 };
+      if (src === 'nylon') ev.pluck_m = (e.pluck_m ?? 0.12) * (1 + 0.1 * g()); else ev.pos = (e.pos ?? 0.2) * (1 + 0.1 * g());
+      out.push(ev);
+    }
+  }
   return out;
 }
 
@@ -155,8 +196,8 @@ function renderScore(score, sr = 44100, opts = {}) {
   const roomSpec = opts && 'room' in opts ? opts.room : (score.room || null);   // score.room false: dry, whatever the listener chose
   const stems = {}, stem = p => stems[p] || (stems[p] = { L: new Float32Array(N), R: new Float32Array(N) });
   const placeOf = e => roomSpec ? (e.dry ? 'dry' : e.place && /^(stage|gallery|mouth|cave)$/.test(e.place) ? e.place : _defaultPlace(e)) : 'dry';   // "dry": true keeps a sound out of the space
-  const counts = { string: 0, stone: 0, drop: 0, rain: 0, synth: 0, gurdy: 0, piano: 0, cello: 0, flute: 0, bird: 0, sing: 0, harp: 0, washboard: 0, stomp: 0, organ: 0 };
-  const organBus = {}, leslieTimeline = [];   // the organ's notes all go through one rotating loudspeaker (models/organ.js)
+  const counts = { string: 0, stone: 0, drop: 0, rain: 0, synth: 0, gurdy: 0, piano: 0, cello: 0, flute: 0, bird: 0, sing: 0, harp: 0, washboard: 0, stomp: 0, organ: 0, nylon: 0 };
+  const organBus = {}, leslieTimeline = [], nylonBus = {};   // nylonBus: one per guitar, through its body after the events   // the organ's notes all go through one rotating loudspeaker (models/organ.js)
   const pedal = (Array.isArray(score.pedal) ? score.pedal : []).filter(p => Array.isArray(p) && p[1] > p[0]);
   const pedalUntil = (t0, rel) => { let u = rel; for (const [a, b] of pedal) if (a <= u && u < b) u = b; return u; };   // dampers fall when key and pedal are both up
   events.forEach((e, i) => {
@@ -332,9 +373,18 @@ function renderScore(score, sr = 44100, opts = {}) {
     } else if (e.src === 'stomp') { _PRC.stompInto(L, R, sr, t, { ...e, gain: g, seed: e.seed ?? (53 + i) }); counts.stomp++;
     } else if (e.src === 'organ') {
       const p = placeOf(e), bus = organBus[p] || (organBus[p] = new Float32Array(N)); if (_ORG.organInto(bus, sr, t, { ...e, gain: g, seed: e.seed ?? (61 + i) })) counts.organ++;
+    } else if (e.src === 'nylon') {
+      if (!f0) return warn(`event ${i}: nylon needs "note" or "f0"`);
+      const key = String(e.guitar ?? 'nylon'), place = placeOf(e);
+      const b = nylonBus[key] || (nylonBus[key] = { buf: new Float32Array(N), pan: +e.pan || 0, place, seed: +e.guitar_seed || [...key].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 100003, 7) });
+      _NYL.nylonInto(b.buf, sr, t, { ...e, f0, gain: g }); counts.nylon++;
     } else if (e.src === 'leslie') { leslieTimeline.push({ t, speed: String(e.speed || 'slow') });
-    } else warn(`event ${i}: unknown src "${e.src}" (try string, stone, drop, synth, gurdy, piano, cello, flute, bird, sing, harp, washboard, stomp, organ, leslie, phrase, strum)`);
+    } else warn(`event ${i}: unknown src "${e.src}" (try string, nylon, stone, drop, synth, gurdy, piano, cello, flute, bird, sing, harp, washboard, stomp, organ, leslie, phrase, strum)`);
   });
+  for (const b of Object.values(nylonBus)) {             // each guitar's body, then its place in the stereo field
+    const o = _NYL.nylonBodyApply(b.buf, sr, b.seed), { L, R } = stem(b.place), pan = Math.max(-1, Math.min(1, b.pan));
+    const gl = Math.cos((pan + 1) * Math.PI / 4) * Math.SQRT2, gr = Math.sin((pan + 1) * Math.PI / 4) * Math.SQRT2;
+    for (let k = 0; k < N; k++) { L[k] += o[k] * gl; R[k] += o[k] * gr; } }
   for (const [p, bus] of Object.entries(organBus)) { const o = _ORG.leslieRender(bus, sr, leslieTimeline), { L, R } = stem(p); for (let k = 0; k < N; k++) { L[k] += o.L[k]; R[k] += o.R[k]; } }
   (Array.isArray(score.layers) ? score.layers : []).forEach((l, i) => {
     const { L, R } = stem(placeOf(l));
@@ -353,7 +403,7 @@ function renderScore(score, sr = 44100, opts = {}) {
   let peak = 0; for (let k = 0; k < N2; k++) peak = Math.max(peak, Math.abs(L[k]), Math.abs(R[k]));
   const gain = peak > 0.89 ? 0.89 / peak : 1;
   if (gain < 1) { for (let k = 0; k < N2; k++) { L[k] *= gain; R[k] *= gain; } said.push(`turned down x${gain.toFixed(2)} to avoid clipping (raw peak ${peak.toFixed(2)})`); }
-  said.unshift(`rendered ${total} s: ${counts.string} string plucks, ${counts.stone} stones, ${counts.drop} drops, ${counts.rain} raindrops${counts.synth ? `, ${counts.synth} synth notes` : ''}${counts.gurdy ? `, ${counts.gurdy} hurdy-gurdy performance${counts.gurdy > 1 ? 's' : ''}` : ''}${counts.piano ? `, ${counts.piano} piano notes` : ''}${counts.cello ? `, ${counts.cello} cello line${counts.cello > 1 ? 's' : ''}` : ''}${counts.flute ? `, ${counts.flute} flute line${counts.flute > 1 ? 's' : ''}` : ''}${counts.bird ? `, ${counts.bird} bird song${counts.bird > 1 ? 's' : ''}` : ''}${counts.organ ? `, ${counts.organ} organ keys` : ''}`);
+  said.unshift(`rendered ${total} s: ${counts.string} string plucks, ${counts.stone} stones, ${counts.drop} drops, ${counts.rain} raindrops${counts.synth ? `, ${counts.synth} synth notes` : ''}${counts.gurdy ? `, ${counts.gurdy} hurdy-gurdy performance${counts.gurdy > 1 ? 's' : ''}` : ''}${counts.piano ? `, ${counts.piano} piano notes` : ''}${counts.cello ? `, ${counts.cello} cello line${counts.cello > 1 ? 's' : ''}` : ''}${counts.flute ? `, ${counts.flute} flute line${counts.flute > 1 ? 's' : ''}` : ''}${counts.bird ? `, ${counts.bird} bird song${counts.bird > 1 ? 's' : ''}` : ''}${counts.organ ? `, ${counts.organ} organ keys` : ''}${counts.nylon ? `, ${counts.nylon} nylon-string notes on ${Object.keys(nylonBus).length} guitar${Object.keys(nylonBus).length > 1 ? 's' : ''}` : ''}`);
   return { L, R, sr, said, peak, gain };
 }
 
