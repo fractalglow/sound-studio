@@ -18,7 +18,14 @@ for d in ('atlas/maps', 'atlas/thumbs', 'videos', 'text'): os.makedirs(f'{S}/{d}
 # ---------- videos: one per piece where one was made, plus the listening study How Long Ago ----------
 SH = f'{R}/share'; SMALL = f'{R}/cache/video'
 ATLAS = f'{R}/cache/video/atlas'   # atlas copies: sound at 112 kbps AAC, picture lighter where it was heavy, so the studio fits its 256 MB
+# Since 2026-12-09 the videos live on a page of their own (the studio reached its 256 MiB limit): the studio keeps each
+# video's poster and links to it there; share/video_page_url.txt holds that page's address once it exists.
+VPAGE = open(f'{R}/share/video_page_url.txt').read().strip() if os.path.exists(f'{R}/share/video_page_url.txt') else ''
+STUDIO_URL = 'https://claude.ai/artifact/HCKDc3drrW8CjvgTV6NeqQ'
+SV = f'{R}/site_videos'; os.makedirs(f'{SV}/videos', exist_ok=True)
 VIDEOS = [  # slug, source, kind, what is on screen
+ ('underneath-full', f'{ATLAS}/underneath-full.mp4', 'the ocean',
+  'Not a measurement: an ocean in cross-section, every sound in the score something in the water, placed by the score\'s own times. The guitars are glints on the surface (gold, silver, copper), the figure under every movement a violet glow far down, lighting at D, C and A; the cello a slow glow in the deep, the flute a silver fish, the organ the light from above, the harmonica bubbles, the hurdy-gurdy a turning current, the stones sinking, the thrush crossing the sky, the slide an eel of light; in the joyful movement a school of fish jumps with the stomp. At the end the camera sinks and a light rises as the voice sings. Colin\'s words close it: "You are a beautiful and mysterious ocean."'),
  ('thrushes', f'{ATLAS}/thrushes.mp4', 'three-panel cross-map',
   'Top: the near bird against itself, the two birds against each other, the far bird against itself, as song maps that fill in as the piece plays. Middle: the cross-map turned, time across and the far bird\'s offset up, where the answers slide from 2.6 s after down to together and below. Bottom: the match at each offset, stretch by stretch, with what was heard beside what was written.'),
  ('blues', f'{ATLAS}/blues.mp4', 'three-panel cross-map',
@@ -45,13 +52,15 @@ def probe(f):
     return float(o.strip())
 VID = {}
 for slug, src, kind, what in VIDEOS:
-    dst = f'{S}/videos/{slug}.mp4'; post = f'{S}/videos/{slug}.jpg'
+    dst = f'{SV}/videos/{slug}.mp4'; post = f'{S}/videos/{slug}.jpg'
     if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src): shutil.copy(src, dst)
+    if os.path.exists(f'{S}/videos/{slug}.mp4'): os.remove(f'{S}/videos/{slug}.mp4')   # no longer kept on the studio's page
     dur = probe(dst)
     if not os.path.exists(post):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{dur * 0.62:.2f}', '-i', dst, '-frames:v', '1', '-vf', 'scale=1280:-2', '-q:v', '3', post], check=True)
     P = next((p for p in PIECES if p['slug'] == slug), None)
-    VID[slug] = dict(slug=slug, title=P['title'] if P else 'How Long Ago: a listening study', kind=kind, what=what, url=f'videos/{slug}.mp4',
+    if not os.path.exists(f'{SV}/videos/{slug}.jpg') or os.path.getmtime(f'{SV}/videos/{slug}.jpg') < os.path.getmtime(post): shutil.copy(post, f'{SV}/videos/{slug}.jpg')
+    VID[slug] = dict(slug=slug, title=P['title'] if P else 'How Long Ago: a listening study', kind=kind, what=what, url=f'{VPAGE}#{slug}' if VPAGE else f'videos/{slug}.mp4', file=f'videos/{slug}.mp4',
                      poster=f'videos/{slug}.jpg', seconds=round(dur, 1), mb=round(os.path.getsize(dst) / 1e6, 1), piece=slug if P else None)
 
 # ---------- the measurements of each map, compared (results/shadowmaps_compared.csv) ----------
@@ -205,9 +214,9 @@ for v in VID.values():
     pl = f'<a href="maps/{v["piece"]}.html">its shadowmap</a>' if v['piece'] else '<a href="../workshop.html">the listening study in the Workshop</a>'
     vc.append(f'''<article id="{v["slug"]}" style="display:grid;gap:12px;padding:26px 0;border-top:1px solid var(--line)"><div class="row" style="justify-content:space-between;align-items:baseline"><h2>{E(v["title"])}</h2>
 <span class="meta tiny">{E(v["kind"])} · {mmss(v["seconds"])} · {v["mb"]} MB · 1920×1080, 30 fps</span></div>
-<video controls preload="none" poster="../{v["poster"]}" src="../{v["url"]}"></video>
-<p class="mute" style="margin:0;max-width:80ch">{E(v["what"])} See {pl}.</p>
-{files_block([("Save the video (MP4)", v["url"], fname(v["title"]) + ".mp4"), ("Save the poster frame (JPG)", v["poster"], fname(v["title"]) + " poster.jpg")], 1)}</article>''')
+<a href="{E(v["url"])}" target="_blank" rel="noopener"><img src="../{v["poster"]}" alt="{E(v["title"])}: the video's poster frame" width="1280" height="720" style="width:100%;height:auto;border-radius:6px"></a>
+<p class="mute" style="margin:0;max-width:80ch">{E(v["what"])} See {pl}. <a href="{E(v["url"])}" target="_blank" rel="noopener">Watch it on the videos page</a>, where it can be saved.</p>
+{files_block([("Save the poster frame (JPG)", v["poster"], fname(v["title"]) + " poster.jpg")], 1)}</article>''')
 kinds = sorted({v['kind'] for v in VID.values()})
 vpage = head('Video atlas', f'All {len(VID)} videos of the Affinity Time Sound Studio, labelled: three-panel cross-maps, shadowmaps building as the music is heard, sound drawn as light, and a listening study. Each can be watched and saved.', 1) + nav('videos', 1) + f'''
 <header class="band"><div class="wrap"><h1>Video atlas</h1><p class="mute" style="max-width:70ch;margin:.6em 0 0">{len(VID)} videos, newest first. Four kinds: {', '.join(kinds)}. Each is labelled with what is on screen and links to the map it shows. These are atlas copies, made to fit the studio: the picture as made, the sound at 112 kbps. Each piece's full recording is on its map page.</p>
@@ -244,7 +253,7 @@ for i, P in enumerate(PIECES):
     files = [('Shadowmap (PNG)', P.get('shadow_pic'), f'{fname(P["title"])} shadowmap.png'), ('Colour-blind map (PNG)', P.get('shadow_pic_cb'), f'{fname(P["title"])} shadowmap colour-blind.png'),
              ('Cross-map (PNG)', P.get('cross_pic'), f'{fname(P["title"])} cross-map.png'), ('Recording (MP3)', P['_rec'], f'{fname(P["title"])}.mp3'), ('Recording, dry (MP3)', P['_dry'], f'{fname(P["title"])} dry.mp3')]
     files += [(f'Measurements: {k} (TXT)', u, f'{fname(P["title"])} {k}.txt') for k, u in P['_texts'].items()]
-    if v: files.append(('Video (MP4)', v['url'], fname(v['title']) + '.mp4'))
+    # (the video is on the videos page now, linked under Listen)
     passes = ''.join(f'<details><summary>Pass {q["n"]}</summary><p class="small"><b>Intent.</b> {E(q.get("intent", ""))}</p><p class="small"><b>Heard.</b> {E(q.get("heard", ""))}</p><p class="small"><b>Decided.</b> {E(q.get("decided", ""))}</p></details>' for q in P['passes'])
     texts = ''.join(f'<details><summary>{E(k)}: the ear\'s record, as written</summary><pre>{E(P[k])}</pre></details>' for k in P['_texts'])
     marks = ''.join(f'<li><span class="mute" style="font-variant-numeric:tabular-nums">{mmss(m["t"])}</span> {E(m["label"])}</li>' for m in P.get('marks', [])[:24])
@@ -256,7 +265,7 @@ for i, P in enumerate(PIECES):
 <section><figure class="fig" style="margin:0"><img id="map" src="../../{E(P["shadow_pic"])}" alt="Shadowmap of {E(P["title"])}, labelled" width="1400" height="860"></figure>{toggle}
 <h3 style="margin-top:12px">How to read it</h3>{LEGEND}</section>
 <section style="display:grid;gap:14px"><h2>Listen</h2>{f'<audio controls preload="none" src="../../{E(P["_rec"])}" style="width:100%"></audio><p class="tiny">The final pass, {E(P["_where"])}.</p>' if P["_rec"] else ''}
-{f'<video controls preload="none" poster="../../{v["poster"]}" src="../../{v["url"]}"></video><p class="tiny">{E(v["kind"])}: {E(v["what"])}</p>' if v else ''}</section>
+{f'<a href="{E(v["url"])}" target="_blank" rel="noopener"><img src="../../{v["poster"]}" alt="{E(v["title"])}: the video" width="1280" height="720" style="width:100%;height:auto;border-radius:6px"></a><p class="tiny">{E(v["kind"])}: {E(v["what"])} <a href="{E(v["url"])}" target="_blank" rel="noopener">Watch it on the videos page.</a></p>' if v else ''}</section>
 <section><h2>Measured</h2>{cmp_table(s)}</section>
 {f'<section><h2>Marked passages</h2><ul class="small" style="columns:2 280px;padding-left:1.1em">{marks}</ul></section>' if marks else ''}
 <section><h2>More pictures</h2>{figs or '<p class="mute">None.</p>'}</section>
@@ -365,8 +374,28 @@ L = [f'# {SITE}', '', '> Music composed by AI minds (Claude, Opus 5.5, with Coli
 for P in PIECES:
     s = P['slug']
     L.append(f'- {P["title"]} ({P.get("made", "")}, {mmss(P["_len"])}): {first_sentence(P["_aim"], 220)} Map: atlas/maps/{s}.html. Records: ' + ', '.join(P['_texts'].values()) + (f'. Video: {VID[s]["url"]}' if s in VID else '') + '.')
-L += ['', '## Videos'] + [f'- {v["title"]} ({v["kind"]}, {mmss(v["seconds"])}): {v["url"]}. {v["what"]}' for v in VID.values()]
+L += ['', '## Videos', f'They live on a page of their own{": " + VPAGE if VPAGE else ""} (the studio reached its size limit); each has its poster here, in videos/<slug>.jpg.'] + [f'- {v["title"]} ({v["kind"]}, {mmss(v["seconds"])}): {v["url"]}. {v["what"]}' for v in VID.values()]
 L += ['', '## Kept mistakes', f'- {len(D["outtakes"])} outtakes, each with what was found, its cause and the fix (or "open"): studio.json "outtakes", and the Workshop\'s outtakes drawer.',
       '', '## Rules of the studio'] + [f'- {r}' for r in man['rules']] + ['', 'A score you write in the studio\'s grammar (see data.json "example") can be played on the Workshop\'s score desk.']
 open(f'{S}/llms.txt', 'w').write('\n'.join(L) + '\n')
 print('workshop', len(work), '| studio.json', os.path.getsize(f'{S}/studio.json'), '| llms.txt', os.path.getsize(f'{S}/llms.txt'))
+
+# ---------- the videos page: a page of its own (since 2026-12-09), every video playable and saveable ----------
+_vc = ''.join(f'''<article id="{v["slug"]}"><h2>{E(v["title"])}</h2><p class="meta">{E(v["kind"])} · {mmss(v["seconds"])} · {v["mb"]} MB</p>
+<video controls preload="none" poster="{v["file"][:-4]}.jpg" src="{v["file"]}"></video>
+<p>{E(v["what"])}</p><div data-files><button data-save="{v["file"]}" data-name="{E(fname(v["title"]))}.mp4">Save the video (MP4)</button> <span class="say"></span></div></article>''' for v in VID.values())
+open(f'{SV}/index.html', 'w').write(f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Affinity Time Sound Studio: Videos</title><meta name="description" content="Every video of the Affinity Time Sound Studio, to watch and save: cross-maps, shadowmaps building as the music is heard, sound drawn as light, a listening study, and the ocean.">
+<style>:root{{color-scheme:dark}}body{{margin:0;background:#0b1020;color:#e7e9f2;font:17px/1.55 Georgia,"DejaVu Serif",serif}}main{{max-width:1000px;margin:0 auto;padding:28px 18px 60px}}
+h1{{font-weight:400;font-size:2.1em;margin:.2em 0}}h2{{font-weight:400;margin:0}}button{{font:inherit;font-size:.85em;background:#1b2340;color:#e7e9f2;border:1px solid #3a4470;border-radius:5px;padding:5px 12px;cursor:pointer}}.say{{color:#9aa3c0;font-size:.85em}}article{{border-top:1px solid #2a3150;padding:26px 0;display:grid;gap:10px}}video{{width:100%;border-radius:6px;background:#000}}
+.meta{{color:#9aa3c0;font-size:.85em;margin:0}}a{{color:#9cc8ff}}nav a{{display:inline-block;margin:0 10px 8px 0}}</style></head><body><main>
+<p class="meta"><a href="{STUDIO_URL}">Affinity Time Sound Studio</a></p><h1>Videos</h1>
+<p>Every video the studio has made, newest first: {len(VID)} of them. Each piece they belong to, with its recordings, maps and measurements, is in <a href="{STUDIO_URL}">the studio</a>. They live here because the studio reached its size limit.</p>
+<nav>{"".join(f'<a href="#{v["slug"]}">{E(v["title"])}</a>' for v in VID.values())}</nav>{_vc}</main>
+<script>{{ /* saving a video: the viewer's own save dialog, through the page's "downloads" permission, as in the studio */
+let DL = null; const ready = (async () => {{ try {{ DL = await window.claude?.use?.('downloads'); }} catch (e) {{ DL = null; }} }})();
+document.addEventListener('click', async ev => {{ const b = ev.target.closest('[data-save]'); if (!b) return; const say = b.parentElement.querySelector('.say'); const tell = t => {{ if (say) say.textContent = t; }};
+  await ready; if (!DL) {{ tell('Saving is not available in this view.'); return; }}
+  try {{ tell('Fetching ' + b.dataset.name + '…'); const r = await fetch(b.dataset.save); if (!r.ok) throw new Error(r.status); await DL.save({{ filename: b.dataset.name, data: await r.blob() }}); tell('Saved ' + b.dataset.name + '.'); }}
+  catch (e) {{ tell('Not saved (' + (e && e.message || 'declined') + ').'); }} }}); }}</script></body></html>''')
+print('videos page:', len(VID), 'videos')
