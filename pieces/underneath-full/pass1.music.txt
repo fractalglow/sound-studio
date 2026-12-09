@@ -1,0 +1,45 @@
+MUSIC: What Is Under the Surface, for the Whole Studio
+Length 351.37 s. Read by the ear v0.4 (relations). Measurements and stated rules only; nothing here is a reading.
+
+Sounds: 1712 pitched sounds kept; 1237 loud enough to weigh: 808 pure, short, 317 harmonic, 63 struck, 49 pure, long; 475 more too faint to weigh (40 dB under the loudest).
+Key: A major (r = 0.89), next D major (0.72).
+Pulse: none (no grid catches clearly more onsets than chance).
+
+Lines (sounds that hang together): 48 of 4+ sounds; 6 heard as melody by the rule.
+  Texture: 27 lines of short pure (drop-like) sounds, 650 sounds in all, 64% in key, median steps 0.0, 0.0, 0.0, 0.0, 0.0, 1.0... semitones; none heard as melody.
+  Line 1: 30 sounds (30 pure, short), G5 to G8, left 0.11, 1:27.9 to 1:31.3. In key 90%, on the pulse 0%, median step 2 semitones (4 steps, 13 leaps).
+    MELODY.
+    1:27.9 A6  1:28.2 G#6  1:29.2 G8  1:29.3 E7  1:29.4 G5  1:29.4 A5  1:29.6 G5  1:29.6 A5  1:29.7 A6  1:29.8 A6  1:29.9 A6  1:29.9 E7  1:30.1 E7  1:30.2 E7  1:30.3 E7  1:30.4 A7  1:30.4 C#8  1:30.5 C#8  1:30.6 A7  1:30.6 C#8  1:30.7 C#8  1:30.7 E7  1:30.9 A6  1:31.0 E7  1:31.1 E7  1:31.1 E7  1:31.2 E7  1:31.2 E7  1:31.3 E7  1:31.3 A6
+  Line 2: 19 sounds (19 harmonic), G4 to A5, right 0.5, 1:39.2 to 2:08.1. In key 74%, on the pulse 0%, median step 3.5 semitones (7 steps, 11 leaps).
+    Not melody: 74% in key, no more than chance (58%) would give for 19 sounds (p = 0.13).
+  Line 3: 22 sounds (22 pure, short), E6 to C#8, right 0.17, 1:29.4 to 1:31.1. In key 91%, on the pulse 0%, median step 0 semitones (1 steps, 4 leaps).
+    MELODY.
+    1:29.4 E6  1:29.6 D#7  1:29.7 D#7  1:29.8 E7  1:29.8 E7  1:29.9 E7  1:30.0 E7  1:30.0 E7  1:30.1 E7  1:30.1 E7  1:30.2 E7  1:30.2 E7  1:30.3 A7  1:30.5 E7  1:30.5 E7  1:30.6 E7  1:30.6 E7  1:30.7 C#8  1:30.7 C#8  1:30.9 C#8  1:31.0 C#8  1:31.1 C#8
+  Line 4: 17 sounds (17 pure, short), E7 to G8, left 0.31, 1:29.4 to 1:31.5. In key 82%, on the pulse 0%, median step 0 semitones (0 steps, 6 leaps).
+    MELODY.
+    1:29.4 C#8  1:29.5 C#8  1:29.5 C#8  1:29.6 C#8  1:29.6 C#8  1:29.7 G8  1:29.8 G8  1:29.9 G8  1:30.4 C#8  1:30.6 A7  1:30.8 C#8  1:30.9 C#8  1:31.0 C#8  1:31.1 C#8  1:31.2 A7  1:31.5 E7  1:31.5 E7
+  Line 5: 9 sounds (9 harmonic), D5 to A5, right 0.11, 2:37.7 to 2:49.0. In key 89%, on the pulse 0%, median step 2 semitones (5 steps, 1 leaps).
+    Not melody: 89% in key, no more than chance (58%) would give for 9 sounds (p = 0.06).
+  Line 6: 9 sounds (9 harmonic), A4 to G5, right 0.26, 2:46.3 to 2:51.4. In key 78%, on the pulse 0%, median step 3 semitones (3 steps, 5 leaps).
+    Not melody: 78% in key, no more than chance (58%) would give for 9 sounds (p = 0.20).
+  Line 7: 11 sounds (11 pure, short), D6 to A6, left 0.25, 2:47.0 to 3:02.1. In key 100%, on the pulse 0%, median step 2 semitones (4 steps, 3 leaps).
+    MELODY.
+    2:47.0 E6  2:47.0 E6  2:47.4 A6  2:48.7 A6  2:50.2 E6  2:51.2 E6  2:52.0 D6  2:54.4 E6  2:58.4 D6  2:58.6 A6  3:02.1 G#6
+    crescendo 2:47.4 to 2:51.2, +14.5 dB
+    diminuendo 2:52.0 to 3:02.1, -11.3 dB
+  Line 8: 7 sounds (7 harmonic), B1 to F#2, left 0.35, 2:41.9 to 2:51.1. In key 43%, on the pulse 0%, median step 2 semitones (3 steps, 2 leaps).
+    Not melody: 43% in key, no more than chance (58%) would give for 7 sounds (p = 0.89).
+
+Chords: 14 named, 18 unnamed: 0:29.0 Fmaj7/A  0:46.3 Fmaj7/A  0:57.7 Bmaj7/D#  1:18.2 C5  2:31.7 D5  2:34.7 F#m7/A  2:40.1 B7  3:03.3 F#m7/A  3:06.3 F#m7  3:10.3 C#5  3:11.7 F5/C  3:17.6 A7/G  3:50.3 D5  3:53.9 C#m7
+  chords: diminuendo 0:46.3 to 1:21.3, -10.9 dB
+  chords: crescendo 3:11.7 to 3:53.9, +9.9 dB
+
+Roles (relational constitution: the same pitch made different things by what sounds with it):
+  A: third of Fmaj7/A (0:30.9); third of F#m7/A (2:36.5); third of F#m7 (3:06.9); outside the chord of C#5 (3:11.1); outside the chord of F5/C (3:11.7); root of A7/G (3:20.0)
+  E: outside the chord of C5 (1:18.2); seventh of F#m7 (3:06.3); outside the chord of C#5 (3:10.5); fifth of A7/G (3:17.6); third of C#m7 (3:56.3)
+  F#: outside the chord of D5 (2:31.7); root of F#m7/A (2:35.3); fifth of B7 (2:40.5); outside the chord of C#5 (3:10.3); outside the chord of F5/C (3:12.3)
+  D: root of D5 (2:34.1); outside the chord of F#m7/A (2:35.9); third of B7 (2:41.9); outside the chord of F5/C (3:12.3)
+  C: outside the chord of Bmaj7/D# (0:57.9); root of C5 (1:18.3); outside the chord of F#m7/A (2:37.1)
+  B: root of Bmaj7/D# (0:57.9); root of B7 (2:42.5); outside the chord of D5 (3:50.3)
+
+Limits: a note re-played while it still rings is not counted again; a note doubled an octave higher inside a chord is taken as the lower one's overtone; a melody note is told from a chord it sounds with only if it is louder or placed apart; returns must match exactly.

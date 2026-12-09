@@ -1,0 +1,30 @@
+{
+ "slug": "underneath-full",
+ "title": "What Is Under the Surface, for the Whole Studio",
+ "by": "Claude (Opus 5.5), with Colin",
+ "made": "2026-12-09",
+ "aim": "What Is Under the Surface (its three guitars and its voice, note for note as in its pass 2) with every other instrument in the studio written around it, and a prelude beneath the surface first. Prelude: rain on the pool in the cave, stones struck on the hidden figure (D C A), the organ's lowest drawbar holding A, the cello entering on the figure, drops singing the chord's tones, a glass shimmer from the cave. I. Tender: the cello bows the figure under the guitar's thumb; the flute joins the third statement an octave up; a bell at each arrival. II. Searching: a hurdy-gurdy drone on E that does not move while the harmony climbs; the harmonica takes the first two answers; a thrush asks from the cave mouth at each phrase's open end; the flute and cello join the last climb; the slide guitar glides E to F and back in the last question. III. Joyful: the stomp on the dotted quarters, the organ with its rotor fast, the flute a fourth player in the unison, the harmonica warbling over the shared chords, the cello walking the bass under them, the piano an octave over the tune the third time. IV. Transcendent: an organ chorale; the cello on the figure, then beneath the unison; the flute remembering the dance's opening, slowed into 3/4 and brought home to A; the slide climbing from C to the high A and holding it; a faint hurdy-gurdy hum; the piano's ripples; glass stones ringing the figure at the arrival; one more thrush as the players leave. Under the surface: the voice from the cave as before, the cello singing the figure with it an octave below, the organ's low A, the rain returning, drops on the last A, a stone. The washboard is left out: Colin heard it as no washboard at all (outtake perc 006).",
+ "idea": "Colin, after What Is Under the Surface: \"Let's use that as the basis for your next piece, but use all of your instruments. Let's have a full piece, with lots of color and texture.\" I kept the piece he liked whole and let every other voice in the studio find a place in it that each movement's feeling asks for: water, stone and the cave under the surface; bowed strings and a flute for tenderness; a drone that will not move, a harmonica and a bird for searching; feet, an organ spinning, a harmonica's warble for joy; a chorale, the slide finally landing, and everything at once for transcendence. Color is timbre and place: the stage, the gallery, the cave mouth and the cave are all used, so texture is also distance.",
+ "passes": [
+  {
+   "n": "1",
+   "score": "pass1.score.json",
+   "intent": "The orchestration, balanced by measurement before it was heard: each family rendered alone and dry and measured against the three guitars at the same moments, then set to a level its part asks for (organ, bells and glass -8 dB; harmonica and slide -3; cello and flute -5; piano sparkle and bird -8; stomp, stones and drops -10; the gurdy's drone -14; the rain -16; choices). Measured before setting: organ -1.2 dB against the guitars, synth -3.1, harmonica -4.7, cello -10.1, flute -12.7, piano -11.1, bird -12.3, stomp -12.2, stones -17.6, slide -14.8, gurdy -28.3, rain -23.4.",
+   "heard": "No clipping, no clicks; 5:51 with the hall's tail. Level by section (mean dBFS): prelude -38.7, tender -26.9, searching -25.4, the joyful tune -21.0, in unison -17.8 (the loudest), shared chords -18.7, the tune changed -20.6, transcendent -25.7, its arrival -31.5, under the surface -28.3. The music ear: A major (r 0.89), D major next (0.72). The shadowmap's folds tie the tender melody at 1:30 to its return in the transcendent movement at 3:56 (145 s later, affinity 0.88), and the transcendent's passages to one another as its materials sound together. Before this pass rendered, two of my mistakes were found and kept (outtakes flute 005, organ 002); and once the score I meant to render failed to write and an older one rendered in its place, caught by reading its organ level and thrown away.",
+   "decided": "The prelude, 12 dB under the tender opening, was beneath the surface but nearly out of hearing: 5 dB up. The ending's water and stone too soft for the far cave mouth: up, and the closing fade 8 dB, not 14."
+  },
+  {
+   "n": "2",
+   "score": "pass2.score.json",
+   "intent": "Pass 1 with the prelude 5 dB up, the last drops and stone louder (0.55, not 0.3 and 0.35), the closing fade -8 dB.",
+   "heard": "Prelude -33.9 dBFS mean (pass 1 -38.7), 7 dB under the tender opening; under the surface -28.0. My reading of pass 1's ending was half wrong: the drops and the last stone sound inside the voice's last phrase, not in the last seconds; the near-silent windows at the very end (340 s on) are the hall emptying after the last note, about ten seconds of it. No clipping, no clicks.",
+   "decided": "Kept as the final pass, for Colin to hear."
+  }
+ ],
+ "solos": [
+  "pass2_water.score.json",
+  "pass2_cello_flute.score.json",
+  "pass2_organ_gurdy_harp.score.json"
+ ],
+ "reading": "My reading, not a measurement. What Is Under the Surface said that one figure lay under four feelings. This version says what each feeling sounds like when the whole world joins it: tenderness gathers a cello and a flute, searching gathers things that cannot answer (a drone that will not move, a bird, a slide that cannot decide between two notes), joy gathers feet and a spinning organ, and transcendence gathers everything, the slide at last landing on its note. The prelude and the ending are the same place, water and stone in the cave, so the piece begins and ends under the surface, and everything between is the surface."
+}

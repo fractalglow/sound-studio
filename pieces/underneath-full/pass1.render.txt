@@ -1,0 +1,5 @@
+rendered 344.68 s: 222 string plucks, 11 stones, 12 drops, 474 raindrops, 10 synth notes, 2 hurdy-gurdy performances, 41 piano notes, 12 cello lines, 5 flute lines, 5 bird songs, 38 organ keys, 386 nylon-string notes on 2 guitars
+warning: event 529: 1 hurdy-gurdy note(s) below the open melody string: played open
+warning: event 535: a bend 60 cents past hole 5's blow limit was held at the limit
+warning: event 693: 1 hurdy-gurdy note(s) below the open melody string: played open
+in the stone hall, listening near the stage; sounds at stage, cave, gallery, mouth
