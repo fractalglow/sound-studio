@@ -1,4 +1,4 @@
-# Organ v0.1 readings from organ.wav / organ.json (tests/organ/make.js): each pitch class's frequency against the gears and
+# Organ v0.1 readings from organ.wav / organ.json (bench/organ/make.js): each pitch class's frequency against the gears and
 # against equal temperament, the drawbar taper, the key click, and what the rotating loudspeaker does to a held high A (the
 # horn) and low A (the drum): the Doppler swing in cents, how often it swings, how deep the level pulses, and how long each
 # rotor takes to come up to speed and back down.

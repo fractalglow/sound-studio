@@ -2,7 +2,7 @@
 // Not recordings, and not copies of one: song types written from measurements of a real bird, XC1036596 (a hermit
 // thrush recorded in June 2025, 20 songs), and from Doolittle, Gingras, Endres and Fitch (2014), who found that most
 // hermit thrush songs take their pitches from one harmonic series.
-// What the recording showed (tests/thrush_reference.json): songs of 1 to 2.5 s, about 2 s apart; each opens with a
+// What the recording showed (bench/thrush_reference.json): songs of 1 to 2.5 s, about 2 s apart; each opens with a
 // held whistle of 0.05 to 0.55 s, at 2.3 to 6.7 kHz, often falling (up to about 400 cents); then a quick flourish of
 // notes, median 27 ms (16 to 100), mostly a little below the whistle (median ratio about 0.8), at times above; nearly
 // pure tones; for a part of each song, a second voice at the same time on the other side, often a rising glide.

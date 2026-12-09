@@ -1,4 +1,4 @@
-# lyrics.txt -> lyrics.json: each syllable's text and phonemes, from CMUdict (the copy PocketSphinx ships, in tests/singer/).
+# lyrics.txt -> lyrics.json: each syllable's text and phonemes, from CMUdict (the copy PocketSphinx ships, in bench/singer/).
 # Syllables are split where the lyric's hyphens and spaces say; the phonemes are divided by the maximal onset rule
 # (each consonant cluster goes to the next syllable as far as English allows it to begin one).
 # Entries already in lyrics.json are kept as they are (some were set by hand); new ones are added. Run with --check to
@@ -6,7 +6,7 @@
 import json, re, sys, os
 H = os.path.dirname(os.path.abspath(__file__))
 D = {}
-for ln in open(os.path.join(H, '../../tests/singer/cmudict-en-us.dict')):
+for ln in open(os.path.join(H, '../../bench/singer/cmudict-en-us.dict')):
     w, *ph = ln.split()
     if w not in D: D[w] = [p.lower() for p in ph]
 V = set('aa ae ah ao aw ay eh er ey ih iy ow oy uh uw'.split())

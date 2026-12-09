@@ -1,4 +1,4 @@
-# Slide2 readings from slide2.wav / slide2.json (tests/slide/make2.js).
+# Slide2 readings from slide2.wav / slide2.json (bench/slide/make2.js).
 #   glide: the pitch path (Praat), and how far it is from a straight line in cents and from a minimum-jerk path of the
 #     slide's place on the neck, the two shapes slide v0.1 and slide2 are meant to make.
 #   sustain: T60 of the fundamental (its level in a narrow band, a line fitted from -3 to -33 dB).

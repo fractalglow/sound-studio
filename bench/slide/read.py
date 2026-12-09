@@ -1,4 +1,4 @@
-# Slide guitar readings from slide.wav / slide.json (tests/slide/make.js): the pitch path against the one asked (Praat's
+# Slide guitar readings from slide.wav / slide.json (bench/slide/make.js): the pitch path against the one asked (Praat's
 # pitch tracker, cents from the plucked note), how fast the fundamental dies fretted and under the slide (its level in a
 # narrow band around it, a line fitted from -3 to -33 dB, as T60), the vibrato's rate and depth, and the rasp of the
 # windings (energy above 2 kHz while the slide moves, against while it holds).

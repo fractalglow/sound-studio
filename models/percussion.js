@@ -89,7 +89,7 @@ function stomp1Into(L, R, sr, t, o) {
 //               impacts the steel rubbing steel, a friction force that wavers (noise, 0.08 of the impact force's mean, band
 //               to 6 kHz: choices). A tap is one impact from above at 0.32 m/s x vel (set so a tap stands 6 dB over a scrape,
 //               as in v0.1, keeping the blues' balance: a choice, measured).
-// Calibrated against: the mode formula itself (the board's lowest modes are listed by tests/perc/washboard.js), the
+// Calibrated against: the mode formula itself (the board's lowest modes are listed by bench/perc/washboard.js), the
 // Hertz contact time, the rib rate, and the level against the piano C3 (set to v0.1's, so a pass's balance holds).
 // Not measured against a real washboard: no recording or measurement of one was found.
 const _WB = (() => {
@@ -163,7 +163,7 @@ function washboard2Into(L, R, sr, t, o) {
     let y1 = 0, y2 = 0;
     for (let i = 0; i < nn; i++) { const y = c1 * y1 + c2 * y2 + g * F[i]; out[i] += th.rad * (y - y1) * sr; y2 = y1; y1 = y; }
   }
-  const G = 2.75 * gain;                                                // the level against the piano (tests/perc/washboard.js)
+  const G = 2.75 * gain;                                                // the level against the piano (bench/perc/washboard.js)
   for (let i = 0; i < n; i++) { const yy = out[i] * G; L[s0 + i] += yy * gl; R[s0 + i] += yy * gr; }
   return impacts;
 }
@@ -181,7 +181,7 @@ function washboard2Into(L, R, sr, t, o) {
 //   the bay     and the boards between the two joists under the heel, as a plate of their own (below).
 //   radiation   as the washboard's: each mode by its radiation efficiency. Where the player stands is a choice (0.4, 0.45
 //               of the floor's length and width); the floor is heard from the room, so its modes are summed as they come.
-// Calibrated: the floor's lowest modes (tests/perc/stomp.js), the two contact times, and the level against the piano C3,
+// Calibrated: the floor's lowest modes (bench/perc/stomp.js), the two contact times, and the level against the piano C3,
 // set to v0.1's so the blues keeps its balance. Not measured against a recorded stamp on a real stage.
 const _FL = (() => {
   const a = 3.0, b = 4.0, h = 0.022, El = 10e9, Et = 0.5e9, rho = 500, jI = 0.038 * 0.184 ** 3 / 12, sp = 0.4;
@@ -227,7 +227,7 @@ function stomp2Into(L, R, sr, t, o) {
     let y1 = 0, y2 = 0;
     for (let i = 0; i < nn; i++) { const y = c1 * y1 + c2 * y2 + g * F[i]; out[i] += md.rad * (y - y1) * sr; y2 = y1; y1 = y; }
   }
-  const G = 3.8 * gain;                                                    // the level against the piano (tests/perc/stomp.js)
+  const G = 3.8 * gain;                                                    // the level against the piano (bench/perc/stomp.js)
   for (let i = 0; i < n; i++) { const yy = out[i] * G; L[s0 + i] += yy * gl; R[s0 + i] += yy * gr; }
   return 1;
 }

@@ -1,5 +1,5 @@
 """calibrate_cello_flute.py: the cello and the wooden flute, tested by the ear against answers known in advance.
-usage: python3 ear/calibrate_cello_flute.py   (writes tests/cello/, tests/flute/ and their calibration.json)
+usage: python3 ear/calibrate_cello_flute.py   (writes bench/cello/, bench/flute/ and their calibration.json)
 Each test says what a real instrument does and how far the model may stray; failures are kept as outtakes."""
 import json, math, os, subprocess, sys
 import numpy as np
@@ -17,7 +17,7 @@ def check(inst, test, got, want, tol, unit, note='', at_most=False, at_least=Fal
     rows.setdefault(inst, []).append({'test': test, 'want': w, 'got': None if got is None else round(float(got), 2), 'unit': unit, 'ok': bool(ok), 'note': note})
     print(f"{'PASS' if ok else 'FAIL'}  {inst}: {test}: got {None if got is None else round(float(got), 2)} {unit}, want {w}")
 def render(inst, name, events, length):
-    T = f'{R}/tests/{inst}'; os.makedirs(T, exist_ok=True)
+    T = f'{R}/bench/{inst}'; os.makedirs(T, exist_ok=True)
     json.dump({'title': name, 'length': length, 'events': events, 'gain_db': 0}, open(f'{T}/{name}.score.json', 'w'))
     subprocess.run(['node', f'{R}/models/render_score.js', f'{T}/{name}.score.json', f'{T}/{name}.wav'], check=True, capture_output=True)
     sr, x = ear.load(f'{T}/{name}.wav'); return x, sr
@@ -126,5 +126,5 @@ fr, mg = spec(x, sr, 1.0, 1.2)
 sounding = lvl(x, sr, 1.0, 2.2) > -50          # first version compared two silences and passed (outtake flute 004)
 check(F, 'overblowing: D4 fingering blown very hard sounds the octave (harmonic 2 above 1)', band_db(fr, mg, 2 * hz('D4')) - band_db(fr, mg, hz('D4')) if sounding else None, 0, 0, 'dB', 'the jet crosses fast enough to lock to the bore\'s second resonance' + ('' if sounding else '; got silence: blown this hard, the model chokes'), at_least=True)
 
-json.dump({k: v for k, v in rows.items()}, open(f'{R}/tests/cello_flute_calibration.json', 'w'), indent=1)
+json.dump({k: v for k, v in rows.items()}, open(f'{R}/bench/cello_flute_calibration.json', 'w'), indent=1)
 for k, v in rows.items(): print(k, sum(r['ok'] for r in v), '/', len(v))

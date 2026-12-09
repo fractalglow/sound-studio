@@ -1,4 +1,4 @@
-# Washboard v0.2 readings from washboard.wav / washboard.json (tests/perc/washboard.js): each part's peak against the piano
+# Washboard v0.2 readings from washboard.wav / washboard.json (bench/perc/washboard.js): each part's peak against the piano
 # C3, its spectral centroid, the rib rate a scrape actually makes (impacts found as peaks of a 1 ms envelope), and how long a
 # tap rings in octave bands (Schroeder's backward integral, -5 to -25 dB, x3; a band's first few ms
 # fall faster as its modes lose step, so a plain envelope read them 3 to 6 times short) against the prediction 2.2 / (eta f).

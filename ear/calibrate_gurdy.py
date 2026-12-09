@@ -1,11 +1,11 @@
 """calibrate_gurdy.py: the hurdy-gurdy model tested by the ear against answers known in advance.
-usage: python3 ear/calibrate_gurdy.py   (writes tests/gurdy/*.wav and tests/gurdy/calibration.json)"""
+usage: python3 ear/calibrate_gurdy.py   (writes bench/gurdy/*.wav and bench/gurdy/calibration.json)"""
 import json, math, os, subprocess, sys
 import numpy as np
 from scipy.signal import butter, sosfiltfilt
 sys.path.insert(0, os.path.dirname(__file__))
 import ear
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); T = f'{R}/tests/gurdy'
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); T = f'{R}/bench/gurdy'
 os.makedirs(T, exist_ok=True)
 def render(name, ev, length):
     json.dump({'title': name, 'length': length, 'events': [{'t': 0.05, 'src': 'gurdy', **ev}], 'gain_db': 0}, open(f'{T}/{name}.score.json', 'w'))

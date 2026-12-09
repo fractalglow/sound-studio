@@ -1,11 +1,11 @@
 """calibrate_synth.py: the synthesizer tested by the ear against answers known in advance.
 Each test renders a score with models/synth.js, measures it, and compares with what the parameters promise.
-usage: python3 ear/calibrate_synth.py   (writes tests/synth/*.wav and tests/synth/calibration.json)"""
+usage: python3 ear/calibrate_synth.py   (writes bench/synth/*.wav and bench/synth/calibration.json)"""
 import json, math, os, subprocess, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(__file__))
 import ear
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); T = f'{R}/tests/synth'
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); T = f'{R}/bench/synth'
 os.makedirs(T, exist_ok=True)
 
 def render(name, events, length, patches=None):

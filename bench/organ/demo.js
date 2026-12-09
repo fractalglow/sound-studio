@@ -1,6 +1,6 @@
 // Listening: the organ in the studio's room. A shuffle comp in D, 80 bpm: D9, G9, D9, A9 (two bars each), drawbars
 // 888000000, the rotors slow, brought up to fast for bars 5-6 and let back down. Then the same bars under the slide phrase
-// (tests/slide/lick.js's notes), organ at 808000000, rotors slow. usage: node demo.js organ.wav duet.wav
+// (bench/slide/lick.js's notes), organ at 808000000, rotors slow. usage: node demo.js organ.wav duet.wav
 const { renderScore } = require('../../models/score.js'); const fs = require('fs');
 const B = 0.75, BAR = 4 * B, SW = 2.5 / 3.5;
 const CH = { D9: ['D3', 'F#3', 'C4', 'E4'], G9: ['D3', 'F3', 'A3', 'B3'], A9: ['C#3', 'G3', 'B3', 'E4'] };
@@ -16,7 +16,7 @@ const out = (file, ev, len) => { const r = renderScore({ length: len, events: ev
   fs.writeFileSync(file, b); console.log(file, (n / r.sr).toFixed(1), 's |', r.said[0]); };
 const bars = ['D9', 'D9', 'G9', 'G9', 'D9', 'D9', 'A9', 'A9'];
 out(process.argv[2], [...comp(0.3, '888000000', bars), { t: 0.3 + 4 * BAR, src: 'leslie', speed: 'fast' }, { t: 0.3 + 6 * BAR, src: 'leslie', speed: 'slow' }], 0.3 + 8 * BAR + 2);
-// the duet: the slide phrase from tests/slide/lick.js over four bars of comp
+// the duet: the slide phrase from bench/slide/lick.js over four bars of comp
 const sl = (beat, note, open, path, len, o = {}) => ({ t: +(0.3 + beat * B).toFixed(4), src: 'string', version: 'slide', note, open, slide: path, len, vel: 0.75, pos: 0.15, seed: Math.round(beat * 10), ...o });
 const lick = [sl(0, 'G3', 'D3', [[0, 0], [0.08, 0], [0.2, 200]], 2.2), sl(1.7, 'C4', 'A3', [[0, 0], [0.1, 200]], 1.0, { vib: { depth: 10 } }),
   sl(2.7, 'E4', 'D4', [[0, 0], [0.12, 160], [0.9, 160]], 1.6, { vib: { depth: 18, rate: 5 } }), sl(4.3, 'D4', 'D4', [[0, 0], [0.3, 0], [0.55, -300]], 1.4),

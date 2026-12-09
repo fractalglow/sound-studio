@@ -4,7 +4,7 @@
 // rise and a fall within the open part of the cycle, closed for the rest, with a gap left open at the back for a breathy
 // voice. Turbulence: where the jet through the glottis is fast enough, it makes a noise pressure growing with the square of
 // its Reynolds number above a critical one (Flanagan's rule), which gives breathiness, aspiration and the sound of an inhale.
-// Qualities (the settings are choices; what they produce is measured, tests/voice/voicebox.js):
+// Qualities (the settings are choices; what they produce is measured, bench/voice/voicebox.js):
 //   modal     the everyday voice             open 55% of the cycle, closes fully, 8 cmH2O
 //   breathy   a sighing voice                open 85%, a gap 0.07 cm^2 that never closes, 6 cmH2O
 //   pressed   a tight, pushed voice          open 35%, closes hard, 12 cmH2O

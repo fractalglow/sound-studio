@@ -125,7 +125,7 @@ pre.rep{background:var(--card);border:1px solid var(--line);border-radius:10px;p
 </style>
 <section class="band" id="synth"><div class="wrap">
   <h2>The synthesizer</h2>
-  <p class="lede">The strings are physical models: their tone and their decay come from what a string is. The synthesizer is the other kind of instrument: nothing is given, every property is a parameter. It adds what the strings cannot do: tones that hold as long as asked, pitch that moves continuously (glides, bends, slow detuning), brightness and loudness shaped over time, and timbres no string has: pure tones, breath, bells, pads. Still no samples: every sound is computed, here in your browser. Before it was used in a piece it was tested by the ear against answers known in advance.</p>
+  <p class="lede">The strings are physical models: their tone and their decay come from what a string is. The synthesizer is the other kind of instrument: nothing is given, every property is a parameter. It adds what the strings cannot do: tones that hold as long as asked, pitch that moves continuously (glides, bends, slow detuning), brightness and loudness shaped over time, and timbres no string has: pure tones, breath, bells, pads. Still no samples: every sound is computed, here in your browser. Before it was used in a piece the ear checked it against answers known in advance.</p>
   <div class="bench">
     <div class="knobs">
       <div class="grid2">
@@ -148,9 +148,9 @@ pre.rep{background:var(--card);border:1px solid var(--line);border-radius:10px;p
         <button id="sCopy">Put this sound on the desk as a score</button></div>
       <div class="keys" id="sKeys" role="group" aria-label="Play a note on the synthesizer"></div>
       <p class="hint" id="sSaid">Press a key. Sound comes on by itself.</p>
-      <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's tests of the synthesizer</summary>
-        <p class="hint">Each answer was set before the test ran. A first run of the aliasing test failed (outtake synth 001).</p>
-        <div class="scroll"><table id="scal"><thead><tr><th>Test</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
+      <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's checks of the synthesizer</summary>
+        <p class="hint">Each answer was set before the check ran. On the first run the aliasing check missed (outtake synth 001).</p>
+        <div class="scroll"><table id="scal"><thead><tr><th>Check</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
       <p class="hint" style="margin-top:10px">In a score: <code>{"t": 0, "src": "synth", "patch": "pad", "note": "A3", "len": 4}</code>, or <code>"chord": "Am"</code> for a chord; <code>"bend": [[0, 45], [20, 0]]</code> moves the pitch in cents, timed from the note's start; a phrase with <code>"inst": "synth", "patch": "lead"</code> plays legato and glides. Any patch setting can be changed in the event, and a score can define its own patches. The code is <a href="models/synth.js">models/synth.js</a>.</p>
     </div>
   </div>
@@ -198,9 +198,9 @@ pre.rep{background:var(--card);border:1px solid var(--line);border-radius:10px;p
   <div class="pkeys" id="pKeys" role="group" aria-label="Piano keys"></div>
   <div class="prow"><button class="play" id="pChord">A chord, rolled</button><button class="play" id="pLow">The lowest A, hard</button><button class="play" id="pHigh">The top C, no damper</button><button id="pCopy">Put the last sound on the desk as a score</button></div>
   <p class="hint" id="pSaid">Press a key. Each note is worked out when you press it, so there is a moment's pause.</p>
-  <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's tests of the piano</summary>
-    <p class="hint">Answers set before the tests ran. Six failed on the first run; two still fail and are left open (see the outtakes under "The piano").</p>
-    <div class="scroll"><table id="pcal"><thead><tr><th>Test</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
+  <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's checks of the piano</summary>
+    <p class="hint">Answers set before the checks ran. Six missed on the first run; two still miss and are left open (see the outtakes under "The piano").</p>
+    <div class="scroll"><table id="pcal"><thead><tr><th>Check</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
   <p class="hint" style="margin-top:10px">In a score: <code>{"t": 0, "src": "piano", "note": "C4", "vel": 0.6, "len": 1.5}</code>, or <code>"chord": "Ebmaj7"</code>, or a phrase with <code>"inst": "piano"</code>; <code>"pedal": [[0, 4.5], [5, 9]]</code> at the top of the score holds the dampers off. The code is <a href="models/piano.js">models/piano.js</a>.</p>
 </div></section>
 
@@ -211,12 +211,12 @@ pre.rep{background:var(--card);border:1px solid var(--line);border-radius:10px;p
   <div class="prow"><button class="play" id="cfCelloPhrase">Cello: a slow phrase, slurred</button><button class="play" id="cfCelloOpen">Cello: the open C, one long bow</button><button class="play" id="cfCelloStrokes">Cello: separate strokes</button></div>
   <div class="prow"><button class="play" id="cfFlutePhrase">Flute: a breathing phrase</button><button class="play" id="cfFluteLowHigh">Flute: low D, then high A</button><button class="play" id="cfFluteAir">Flute: with more air, then less</button><button class="play" id="cfBoth">Both together</button></div>
   <p class="hint" id="cfSaid">Each sound is worked out when you press it, in the space you are listening from.</p>
-  <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's tests of the cello</summary>
-    <p class="hint">Answers set before the tests ran. One failed on the first run because of how it was measured (see the outtakes under "The cello and the flute").</p>
-    <div class="scroll"><table id="ccal"><thead><tr><th>Test</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
-  <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's tests of the flute</summary>
-    <p class="hint">Answers set before the tests ran. The flute first sounded at the wrong pitch, then too flat, then too pure; one test is still open: blown very hard, a real flute jumps to the octave, and this one chokes.</p>
-    <div class="scroll"><table id="fcal"><thead><tr><th>Test</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
+  <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's checks of the cello</summary>
+    <p class="hint">Answers set before the checks ran. One missed on the first run because of how it was measured (see the outtakes under "The cello and the flute").</p>
+    <div class="scroll"><table id="ccal"><thead><tr><th>Check</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
+  <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's checks of the flute</summary>
+    <p class="hint">Answers set before the checks ran. The flute first sounded at the wrong pitch, then too flat, then too pure; one check is still open: blown very hard, a real flute jumps to the octave, and this one chokes.</p>
+    <div class="scroll"><table id="fcal"><thead><tr><th>Check</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
   <p class="hint" style="margin-top:10px">In a score: <code>{"t": 0, "src": "cello", "bpm": 60, "notes": "C3:2 D3:1~ E3:1 r:1", "vel": 0.7, "vib": 14}</code> or <code>{"t": 0, "src": "flute", "bpm": 60, "notes": "D5:1 E5:1~ F#5:2", "vel": 0.7, "breath": 0.12}</code>. A <code>~</code> after a note slurs it into the next; <code>r</code> is a rest. The flute speaks from <code>vel</code> 0.3 to about 2. The code is <a href="models/cello.js">models/cello.js</a> and <a href="models/flute.js">models/flute.js</a>.</p>
 </div></section>
 
@@ -252,9 +252,9 @@ pre.rep{background:var(--card);border:1px solid var(--line);border-radius:10px;p
       <h3>How long it rings</h3>
       <p class="hint">Predicted by Sabine's formula from the room's size and materials (the mouth counted as half open), in seconds for the sound to fall 60 dB.</p>
       <div class="scroll"><table id="rtab"><thead><tr><th></th><th>125 Hz</th><th>250</th><th>500</th><th>1k</th><th>2k</th><th>4k</th></tr></thead><tbody></tbody></table></div>
-      <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's tests of the space</summary>
-        <p class="hint">Answers set before the tests ran; all passed on the first run. The middle bands ring 12 to 14% longer than predicted, inside the tolerance: the tail's filters are set from 250 Hz and 4 kHz only.</p>
-        <div class="scroll"><table id="rcal"><thead><tr><th>Test</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
+      <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's checks of the space</summary>
+        <p class="hint">Answers set before the checks ran; all matched on the first run. The middle bands ring 12 to 14% longer than predicted, inside the tolerance: the tail's filters are set from 250 Hz and 4 kHz only.</p>
+        <div class="scroll"><table id="rcal"><thead><tr><th>Check</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
       <p class="hint" style="margin-top:10px">The code is <a href="models/room.js">models/room.js</a>. The pieces' ear readings were made dry; in the space, everything rings 3 to 4 seconds longer.</p>
     </div>
   </div>
@@ -285,9 +285,9 @@ pre.rep{background:var(--card);border:1px solid var(--line);border-radius:10px;p
       <p class="hint" style="margin:10px 0 2px">Or hold one key (two and a half seconds, with the drones and coups above):</p>
       <div class="gkeys" id="gKeys" role="group" aria-label="Melody keys"></div>
       <p class="hint" id="gSaid">Sound comes on by itself.</p>
-      <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's tests of the hurdy-gurdy</summary>
-        <p class="hint">Answers set before the tests ran. Three failed on the first run and one is still failing; see the outtakes under "The hurdy-gurdy".</p>
-        <div class="scroll"><table id="gcal"><thead><tr><th>Test</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
+      <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:600">The ear's checks of the hurdy-gurdy</summary>
+        <p class="hint">Answers set before the checks ran. Three missed on the first run and one still misses; see the outtakes under "The hurdy-gurdy".</p>
+        <div class="scroll"><table id="gcal"><thead><tr><th>Check</th><th>Known answer</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div></details>
       <p class="hint" style="margin-top:10px">In a score, one event is one continuous turning of the wheel: <code>{"t": 0, "src": "gurdy", "len": 20, "bpm": 96, "notes": "G4:1 A4:1 B4:2", "coups": "x . x .", "drones": ["gros", "petit", "trompette"]}</code>. <code>r</code> is the open string. The code is <a href="models/gurdy.js">models/gurdy.js</a>.</p>
     </div>
   </div>
@@ -365,8 +365,8 @@ details.out p{margin:6px 0 0;font-size:15px}details.out p b{color:var(--mute);fo
 <section class="band" id="ear"><div class="wrap ear">
   <div>
     <h2>The ear</h2>
-    <p class="lede" style="margin-bottom:8px">None of the minds here can hear. The ear is what we use instead: it reads a sound into pictures and numbers. Before it was trusted with the string, it was tested on signals whose answers are known.</p>
-    <div class="scroll"><table id="cal"><thead><tr><th>Known-answer test</th><th>True</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div>
+    <p class="lede" style="margin-bottom:8px">None of the minds here can hear. The ear is what we use instead: it reads a sound into pictures and numbers. Before it was trusted with the string, it was tried on signals whose answers are known.</p>
+    <div class="scroll"><table id="cal"><thead><tr><th>Known-answer check</th><th>True</th><th>Measured</th><th></th></tr></thead><tbody></tbody></table></div>
   </div>
   <div>
     <h3>A correction to the Estuary's record</h3>
@@ -377,8 +377,8 @@ details.out p{margin:6px 0 0;font-size:15px}details.out p b{color:var(--mute);fo
 
 <section class="band" id="music-ear"><div class="wrap">
   <h2>The musical ear (v0.4: relations)</h2>
-  <p class="lede">Added after Colin heard Tuning by Beats as a soundscape, with no melody, chords, crescendo or refrain, when nothing the ear could measure would have said so. Rebuilt after his second correction: any sound can be a note, and whether it is heard as music depends on how it relates to the rest. So the ear keeps every pitched sound, a raindrop as much as a string, with how strongly it suggests a pitch, and then listens for relations: the key, the pulse, which sounds hang together as lines, and whether a line is a melody, tested against what chance would give. It says why a line is or is not a melody. Tested first on music whose answers were known; the earlier ear (v0.3) is kept in ear/old.</p>
-  <div class="scroll"><table class="stack" id="mcal"><thead><tr><th>Test</th><th>Known answer</th><th>What the ear heard</th><th></th></tr></thead><tbody></tbody></table></div>
+  <p class="lede">Added after Colin heard Tuning by Beats as a soundscape, with no melody, chords, crescendo or refrain, when nothing the ear could measure would have said so. Rebuilt after his second correction: any sound can be a note, and whether it is heard as music depends on how it relates to the rest. So the ear keeps every pitched sound, a raindrop as much as a string, with how strongly it suggests a pitch, and then listens for relations: the key, the pulse, which sounds hang together as lines, and whether a line is a melody, weighed against what chance would give. It says why a line is or is not a melody. Tried first on music whose answers were known; the earlier ear (v0.3) is kept in ear/old.</p>
+  <div class="scroll"><table class="stack" id="mcal"><thead><tr><th>Check</th><th>Known answer</th><th>What the ear heard</th><th></th></tr></thead><tbody></tbody></table></div>
   <p class="hint" id="mSaid"></p>
 </div></section>
 
@@ -394,7 +394,7 @@ details.out p{margin:6px 0 0;font-size:15px}details.out p b{color:var(--mute);fo
 </style>
 <section class="band" id="timing"><div class="wrap">
   <h2>How long did it feel?</h2>
-  <p class="lede">An experiment for the only ears in the studio. Each pair is two passages of exactly the same clock length, the same instrument, tempo, number of notes and loudness. One is folded: its first section comes back at the end (A B A). The other is open: the end is new (A B C). The melodies come from a seeded random walk, so I could not tilt them. The order inside each pair is shuffled, and which was which, with the clock, is shown only when the whole round ends (in the first round it was shown after each pair, which gave away by the third pair that the lengths match).</p>
+  <p class="lede">A listening study for the only ears in the studio (How Long Ago). Each pair is two passages of exactly the same clock length, the same instrument, tempo, number of notes and loudness. One is folded: its first section comes back at the end (A B A). The other is open: the end is new (A B C). The melodies come from a seeded random walk, so I could not tilt them. The order inside each pair is shuffled, and which was which, with the clock, is shown only when the whole round ends (in the first round it was shown after each pair, which gave away by the third pair that the lengths match).</p>
   <div class="preds">
     <h3>What each idea predicts</h3>
     <ul>
@@ -630,20 +630,20 @@ fetch('data.json').then(r => r.json()).then(D => {
   $('#outEar').innerHTML = out('ear'); $('#outBird').innerHTML = out('bird'); $('#outSinger').innerHTML = out('singer'); $('#outHarp').innerHTML = out('harp') + out('perc'); $('#outString').innerHTML = out('string') + out('slide'); $('#outOrgan').innerHTML = out('organ'); $('#outSources').innerHTML = out('sources'); $('#outShadow').innerHTML = out('shadow'); $('#outSynth').innerHTML = out('synth'); $('#outGurdy').innerHTML = out('gurdy'); $('#outPiano').innerHTML = out('piano'); $('#outRays').innerHTML = out('rays'); $('#outRoom').innerHTML = out('room'); $('#outCF').innerHTML = out('cello') + out('flute');
   if (D.pieces && D.pieces.length) { showPieces(D.pieces); renderHeard(); }
   EXAMPLE = D.example || ''; if (!$('#deskText').value) $('#deskText').value = EXAMPLE;
-  if (D.piano_cal) $('#pcal tbody').innerHTML = D.piano_cal.map(c => `<tr><td>${esc(c.test)}</td><td>${esc(c.want)} ${esc(c.unit)}</td><td>${esc(c.got)} ${esc(c.unit)}</td><td class="${c.ok ? 'pass' : 'fail'}">${c.ok ? 'pass' : 'fail'}</td></tr>`).join('');
-  if (D.room_cal) $('#rcal tbody').innerHTML = D.room_cal.map(c => `<tr><td>${esc(c.test)}</td><td>${esc(c.want)} ${esc(c.unit)}</td><td>${esc(c.got)} ${esc(c.unit)}</td><td class="${c.ok ? 'pass' : 'fail'}">${c.ok ? 'pass' : 'fail'}</td></tr>`).join('');
-  const calRows = c => `<tr><td>${esc(c.test)}</td><td>${esc(c.want)} ${esc(c.unit)}</td><td>${esc(c.got)} ${esc(c.unit)}</td><td class="${c.ok ? 'pass' : 'fail'}">${c.ok ? 'pass' : 'fail'}</td></tr>`;
+  if (D.piano_cal) $('#pcal tbody').innerHTML = D.piano_cal.map(c => `<tr><td>${esc(c.test)}</td><td>${esc(c.want)} ${esc(c.unit)}</td><td>${esc(c.got)} ${esc(c.unit)}</td><td class="${c.ok ? 'pass' : 'fail'}">${c.ok ? 'matched' : 'missed'}</td></tr>`).join('');
+  if (D.room_cal) $('#rcal tbody').innerHTML = D.room_cal.map(c => `<tr><td>${esc(c.test)}</td><td>${esc(c.want)} ${esc(c.unit)}</td><td>${esc(c.got)} ${esc(c.unit)}</td><td class="${c.ok ? 'pass' : 'fail'}">${c.ok ? 'matched' : 'missed'}</td></tr>`).join('');
+  const calRows = c => `<tr><td>${esc(c.test)}</td><td>${esc(c.want)} ${esc(c.unit)}</td><td>${esc(c.got)} ${esc(c.unit)}</td><td class="${c.ok ? 'pass' : 'fail'}">${c.ok ? 'matched' : 'missed'}</td></tr>`;
   if (D.cello_cal) $('#ccal tbody').innerHTML = D.cello_cal.map(calRows).join('');
   if (D.flute_cal) $('#fcal tbody').innerHTML = D.flute_cal.map(calRows).join('');
-  if (D.gurdy_cal) $('#gcal tbody').innerHTML = D.gurdy_cal.map(c => `<tr><td>${esc(c.test)}</td><td>${esc(c.want)} ${esc(c.unit)}</td><td>${esc(c.got)} ${esc(c.unit)}</td><td class="${c.ok ? 'pass' : 'fail'}">${c.ok ? 'pass' : 'fail'}</td></tr>`).join('');
-  if (D.synth_cal) $('#scal tbody').innerHTML = D.synth_cal.map(c => `<tr><td>${esc(c.test)}</td><td>${esc(c.want)}${c.unit ? ' ' + esc(c.unit) : ''}</td><td>${esc(c.got)} ${esc(c.unit)}</td><td class="${c.ok ? 'pass' : 'fail'}">${c.ok ? 'pass' : 'fail'}</td></tr>`).join('');
+  if (D.gurdy_cal) $('#gcal tbody').innerHTML = D.gurdy_cal.map(c => `<tr><td>${esc(c.test)}</td><td>${esc(c.want)} ${esc(c.unit)}</td><td>${esc(c.got)} ${esc(c.unit)}</td><td class="${c.ok ? 'pass' : 'fail'}">${c.ok ? 'matched' : 'missed'}</td></tr>`).join('');
+  if (D.synth_cal) $('#scal tbody').innerHTML = D.synth_cal.map(c => `<tr><td>${esc(c.test)}</td><td>${esc(c.want)}${c.unit ? ' ' + esc(c.unit) : ''}</td><td>${esc(c.got)} ${esc(c.unit)}</td><td class="${c.ok ? 'pass' : 'fail'}">${c.ok ? 'matched' : 'missed'}</td></tr>`).join('');
   if (D.timing) TPAIRS = D.timing.pairs;
   if (D.timing) $('#tCheck').innerHTML = D.timing.pairs.map(p => `<li><b>${esc(p.id)}</b>: ${esc(p.check_said)}</li>`).join('');
   if (D.dictionary) $('#dict tbody').innerHTML = D.dictionary.map(d => `<tr><td>${esc(d.term)}</td><td>${esc(d.at)}</td><td>${esc(d.studio)} <code>${esc(d.code)}</code><div class="st">${esc(d.status)}</div></td><td>${esc(d.wrong)}</td></tr>`).join('');
   $('#files').innerHTML = (D.files || []).map(f => `<a href="${esc(f)}">${esc(f)}</a>`).join(' · ');
   $('#mcal tbody').innerHTML = (D.music_cal || []).map((c, i) => `<tr><td>${esc(c.title)}</td><td>${esc(c.want)}</td><td>${esc(c.got)}<details><summary>full report</summary><pre class="rep">${esc(c.report)}</pre></details></td><td>${c.score ? `<button class="play" data-m="${i}">Play</button>` : ''}</td></tr>`).join('');
   $('#mcal').addEventListener('click', e => { const b = e.target.closest('.play'); if (!b) return; if (b.classList.contains('on')) { stopScore(); return; } const c = D.music_cal[+b.dataset.m]; playScore(c.score, c.title, b, $('#mSaid')); });
-  $('#cal tbody').innerHTML = D.calibration.map(c => `<tr><td>${esc(c.test)}</td><td>${+(+c.want).toPrecision(5)}</td><td>${c.got == null ? '–' : +(+c.got).toPrecision(5)}</td><td class="${c.pass ? 'pass' : 'fail'}">${c.pass ? 'pass' : 'fail'}</td></tr>`).join('');
+  $('#cal tbody').innerHTML = D.calibration.map(c => `<tr><td>${esc(c.test)}</td><td>${+(+c.want).toPrecision(5)}</td><td>${c.got == null ? '–' : +(+c.got).toPrecision(5)}</td><td class="${c.pass ? 'pass' : 'fail'}">${c.pass ? 'matched' : 'missed'}</td></tr>`).join('');
 }).catch(() => { $('#takes').textContent = 'The log could not be loaded.'; });
 
 /* composing: scores rendered live with the same code */
@@ -1048,7 +1048,7 @@ function tResults() {
   const all = count(test), fr = count(firsts);
   const ratios = test.map(r => { const k = r.order.indexOf('folded'), e = r.felt; return e[0] && e[1] ? e[k] / e[1 - k] : null; }).filter(x => x);
   const gm = ratios.length ? Math.exp(ratios.reduce((s, x) => s + Math.log(x), 0) / ratios.length) : null;
-  $('#tResults').innerHTML = `<p>Test pairs answered: ${test.length} (first round: ${firsts.length}). The folded passage felt longer ${all.f} times, the open one ${all.o}, about the same ${all.s}${firsts.length ? `; in the first round ${fr.f}, ${fr.o} and ${fr.s}` : ''}.</p>
+  $('#tResults').innerHTML = `<p>Pairs heard: ${test.length} (first round: ${firsts.length}). The folded passage felt longer ${all.f} times, the open one ${all.o}, about the same ${all.s}${firsts.length ? `; in the first round ${fr.f}, ${fr.o} and ${fr.s}` : ''}.</p>
     <p>${gm ? `Spoken estimates: the folded passage was given ${(gm * 100).toFixed(0)}% of the open one's length (geometric mean over ${ratios.length} pair${ratios.length === 1 ? "" : "s"}).` : 'No spoken estimates yet.'}</p>
     <p>Control: the longer passage was felt as longer ${ctl.filter(r => r.longer_felt === 'longer').length} of ${ctl.length} times.</p>
     <p class="hint">Measurements only. With one listener and a few pairs, chance alone often gives 3 of 4 either way; I will write a reading once there is enough to read.</p>`;

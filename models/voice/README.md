@@ -20,7 +20,7 @@ Steps (each one measured before the next):
 ## Step 1: the tube and the lips
 
 **Files.** `tract.js` (the tube, simulated in time), `glottis.js` (the first voicebox: Rosenberg's pulse, with jitter and
-shimmer), `story2008.json` (the shapes), tests in `tests/voice/`, measurements in `results/voice_*.csv`.
+shimmer), `story2008.json` (the shapes), tests in `bench/voice/`, measurements in `results/voice_*.csv`.
 
 **The shapes** are one adult man's vocal tract, imaged by MRI for eleven vowels, 44 sections from glottis to lips: Story,
 B. H. (2008), J. Acoust. Soc. Am. 123(1), 327-335, doi:10.1121/1.2805683, Table I. They were transcribed through a page
@@ -97,7 +97,7 @@ cavity; a real /n/ raises the tongue, which shortens the branch. That waits for 
 ## Step 3: the voicebox and the breath
 
 **Files.** `larynx.js` (the voicebox and `phonate`), `tract.js` `stepG` (the tube driven by pressure), tests
-`tests/voice/voicebox.js`, `noise_sweep.js`, `phrase.js`; results `results/voicebox_check.csv`, `voicebox_noise_sweep.csv`.
+`bench/voice/voicebox.js`, `noise_sweep.js`, `phrase.js`; results `results/voicebox_check.csv`, `voicebox_noise_sweep.csv`.
 
 **The physics.** The folds set an opening each cycle (kinematic: its shape is set, not simulated as masses on springs): a rise
 and a fall within the open part of the cycle, closed for the rest, and for a breathy voice a gap at the back that never
@@ -150,7 +150,7 @@ rattle is imposed. Falsetto here is a setting, not a register the folds fall int
 ## Step 4: consonants (in progress; v1.5)
 
 **Files.** `speech.js` (phonemes to movements of the tube), `tract.js` turbulence and jet losses, tests
-`tests/voice/consonants.js`, `fric_scan.sh`, `fric_level.py`, `cv_tokens.js` (`fit_fricatives.py`, v1.0's fit); results
+`bench/voice/consonants.js`, `fric_scan.sh`, `fric_level.py`, `cv_tokens.js` (`fit_fricatives.py`, v1.0's fit); results
 `results/fricatives_check_v14.csv`, `cv_recognition_v14.csv`, `voice_bandwidths_v13.csv`, `voicebox_check_v13.csv`; tests `losses.js`, `voice_read.py`, `locus_shapes.js`, `approx_shapes.js`, `say.js`; `locus_v15.csv`, `cv_recognition_v15.csv` (v1.4: `locus_v14.csv`, v1.3: `fricatives_check_v13.csv`, `cv_recognition_v13.csv`; v1.2: `fricatives_check_v12.csv`, `cv_recognition_v12.csv`; v1.1: `fricatives_check_v11.csv`, `cv_recognition_v11.csv`; v1.0: `fricatives_check.csv`, `cv_recognition.csv`).
 
 **How it speaks.** Vowels set the tube's underlying shape, gliding from vowel to vowel; each consonant is a narrowing or a
@@ -191,7 +191,7 @@ resonances; it was where the noise went in (below).
 
 **Fricatives, against Jongman, Wayland and Wong (2000).** Set, in this order: the noise's breadth (Strouhal 0.79) so f and
 th's mean spectral mean is their published mean; its strength so f and th, at 0.1 cm^2, sit at their published mean level;
-s's and sh's areas (0.275, 0.179 cm^2) from a scan of level against area (`tests/voice/fric_scan.sh`). Readings (v1.4):
+s's and sh's areas (0.275, 0.179 cm^2) from a scan of level against area (`bench/voice/fric_scan.sh`). Readings (v1.4):
 
 | | spectral mean, here | published | level re vowel, here | published |
 |---|---|---|---|---|
@@ -235,7 +235,7 @@ near the vowel's level at 3-4 kHz. The ringing remains, 3-9 dB below the vowel.
 
 **The semivowels (v1.5).** y, w and r had been small dips laid on whatever vowel they stood in, so they took that vowel's
 throat with them: /y/ between two /ɑ/s kept F2 at 958 Hz, /w/ between two /i/s kept F2 at 2074 Hz, /r/ between two /i/s kept
-F3 at 2984 Hz (outtake voice 022; `tests/voice/approx_shapes.js` freezes the tube mid-consonant and reads its resonances). They
+F3 at 2984 Hz (outtake voice 022; `bench/voice/approx_shapes.js` freezes the tube mid-consonant and reads its resonances). They
 are vowel gestures held short, so they now carry the tongue body with them, wherever they stand: y the measured /i/, w the
 measured /u/ with its lips, r one steady shape (American /r/ coarticulates little: Boyce and Espy-Wilson 1997), the one the
 planner makes over /ɑ/ with r's narrowings. Readings, in /ɑ/ and /i/ alike: y F2 2182-2206 Hz; w F1 330, F2 725; r F3
@@ -252,12 +252,12 @@ voice and by singer v0.2, recognized by PocketSphinx restricted to the 22 syllab
 v1.2 7, v1.3 9, v1.4 10, v1.5 10, singer v0.2 13. v1.5 gets every /sh/, /r/ and /y/ (y none before); its /w/, 2 of 3 in
 v1.4, is now heard as n. No voice yet gets a stop; most errors are heard as l, w or n. This speaker's /ɑ/ has F2 at 957 Hz,
 below the usual published averages for American men (about 1100 Hz and up, from memory, not checked here), so its onsets sit
-low, as w's and l's do: open. The test's code is kept (`tests/voice/voice_read.py`), each syllable heard on its own (outtake
+low, as w's and l's do: open. The test's code is kept (`bench/voice/voice_read.py`), each syllable heard on its own (outtake
 voice 019). The recognizer works at 16 kHz and was trained on recorded speech, and there is no human recording here beside
 either voice, so these figures say as much about it as about the voices. A listener is the test that matters.
 
 **First sentence (v1.4).** "Your ears are the better judge here," from the conversation, spoken by the tube
-(`tests/voice/say.js`: ARPAbet with chosen durations, a pitch line of a few anchors, 2.45 s). Not a test: a listening. One
+(`bench/voice/say.js`: ARPAbet with chosen durations, a pitch line of a few anchors, 2.45 s). Not a test: a listening. One
 reading: PocketSphinx, left free with its whole English vocabulary, wrote it down as "for oriental rug he". Kept. The same
 sentence by v1.5, with the semivowels as gestures: "you're you're not you're".
 

@@ -1,4 +1,4 @@
-# Stomp v0.2 readings from stomp.wav / stomp.json (tests/perc/stomp.js): each part's peak against the piano C3, its energy in
+# Stomp v0.2 readings from stomp.wav / stomp.json (bench/perc/stomp.js): each part's peak against the piano C3, its energy in
 # octave bands (dB against its strongest band), its strongest frequency below 200 Hz, and how much of it is the crack (the
 # first 3 ms, above 1 kHz) against the whole.
 import json, sys

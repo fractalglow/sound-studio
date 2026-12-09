@@ -1,10 +1,10 @@
 """calibrate_room.py: the stone hall and its cave, tested by the ear against answers known in advance.
-usage: python3 ear/calibrate_room.py   (writes tests/room/*.wav and tests/room/calibration.json)"""
+usage: python3 ear/calibrate_room.py   (writes bench/room/*.wav and bench/room/calibration.json)"""
 import json, math, os, subprocess, sys
 import numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, sosfiltfilt
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); T = f'{R}/tests/room'; os.makedirs(T, exist_ok=True)
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); T = f'{R}/bench/room'; os.makedirs(T, exist_ok=True)
 def ir(name, place, listener, closed=False):
     out = subprocess.run(['node', f'{R}/models/room_ir.js', f'{T}/{name}.wav', place, listener] + (['closed'] if closed else []), check=True, capture_output=True, text=True).stdout
     sr, x = wavfile.read(f'{T}/{name}.wav'); return x.astype(float), sr, json.loads(out)

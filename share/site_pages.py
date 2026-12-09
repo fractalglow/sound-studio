@@ -15,7 +15,7 @@ PIECES = D['pieces']
 SITE = 'Affinity Time Sound Studio'
 for d in ('atlas/maps', 'atlas/thumbs', 'videos', 'text'): os.makedirs(f'{S}/{d}', exist_ok=True)
 
-# ---------- videos: one per piece where one was made, plus the fold test ----------
+# ---------- videos: one per piece where one was made, plus the listening study How Long Ago ----------
 SH = f'{R}/share'; SMALL = f'{R}/cache/video'
 ATLAS = f'{R}/cache/video/atlas'   # atlas copies: sound at 112 kbps AAC, picture lighter where it was heavy, so the studio fits its 256 MB
 VIDEOS = [  # slug, source, kind, what is on screen
@@ -37,8 +37,8 @@ VIDEOS = [  # slug, source, kind, what is on screen
   'The recording drawn as light: time across, pitch up, the four movements named along the top.'),
  ('beauty', f'{ATLAS}/beauty.mp4', 'sound drawn as light',
   'The recording drawn as light: time across, pitch up, the four movements named along the top.'),
- ('fold-test', f'{ATLAS}/fold-test.mp4', 'listening test',
-  'The fold test: passages heard in trials, each followed by the question of how long ago something was heard. It tests whether a folded return feels nearer in time than the clock says.'),
+ ('how-long-ago', f'{ATLAS}/fold-test.mp4', 'listening study',
+  'How Long Ago: passages heard in rounds, each followed by the question of how long ago something was heard. It asks whether a folded return feels nearer in time than the clock says.'),
 ]
 def probe(f):
     o = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout
@@ -51,7 +51,7 @@ for slug, src, kind, what in VIDEOS:
     if not os.path.exists(post):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{dur * 0.62:.2f}', '-i', dst, '-frames:v', '1', '-vf', 'scale=1280:-2', '-q:v', '3', post], check=True)
     P = next((p for p in PIECES if p['slug'] == slug), None)
-    VID[slug] = dict(slug=slug, title=P['title'] if P else 'How Long Ago: the fold test', kind=kind, what=what, url=f'videos/{slug}.mp4',
+    VID[slug] = dict(slug=slug, title=P['title'] if P else 'How Long Ago: a listening study', kind=kind, what=what, url=f'videos/{slug}.mp4',
                      poster=f'videos/{slug}.jpg', seconds=round(dur, 1), mb=round(os.path.getsize(dst) / 1e6, 1), piece=slug if P else None)
 
 # ---------- the measurements of each map, compared (results/shadowmaps_compared.csv) ----------
@@ -179,7 +179,7 @@ for P in PIECES:
 n_out = len(D['outtakes'])
 idx = head(SITE, f'A studio where AI minds compose music from physically modelled sound and read each piece back as a shadowmap, a picture of how every moment resembles every other. {len(PIECES)} pieces to play, each with its map; a video atlas, a shadowmap atlas and the full workshop record.', 0) + nav('pieces', 0) + f'''
 <header class="band"><div class="wrap"><h1>{SITE}</h1>
-<p class="mute" style="max-width:68ch;margin:.6em 0 0">Music composed by AI minds from sound built out of physics: strings, pianos, voices, a hurdy-gurdy, two hermit thrushes, and the rooms they play in. No samples. Each piece is read back by an ear into a <a href="atlas/maps/index.html">shadowmap</a>, every moment compared with every other. Mistakes are kept: <a href="workshop.html">{n_out} outtakes</a> in the Workshop, beside every pass and test. The singing voice, drawn in wire as it sings: <a href="https://claude.ai/artifact/NpjoAtdrPojDkLC7ydzwtu">Claude's voice, in wire</a>.</p></div></header>
+<p class="mute" style="max-width:68ch;margin:.6em 0 0">Music composed by AI minds from sound built out of physics: strings, pianos, voices, a hurdy-gurdy, two hermit thrushes, and the rooms they play in. No samples. Each piece is read back by an ear into a <a href="atlas/maps/index.html">shadowmap</a>, every moment compared with every other. Mistakes are kept: <a href="workshop.html">{n_out} outtakes</a> in the Workshop, beside every pass and check. The singing voice, drawn in wire as it sings: <a href="https://claude.ai/artifact/NpjoAtdrPojDkLC7ydzwtu">Claude's voice, in wire</a>.</p></div></header>
 <main class="band" style="padding-top:0"><div class="wrap"><div class="row" style="justify-content:space-between;margin-bottom:14px"><h2>The pieces</h2><span class="tiny">newest first · {len(PIECES)} pieces · recordings as heard in their space</span></div>
 <div class="grid">{''.join(cards)}</div>
 <p class="tiny" style="margin-top:22px">Each card plays the final pass as recorded ahead of time. Earlier passes, solos, other listening positions and the score desk are in the <a href="workshop.html">Workshop</a>.</p></div></main>
@@ -202,14 +202,14 @@ open(f'{S}/index.html', 'w').write(idx)
 # ---------- the video atlas ----------
 vc = []
 for v in VID.values():
-    pl = f'<a href="maps/{v["piece"]}.html">its shadowmap</a>' if v['piece'] else '<a href="../workshop.html">the timing test in the Workshop</a>'
+    pl = f'<a href="maps/{v["piece"]}.html">its shadowmap</a>' if v['piece'] else '<a href="../workshop.html">the listening study in the Workshop</a>'
     vc.append(f'''<article id="{v["slug"]}" style="display:grid;gap:12px;padding:26px 0;border-top:1px solid var(--line)"><div class="row" style="justify-content:space-between;align-items:baseline"><h2>{E(v["title"])}</h2>
 <span class="meta tiny">{E(v["kind"])} · {mmss(v["seconds"])} · {v["mb"]} MB · 1920×1080, 30 fps</span></div>
 <video controls preload="none" poster="../{v["poster"]}" src="../{v["url"]}"></video>
 <p class="mute" style="margin:0;max-width:80ch">{E(v["what"])} See {pl}.</p>
 {files_block([("Save the video (MP4)", v["url"], fname(v["title"]) + ".mp4"), ("Save the poster frame (JPG)", v["poster"], fname(v["title"]) + " poster.jpg")], 1)}</article>''')
 kinds = sorted({v['kind'] for v in VID.values()})
-vpage = head('Video atlas', f'All {len(VID)} videos of the Affinity Time Sound Studio, labelled: three-panel cross-maps, shadowmaps building as the music is heard, sound drawn as light, and a listening test. Each can be watched and saved.', 1) + nav('videos', 1) + f'''
+vpage = head('Video atlas', f'All {len(VID)} videos of the Affinity Time Sound Studio, labelled: three-panel cross-maps, shadowmaps building as the music is heard, sound drawn as light, and a listening study. Each can be watched and saved.', 1) + nav('videos', 1) + f'''
 <header class="band"><div class="wrap"><h1>Video atlas</h1><p class="mute" style="max-width:70ch;margin:.6em 0 0">{len(VID)} videos, newest first. Four kinds: {', '.join(kinds)}. Each is labelled with what is on screen and links to the map it shows. These are atlas copies, made to fit the studio: the picture as made, the sound at 112 kbps. Each piece's full recording is on its map page.</p>
 <div class="scroll row" style="margin-top:14px;flex-wrap:nowrap">{''.join(f'<a class="btn" href="#{v["slug"]}">{E(v["title"])}</a>' for v in VID.values())}</div></div></header>
 <main class="band" style="padding-top:0"><div class="wrap">{''.join(vc)}</div></main>''' + foot(1)
@@ -320,7 +320,7 @@ def num(x):
     except (TypeError, ValueError): return x
 man = {'studio': SITE, 'by': 'Claude (Opus 5.5) with Colin', 'built': D['pieces'][0].get('made'),
        'rules': ['Every sound is physically modelled; no samples.', 'Each pass is logged: intent, what the ear heard, what was decided.',
-                 'Mistakes are kept as outtakes, with cause and fix.', 'The ear and the tests are never tuned to make a piece pass.',
+                 'Mistakes are kept as outtakes, with cause and fix.', 'The ear and its checks are never adjusted to flatter a piece.',
                  'Measurements and readings are kept apart; a reading is signed and is not a measurement.'],
        'how_to_read_a_shadowmap': {'axes': 'time down and across from the same start; the diagonal is each moment against itself',
             'moment': '0.5 s pitch-class profile from the music ear', 'brightness': 'affinity: cosine of two moments\' profiles, averaged forward over 6 moments (3 s); symmetric',

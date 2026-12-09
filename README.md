@@ -29,7 +29,7 @@ recordings, videos and pictures (about 4 GB) are not here; they are on the studi
 | `models/` | the instruments and spaces, in JavaScript: `string.js`, `piano.js`, `cello.js`, `flute.js`, `gurdy.js`, `harmonica.js`, `percussion.js`, `syrinx.js` and `thrush.js` (a bird), `forest.js`, `room.js`, `singer.js` (the formant voice, v0.2), `voice/` (the physical voice, v1.0, being built), `score.js` (the score grammar) and the renderers |
 | `ear/` | the ears, in Python: `read_piece.py` (level and spectrum), `read_music.py` (notes, key, lines), `shadowmap.py`, `rays.py`, `crossmap.py`, `bird_ear.py`, and the calibrations |
 | `pieces/<slug>/` | each piece: `compose.js` (the composer's code), `log.json` (every pass: intent, heard, decided), the scores (`pass*.score.json`), and the ear's readings (`*.txt`, smaller `*.json`) |
-| `tests/` | each instrument's calibration scripts and their small results |
+| `bench/` | each instrument's calibration scripts and their small results |
 | `results/` | measurement tables (CSV) from the calibrations and analyses |
 | `share/` | the scripts behind the videos and the studio's pages (`site_pages.py`) |
 | `docs/` | `llms.txt` (a plain guide to the studio for AI readers) and `studio.json` (every piece, pass, outtake and calibration in one file). Their paths are relative to the studio page. |

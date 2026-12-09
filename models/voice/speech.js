@@ -17,12 +17,12 @@ const PLACE = { lips: [0, 0.45], teeth: [0.7, 0.2], labiodental: [0.3, 0.45], de
 // consonant: place(s) and target area (cm^2), voiced?, nasal?, kind; stops close (0), fricatives narrow, approximants open a little.
 // Fricative areas (v1.4, with jet losses, the incisors, the noise at their gap, and the tongue body): f and th at 0.1 cm^2, the area the noise strength was set at (their levels are then
 // readings); s and sh each set so its level against the vowel is the published one (Jongman, Wayland and Wong 2000), read off
-// a scan of level against area (tests/voice/fric_scan.sh). Their spectra are the test. (v1.0: f .100, th .150, s .112, sh .136; v1.1: s .184, sh .210; v1.2: s .205, sh .115; v1.3: s .254, sh .153.)
+// a scan of level against area (bench/voice/fric_scan.sh). Their spectra are the test. (v1.0: f .100, th .150, s .112, sh .136; v1.1: s .184, sh .210; v1.2: s .205, sh .115; v1.3: s .254, sh .153.)
 // The incisors (v1.2; sh and zh since v1.3): MRI does not see teeth, so the measured shapes have none. For s, z, sh, zh, t and
 // d, whose jaw rises to bring the tongue to the ridge, the upper and lower incisors leave a gap the jet must pass through 0.7 cm behind the lips
 // (0.4 cm^2: a choice; 0.35-0.6 cm^2 put /s/'s peak at 5-6 kHz, without them it sat at 4-5 kHz).
 const TEETH = 0.4;
-const CORONAL = new Set(['t', 'd', 'n', 's', 'z', 'sh', 'zh', 'ch', 'jh', 'th', 'dh', 'l']), CORONAL_BODY = 0.6;   // set so /d/'s locus equation slope is 0.54 (Sussman et al. 1991; tests/voice/locus_shapes.js)
+const CORONAL = new Set(['t', 'd', 'n', 's', 'z', 'sh', 'zh', 'ch', 'jh', 'th', 'dh', 'l']), CORONAL_BODY = 0.6;   // set so /d/'s locus equation slope is 0.54 (Sussman et al. 1991; bench/voice/locus_shapes.js)
 const C = {
   p: { at: [['lips', 0]], voiced: false, kind: 'stop', vot: 0.058 }, b: { at: [['lips', 0]], voiced: true, kind: 'stop' },
   t: { at: [['alveolar', 0], ['teeth', TEETH]], voiced: false, kind: 'stop', vot: 0.070 }, d: { at: [['alveolar', 0], ['teeth', TEETH]], voiced: true, kind: 'stop' },

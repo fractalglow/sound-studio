@@ -1,10 +1,10 @@
 """calibrate_piano.py: the piano model tested by the ear against answers known in advance.
-usage: python3 ear/calibrate_piano.py   (writes tests/piano/*.wav and tests/piano/calibration.json)"""
+usage: python3 ear/calibrate_piano.py   (writes bench/piano/*.wav and bench/piano/calibration.json)"""
 import json, math, os, subprocess, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(__file__))
 import ear
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); T = f'{R}/tests/piano'; os.makedirs(T, exist_ok=True)
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); T = f'{R}/bench/piano'; os.makedirs(T, exist_ok=True)
 params = json.loads(subprocess.run(['node', '-e', "const {pianoParams}=require('%s/models/piano.js');const o={};for(const m of [33,36,48,60,72,84,96])o[m]=pianoParams(m);console.log(JSON.stringify(o))" % R], capture_output=True, text=True, check=True).stdout)
 def render(name, events, length, pedal=None):
     sc = {'title': name, 'length': length, 'events': events, 'gain_db': 0}

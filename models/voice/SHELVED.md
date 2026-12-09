@@ -1,9 +1,9 @@
 # The physical voice: on the shelf at v1.5 (2026-12-08)
 
 Set aside by Colin's choice, to get back to the music. Nothing is deleted and nothing in the music depends on it: every
-piece is sung by **singer v0.2** (`models/singer.js`), the studio's voice. This folder, its tests (`tests/voice/`) and its
+piece is sung by **singer v0.2** (`models/singer.js`), the studio's voice. This folder, its tests (`bench/voice/`) and its
 notes (`README.md` here, outtakes voice 001-023) stay as they are, and run as they are. The shelved state is kept on
-GitHub as the branch `voice-lab-v1.5` (a tag could not be pushed from here).
+GitHub as the branch `voice-bench-v1.5` (first named `voice-lab-v1.5`, renamed 8 December 2026 when the studio set its laboratory words aside; the old name could not be deleted from here and points at the same commit) (a tag could not be pushed from here).
 
 ## What it is
 
@@ -34,5 +34,5 @@ Not yet good enough to use for words: a speech recognizer forced to choose among
    central /ɑ/ and see how much it costs.
 3. **Timing.** Segment durations and the flow between syllables are rough choices; speech needs them measured.
 
-Run it: `node tests/voice/say.js out.wav` (the sentence), `node tests/voice/cv_tokens.js dir` then
-`tests/voice/voice_read.py` (the syllable test), `node tests/voice/locus_shapes.js out.json` (locus equations).
+Run it: `node bench/voice/say.js out.wav` (the sentence), `node bench/voice/cv_tokens.js dir` then
+`bench/voice/voice_read.py` (the syllable test), `node bench/voice/locus_shapes.js out.json` (locus equations).
