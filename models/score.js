@@ -184,12 +184,30 @@ function renderScore(score, sr = 44100, opts = {}) {
       //     strings, loudest when the slide moves fastest. Its speed comes from where the slide is: a scale of 648 mm,
       //     the open string "open" (a note; else the plucked note is taken as open).
       //   the strings behind the slide are taken as muted by the fingers trailing it, as players do.
+      // string "slide2" (2026-12-08, after Colin: "short... a caricature of twangy. Slide guitar is graceful, and can bend
+      //   the notes"): the same string and slide, played as a slide player plays.
+      //   the hand moves the glass, and the pitch follows from where the glass is: between the points of "slide" the
+      //     slide's place on the neck x = 648 mm (1 - f_open/f) moves on a minimum-jerk path (Flash & Hogan 1985, the
+      //     smoothest a hand moves from rest to rest), not a straight line in cents. So a glide leaves slowly, speeds,
+      //     and settles into the note; a long glide covers its last cents slowest.
+      //   the vibrato is the hand rocking the glass along the neck by a distance, set to give "depth" cents at the note
+      //     it starts on (if the glass then travels, the same rock gives more cents higher up the neck); it waits ("after",
+      //     default 0.35 s) and grows over 0.6 s, as a held note opens out, and its rate and depth wander a little, as a
+      //     hand does (+-6 %, a choice).
+      //   the pluck is a fingertip, not a pick: struck further from the bridge (pos 0.27) with a longer contact (give
+      //     0.6 ms), choices for flesh against v0.1's pick (0.15, 0.09 ms).
+      //   the glass loses less: reflection 0.999 a trip, a choice by Colin's ear (0.995 left notes too short).
+      //   a note ends when the fingers come back down on the string: it dies over "release" s (default 0.4, to -60 dB),
+      //     not in v0.1's 30 ms fade.
+      const isSlide2 = String(e.version) === 'slide2';
+      if (isSlide2) e = { ...e, version: 'slide', pos: e.pos ?? 0.27, give: e.give ?? 0.6 };
       const isSlide = String(e.version) === 'slide', ver0 = isSlide ? '0.8' : String(e.version ?? '0.7'), bendable = ver0 === '0.8', ver = bendable ? '0.7' : ver0;
       if (!_SV[ver]) return warn(`event ${i}: no string version "${ver0}"`);
       const s = new _SV[ver](sr);
       s.pluck(f0, { pos: e.pos ?? 0.2, give: e.give ?? 0.09, vel: e.vel ?? 0.7, seed: e.seed ?? (7 + i) });
       const pan = Math.max(-1, Math.min(1, +e.pan || 0)), gl = Math.cos((pan + 1) * Math.PI / 4) * Math.SQRT2, gr = Math.sin((pan + 1) * Math.PI / 4) * Math.SQRT2;
-      const a = Math.round(t * sr), n = Math.min(N - a, Math.round((e.len ?? 6) * sr)), fade = Math.round(0.03 * sr);
+      const rel2 = isSlide2 ? Math.max(0.03, +(e.release ?? 0.4)) : 0;
+      const a = Math.round(t * sr), n = Math.min(N - a, Math.round(((e.len ?? 6) + rel2) * sr)), fade = Math.round(0.03 * sr), nHold = n - Math.round(rel2 * sr);
       const bsrc = isSlide ? (e.slide ?? [[0, 0]]) : e.bend;
       const bend = bendable && Array.isArray(bsrc) ? bsrc.filter(q => Array.isArray(q) && isFinite(q[0]) && isFinite(q[1])).sort((p, q) => p[0] - q[0]) : [];
       if (!bend.length) {
@@ -197,11 +215,27 @@ function renderScore(score, sr = 44100, opts = {}) {
       } else {
         const cAt = tt => { if (tt <= bend[0][0]) return bend[0][1]; if (tt >= bend[bend.length - 1][0]) return bend[bend.length - 1][1];
           for (let k = 1; k < bend.length; k++) if (tt <= bend[k][0]) { const [p0, x0] = bend[k - 1], [p1, x1] = bend[k]; return x0 + (x1 - x0) * (tt - p0) / ((p1 - p0) || 1); } };
-        const vib = isSlide ? { rate: 5.5, depth: 14, after: 0.12, ...(e.vib || {}) } : null;
-        const cents = tt => cAt(tt) + (vib && vib.depth ? vib.depth * Math.sin(2 * Math.PI * vib.rate * Math.max(0, tt - vib.after)) * Math.min(1, Math.max(0, (tt - vib.after) / 0.25)) : 0);
-        const maxR = 2 ** ((Math.max(0, ...bend.map(q => q[1])) + (vib ? Math.abs(vib.depth) : 0)) / 1200), src = new Float32Array(Math.ceil(n * maxR) + 8);
+        const vib = isSlide ? { rate: 5.5, depth: 14, after: isSlide2 ? 0.35 : 0.12, ...(e.vib || {}) } : null;
+        let cents = tt => cAt(tt) + (vib && vib.depth ? vib.depth * Math.sin(2 * Math.PI * vib.rate * Math.max(0, tt - vib.after)) * Math.min(1, Math.max(0, (tt - vib.after) / 0.25)) : 0);
+        if (isSlide2) {
+          const fO = e.open ? noteToHz(e.open) : f0, c0 = 1200 * Math.log2(f0 / fO), Lsc = 0.648;
+          const xOf = c => Lsc * (1 - 2 ** (-(c0 + c) / 1200)), cOf = x => -1200 * Math.log2(1 - Math.min(0.95, x) / Lsc) - c0;
+          const mj = u => u * u * u * (10 - 15 * u + 6 * u * u);          // minimum jerk, rest to rest
+          const xAt = tt => { if (tt <= bend[0][0]) return xOf(bend[0][1]); const z = bend[bend.length - 1]; if (tt >= z[0]) return xOf(z[1]);
+            for (let k = 1; k < bend.length; k++) if (tt <= bend[k][0]) { const [p0, c1] = bend[k - 1], [p1, c2] = bend[k], x1 = xOf(c1), x2 = xOf(c2); return x1 + (x2 - x1) * mj((tt - p0) / ((p1 - p0) || 1)); } };
+          let _vs = ((e.seed ?? 3) * 48271) % 2147483646 + 1; const vr = () => ((_vs = (_vs * 16807) % 2147483647) / 2147483647) * 2 - 1;
+          const wob = []; for (let k = 0; k < 64; k++) wob.push([vr(), vr()]);   // the hand's wander, one value a quarter second
+          const wAt = (tt, j) => { const q = tt / 0.25, k = Math.min(62, Math.floor(q)), u = q - k; return wob[k][j] + (wob[k + 1][j] - wob[k][j]) * (0.5 - 0.5 * Math.cos(Math.PI * u)); };
+          const dx = vib.depth ? xOf(cAt(vib.after + 0.6)) - xOf(cAt(vib.after + 0.6) - vib.depth) : 0;   // the rock, as a distance
+          let vph = 0, tPrev = 0;
+          cents = tt => { const x = xAt(tt); if (!dx) return cOf(x);
+            vph += 2 * Math.PI * vib.rate * (1 + 0.06 * wAt(tt, 0)) * (tt - tPrev); tPrev = tt;
+            const grow = Math.min(1, Math.max(0, (tt - vib.after) / 0.6)), e2 = grow * grow * (3 - 2 * grow);
+            return cOf(x + dx * (1 + 0.06 * wAt(tt, 1)) * e2 * Math.sin(vph)); };
+        }
+        const maxR = 2 ** ((Math.max(0, ...bend.map(q => q[1])) + (vib ? Math.abs(vib.depth) * (isSlide2 ? 2.5 : 1) : 0)) / 1200), src = new Float32Array(Math.ceil(n * maxR) + 8);
         for (let k = 0; k < src.length; k++) src[k] = s.tick();
-        const fOpen = isSlide ? (e.open ? noteToHz(e.open) : f0) : f0, wound = isSlide && (e.wound ?? fOpen < 196), lnR = Math.log(0.995); let _rs = ((e.seed ?? (7 + i)) * 7919) % 2147483646 + 1; const rs = () => ((_rs = (_rs * 16807) % 2147483647) / 2147483647) * 2 - 1;
+        const fOpen = isSlide ? (e.open ? noteToHz(e.open) : f0) : f0, wound = isSlide && (e.wound ?? fOpen < 196), lnR = Math.log(isSlide2 ? 0.999 : 0.995); let _rs = ((e.seed ?? (7 + i)) * 7919) % 2147483646 + 1; const rs = () => ((_rs = (_rs * 16807) % 2147483647) / 2147483647) * 2 - 1;
         let ph = 0, amp = 1, xPrev = null, nextTick = 0, tk = 0;
         for (let k = 0; k < n; k++) {
           const j = Math.floor(ph), u = ph - j, xm = src[Math.max(0, j - 1)], x0 = src[j], x1 = src[j + 1], x2 = src[j + 2];
@@ -215,7 +249,8 @@ function renderScore(score, sr = 44100, opts = {}) {
               y += g * 0.018 * (e.vel ?? 0.7) * tk * rs(); tk *= 0.86;           // each tick a short scrape (level a choice)
             }
           }
-          y *= (k > n - fade ? (n - k) / fade : 1); L[a + k] += y * gl; R[a + k] += y * gr;
+          y *= isSlide2 ? (k > nHold ? Math.exp(-6.91 * (k - nHold) / (n - nHold)) * (k > n - fade ? (n - k) / fade : 1) : 1) : (k > n - fade ? (n - k) / fade : 1);
+          L[a + k] += y * gl; R[a + k] += y * gr;
           ph += ratio;
         }
       }
