@@ -104,4 +104,28 @@ function nylonBodyApply(bus, sr, seed) {      // bridge force in, air out: the p
   for (let k = 0; k < n; k++) { z = (1 - lp) * out[k] + lp * z; out[k] = z; }
   return out;
 }
-if (typeof module !== 'undefined') module.exports = { NYLON, nylonPartials, nylonInto, nylonBody, nylonBodyApply };
+// The steel-string guitar's body (2026-12-09), for any steel string given a "guitar" name in a score: the modes Russell
+// measured on a 1960s Gibson Hummingbird dreadnought (59, 103, 188, 202, 223, 231, 262, 315, 385, 481, 749 Hz; their
+// weights, strongest where top and back move air through the sound hole, and Q 25: choices, as for slide2's body), then,
+// as for the nylon guitar, modes placed from the guitar's own seed from 800 Hz to 3 kHz about two per 100 Hz, Q 20 to 60,
+// falling above 600 Hz; a plain path 0.3 and a roll-off above 5 kHz (choices). A steel top is heavier-braced than a
+// classical one, but these weights are not measured; what they do is (bench/guitars/toolkit_read.py).
+function steelBody(seed = 1) {
+  let s = (seed * 69069 + 5) % 2147483647 || 1; const r = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+  const M = [[59, 25, 0.15], [103, 25, 1], [188, 25, 1], [202, 25, 1], [223, 25, 0.3], [231, 25, 0.3], [262, 25, 1], [315, 25, 0.3], [385, 25, 0.2], [481, 25, 0.25], [749, 25, 0.2]];
+  for (let fm = 800 + 50 * r(); fm < 3000; fm += 25 + 50 * r()) M.push([fm * (1 + 0.02 * (r() - 0.5)), 20 + 40 * r(), 0.2 * Math.sqrt(600 / fm) * (0.4 + 0.9 * r())]);
+  return M;
+}
+function guitarBodyApply(bus, sr, modes, direct, lpHz) {
+  const n = bus.length, out = new Float32Array(n);
+  for (let k = 0; k < n; k++) out[k] = direct * bus[k];
+  for (const [fm, Q, gm] of modes) {
+    const w = 2 * Math.PI * fm / sr, al = Math.sin(w) / (2 * Q), c = Math.cos(w); let x1 = 0, x2 = 0, y1 = 0, y2 = 0;
+    const b0 = al / (1 + al), a1 = 2 * c / (1 + al), a2 = (1 - al) / (1 + al);
+    for (let k = 0; k < n; k++) { const x = bus[k], y = b0 * (x - x2) + a1 * y1 - a2 * y2; x2 = x1; x1 = x; y2 = y1; y1 = y; out[k] += gm * y; }
+  }
+  const lp = Math.exp(-2 * Math.PI * lpHz / sr); let z = 0;
+  for (let k = 0; k < n; k++) { z = (1 - lp) * out[k] + lp * z; out[k] = z; }
+  return out;
+}
+if (typeof module !== 'undefined') module.exports = { NYLON, nylonPartials, nylonInto, nylonBody, nylonBodyApply, steelBody, guitarBodyApply };

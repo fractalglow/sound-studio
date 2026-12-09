@@ -24,6 +24,8 @@
 //   "place": "stage" | "gallery" | "mouth" | "cave". Without "room" the studio is dry, as before.
 // Nylon guitar (models/nylon.js): {"t": 0, "src": "nylon", "note": "E4", "len": 3, "vel": 0.6, "touch": "both"|"nail"|"flesh",
 //   "pluck_m": 0.12, "string": "G3", "guitar": "g1"}: every note of one "guitar" goes through that guitar's body.
+// Beats: "tempo": [[beat, bpm], ...] lets events give "b" and "len_b" in beats (see scoreClock). Shared chords:
+//   {"b": 0, "src": "share", "notes": ["A3", "C4", "E4"], "how": "together"|"roll"|"pass", "inst": "nylon"}: one note per player.
 // Unison: any string or nylon event (or phrase or strum) with "unison": 2 or 3 is played by that many players on as many
 //   guitars, each a little out of time and tune with the others (see expandScore); "players": [{...}, ...] changes one
 //   player's guitar ({"src": "string"} puts a steel guitar beside nylon ones); "part" names the line.
@@ -50,7 +52,7 @@ const _HRP = typeof harpInto !== 'undefined' ? { harpInto } : require('./harmoni
 const _PRC = typeof washboardInto !== 'undefined' ? { washboardInto, stompInto } : require('./percussion.js');
 const _FLU = typeof fluteInto !== 'undefined' ? { fluteInto } : require('./flute.js');
 const _ORG = typeof organInto !== 'undefined' ? { organInto, leslieRender } : require('./organ.js');
-const _NYL = typeof nylonInto !== 'undefined' ? { nylonInto, nylonBodyApply } : require('./nylon.js');
+const _NYL = typeof nylonInto !== 'undefined' ? { nylonInto, nylonBodyApply, steelBody, guitarBodyApply } : require('./nylon.js');
 
 function noteToHz(name, cents = 0) {
   const m = /^([A-Ga-g])([#b]?)(-?\d)$/.exec(String(name).trim());
@@ -96,13 +98,51 @@ function synthChord(name, octave = 3) {        // close voicing from the root in
   const root = (PCN.indexOf(m[1]) + (m[2] === '#' ? 1 : m[2] === 'b' ? -1 : 0) + 12) % 12, base = 12 * (octave + 1) + root;
   return [base - 12, ...QUAL[m[3] || ''].map(i => base + i)].map(n => PCN[n % 12] + (Math.floor(n / 12) - 1));
 }
+// Time in beats (2026-12-09): "tempo": [[beat, bpm], ...] at the top of a score (bpm moves in a straight line between the
+// points, holds before the first and after the last) lets any event give "b" (its beat) in place of "t", and "len_b"
+// (beats) in place of "len"; "dynamics_b": [[beat, dB], ...] in place of "dynamics". So a phrase can slow into its
+// arrival, and every note after it is placed by the slowing, without anyone working out the seconds.
+function scoreClock(tempo) {
+  if (!Array.isArray(tempo) || !tempo.length) return null;
+  const P = tempo.map(([b, v]) => [+b, Math.max(1, +v)]).sort((x, y) => x[0] - y[0]);
+  const bpm = b => { if (b <= P[0][0]) return P[0][1]; for (let k = 1; k < P.length; k++) if (b <= P[k][0]) { const [a, x] = P[k - 1], [c, y] = P[k]; return x + (y - x) * (b - a) / ((c - a) || 1); } return P.at(-1)[1]; };
+  const step = 1 / 96, cache = [0];
+  return b => { if (b <= 0) return b * 60 / bpm(0); const k = b / step, i = Math.floor(k);
+    while (cache.length <= i + 1) { const j = cache.length - 1, m = (j + 0.5) * step; cache.push(cache[j] + step * 60 / bpm(m)); }
+    return cache[i] + (cache[i + 1] - cache[i]) * (k - i); };
+}
 function expandScore(score, warn) {
-  const out = [], dyn = Array.isArray(score.dynamics) ? score.dynamics : null;
+  const out = [], clock = scoreClock(score.tempo);
+  let dyn = Array.isArray(score.dynamics) ? score.dynamics : null;
+  if (clock && Array.isArray(score.dynamics_b)) dyn = score.dynamics_b.map(([b, d]) => [clock(+b), +d]);
   const dynAt = t => { if (!dyn || !dyn.length) return 0; if (t <= dyn[0][0]) return dyn[0][1];
     for (let k = 1; k < dyn.length; k++) if (t <= dyn[k][0]) { const [a, x] = dyn[k - 1], [b, y] = dyn[k]; return x + (y - x) * (t - a) / ((b - a) || 1); }
     return dyn.at(-1)[1]; };
-  const one = (e, off, gdb, where) => {
+  const one = (e, off, gdb, where, offb = 0) => {
+    if (e.b !== undefined) { if (!clock) warn(`${where}: "b" needs a "tempo" at the top of the score`);
+      else { const b0 = +e.b + offb, t0 = clock(b0); e = { ...e, t: t0 - off, ...(e.len_b !== undefined ? { len: clock(b0 + +e.len_b) - t0 } : {}), ...(e.gap_b !== undefined ? { gap: clock(b0 + +e.gap_b) - t0 } : {}) }; } }
     const t = (+e.t || 0) + off, g = (+e.gain_db || 0) + gdb;
+    if (e.src === 'share') {
+      // A chord shared among players (2026-12-09): each player holds one note, on a guitar of their own.
+      //   "notes": one per player, "guitars": their names (default g1 g2 g3 ...), "inst": "nylon" | "string" (or one per
+      //   player in "insts"), "how": "together" (struck at once, each player a little off: sd "share_ms", default 12 ms,
+      //   as unison), "roll" (one after another, "gap" s apart, default 0.05), "pass" (one after another, "gap" default
+      //   0.3 s, each ringing on to the chord's end); "dir": "down" plays the last player first; "pans": one per player.
+      const ns = Array.isArray(e.notes) ? e.notes : [], how = String(e.how || 'together');
+      if (!ns.length) { warn(`${where}: share needs "notes"`); return; }
+      const gs = Array.isArray(e.guitars) ? e.guitars : ns.map((_, j) => `g${j + 1}`);
+      let sd = ((+e.seed || 5) * 7919 + Math.round(t * 1000)) % 2147483646 + 1;
+      const u = () => ((sd = (sd * 16807) % 2147483647) / 2147483647), gauss = () => Math.sqrt(-2 * Math.log(u() + 1e-12)) * Math.cos(2 * Math.PI * u());
+      const gap = how === 'together' ? 0 : (e.gap !== undefined ? +e.gap : how === 'roll' ? 0.05 : 0.3), order = ns.map((_, j) => j);
+      if (e.dir === 'down') order.reverse();
+      const total = e.len ?? 3;
+      order.forEach((j, k) => {
+        const dt = how === 'together' ? (e.share_ms ?? 12) / 1000 * gauss() : k * gap, inst = Array.isArray(e.insts) && e.insts[j] ? e.insts[j] : (e.inst || 'nylon');
+        out.push({ ...e, src: inst, t: Math.max(0, t + dt), note: ns[j], guitar: gs[j], len: Math.max(0.2, total - Math.max(0, dt)), gain_db: g,
+          pan: Array.isArray(e.pans) && e.pans[j] !== undefined ? e.pans[j] : e.pan, seed: (+e.seed || 5) * 10 + j, notes: undefined, guitars: undefined, insts: undefined, pans: undefined, how: undefined, gap: undefined, inst: undefined, share_ms: undefined });
+      });
+      return;
+    }
     if (e.src === 'phrase') {
       const bpm = +e.bpm || 90, beat = 60 / bpm; let u = t, prev = null;
       String(e.notes || '').trim().split(/\s+/).forEach((tok, j) => {
@@ -139,7 +179,7 @@ function expandScore(score, warn) {
   (Array.isArray(score.form) ? score.form : []).forEach((f, i) => {
     const S = secs[f.section];
     if (!Array.isArray(S)) { warn(`form ${i}: no section "${f.section}"`); return; }
-    S.forEach((e, j) => one(e, +f.t || 0, +f.gain_db || 0, `section ${f.section} event ${j}`));
+    S.forEach((e, j) => one(e, f.b !== undefined && clock ? 0 : +f.t || 0, +f.gain_db || 0, `section ${f.section} event ${j}`, +f.b || 0));
   });
   if (dyn) out.forEach(e => { e.gain_db = (+e.gain_db || 0) + dynAt(+e.t || 0); });
   return unisonExpand(out, warn);
@@ -172,7 +212,7 @@ function unisonExpand(evs, warn) {
       const pl = Array.isArray(e.players) && e.players[j] ? e.players[j] : {}, src = pl.src ?? e.src;
       const pan = Math.max(-1, Math.min(1, (+e.pan || 0) + (n === 2 ? (j ? 0.5 : -0.5) : (j - 1) * 0.5)));
       const ev = { ...e, ...pl, src, t: Math.max(0, +e.t + off[Math.round(+e.t * 1000)][j]), cents: (+e.cents || 0) + tune[j] + g(), vel: (e.vel ?? (src === 'nylon' ? 0.6 : 0.7)) * (1 + 0.08 * g()),
-        pan, seed: (e.seed ?? 31) + 1000 * (j + 1), guitar: `${part}#${j + 1}`, guitar_seed: (+e.unison_seed || 7) * 10 + j + 1, unison: undefined, players: undefined, player: j + 1 };
+        pan, seed: (e.seed ?? 31) + 1000 * (j + 1), guitar: Array.isArray(e.guitars) && e.guitars[j] ? e.guitars[j] : `${part}#${j + 1}`, guitar_seed: (+e.unison_seed || 7) * 10 + j + 1, unison: undefined, players: undefined, guitars: undefined, player: j + 1 };
       if (src === 'nylon') ev.pluck_m = (e.pluck_m ?? 0.12) * (1 + 0.1 * g()); else ev.pos = (e.pos ?? 0.2) * (1 + 0.1 * g());
       out.push(ev);
     }
@@ -200,8 +240,14 @@ function renderScore(score, sr = 44100, opts = {}) {
   const organBus = {}, leslieTimeline = [], nylonBus = {};   // nylonBus: one per guitar, through its body after the events   // the organ's notes all go through one rotating loudspeaker (models/organ.js)
   const pedal = (Array.isArray(score.pedal) ? score.pedal : []).filter(p => Array.isArray(p) && p[1] > p[0]);
   const pedalUntil = (t0, rel) => { let u = rel; for (const [a, b] of pedal) if (a <= u && u < b) u = b; return u; };   // dampers fall when key and pedal are both up
+  const steelBus = {}; let scratch = null;   // a steel string with a "guitar" name sounds through that guitar's body
   events.forEach((e, i) => {
-    const t = +e.t, { L, R } = stem(placeOf(e));
+    const t = +e.t; let { L, R } = stem(placeOf(e));
+    if (e.src === 'string' && e.guitar !== undefined && String(e.version) !== 'slide2' && e.body !== false) {
+      const key = String(e.guitar), b = steelBus[key] || (steelBus[key] = { buf: new Float32Array(N), pan: +e.pan || 0, place: placeOf(e),
+        seed: +e.guitar_seed || [...key].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 100003, 11) });
+      L = b.buf; R = scratch || (scratch = new Float32Array(N)); e = { ...e, pan: -1 };   // all into the left: the bus is mono, panned after its body
+    }
     if (!(t >= 0 && t < total)) return warn(`event ${i} at t=${e.t} is outside 0..${total} s; skipped`);
     const f0 = e.f0 ? +e.f0 : e.note ? noteToHz(e.note, +e.cents || 0) : null;
     const g = 10 ** ((+e.gain_db || 0) / 20);
@@ -381,6 +427,10 @@ function renderScore(score, sr = 44100, opts = {}) {
     } else if (e.src === 'leslie') { leslieTimeline.push({ t, speed: String(e.speed || 'slow') });
     } else warn(`event ${i}: unknown src "${e.src}" (try string, nylon, stone, drop, synth, gurdy, piano, cello, flute, bird, sing, harp, washboard, stomp, organ, leslie, phrase, strum)`);
   });
+  for (const b of Object.values(steelBus)) {             // each steel guitar's body (its notes came in at pan -1, x sqrt 2)
+    const o = _NYL.guitarBodyApply(b.buf, sr, _NYL.steelBody(b.seed), 0.3, 5000), { L, R } = stem(b.place), pan = Math.max(-1, Math.min(1, b.pan));
+    const gl = Math.cos((pan + 1) * Math.PI / 4), gr = Math.sin((pan + 1) * Math.PI / 4);
+    for (let k = 0; k < N; k++) { L[k] += o[k] * gl; R[k] += o[k] * gr; } }
   for (const b of Object.values(nylonBus)) {             // each guitar's body, then its place in the stereo field
     const o = _NYL.nylonBodyApply(b.buf, sr, b.seed), { L, R } = stem(b.place), pan = Math.max(-1, Math.min(1, b.pan));
     const gl = Math.cos((pan + 1) * Math.PI / 4) * Math.SQRT2, gr = Math.sin((pan + 1) * Math.PI / 4) * Math.SQRT2;
