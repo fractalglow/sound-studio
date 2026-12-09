@@ -23,19 +23,22 @@ FORM.forEach((c, b) => { const t = T0 + b * BAR, x = CH[c], last = b === FORM.le
 ev.push({ t: T0, src: 'leslie', speed: 'slow' }, { t: T0 + 8 * BAR, src: 'leslie', speed: 'fast' }, { t: T0 + 10 * BAR, src: 'leslie', speed: 'slow' });
 // the slide: what it means to play, bar and beat; the player decides where the glass goes
 const at = (bar, beat) => bar * BAR + beat * B;
-const I = (bar, beat, note, how, hold, o = {}) => ({ t: at(bar, beat), note, how, hold: hold * B, ...o });
+const I = (bar, beat, note, how, hold, o = {}) => ({ t: at(bar, beat), note, how, hold: hold * B, ...o, ...(o.glide ? { glide: o.glide * B } : {}) });
+// (2026-12-08, Colin: "more slide notes which sustain for at least several beats, and in ascending and descending order")
+// long notes, two to four beats; slow climbs and slow falls between them, glides of half a beat to two beats
 const intents = [
-  I(0, 1.5, 'B4', 'land', 0.75), I(0, 2.25, 'D5', 'pass', 0.75, { pluck: false }), I(0, 3, 'E5', 'lean', 2.5, { pluck: false, vib: 12 }),
-  I(1, 1.5, 'D5', 'pass', 0.5, { pluck: false }), I(1, 2, 'B4', 'land', 2, { pluck: false, vib: 10 }),
-  I(2, 0, 'G4', 'blue', 2.5, { resolve: 'G#4', vel: 0.62 }), I(2, 3, 'E4', 'land', 4, { pluck: false, vib: 12 }),
-  I(4, 0.5, 'C#5', 'lean', 1.5, { vel: 0.62 }), I(4, 2, 'E5', 'land', 2, { pluck: false, vib: 10 }),
-  I(5, 0.5, 'A4', 'land', 1), I(5, 1.5, 'C#5', 'pass', 0.5, { pluck: false }), I(5, 2, 'A4', 'land', 2, { pluck: false, vib: 12 }),
-  I(6, 0, 'B4', 'land', 1), I(6, 1, 'G4', 'blue', 1, { pluck: false }), I(6, 2, 'E4', 'land', 4.5, { pluck: false, vib: 12 }),
-  I(7, 3.25, 'B4', 'land', 0.75, { vel: 0.55 }), I(8, 0, 'D#5', 'lean', 2, { pluck: false, vib: 12 }), I(8, 2, 'B4', 'land', 2, { pluck: false, vib: 10 }),
-  I(9, 0, 'C#5', 'land', 1), I(9, 1, 'A4', 'land', 1, { pluck: false }), I(9, 2, 'G4', 'land', 2, { pluck: false, vib: 10 }),
-  I(10, 0, null, 'land', 4, { chord: 1200, vel: 0.5, vib: 12 }),
-  I(11, 0, null, 'land', 3.25, { chord: 700, strings: ['G#3', 'B3', 'E4'], vel: 0.5, vib: 10 }),
-  I(11, 3.5, null, 'pass', 0.5, { chord: 1100, vel: 0.5 }), I(12, 0, null, 'land', 6, { chord: 1200, pluck: false, vib: 14 }),
+  I(0, 0, 'A4', 'pass', 0.25, { vel: 0.62 }), I(0, 0.5, 'B4', 'land', 3.5, { pluck: false, glide: 0.4, vib: 12 }),          // in from below, held
+  I(1, 1.5, 'E5', 'land', 2.5, { pluck: false, glide: 1.5, vib: 14 }),                                                       // a slow climb to E
+  I(2, 0, 'D5', 'land', 2, { pluck: false, glide: 0.5, vib: 10 }), I(2, 2, 'B4', 'land', 2, { pluck: false, glide: 0.75, vib: 12 }),   // and down
+  I(3, 0, 'G4', 'blue', 2, { pluck: false, glide: 0.75, resolve: 'G#4' }), I(3, 2.5, 'E4', 'land', 3.5, { pluck: false, glide: 1, vib: 12 }),
+  I(4, 2, 'A4', 'land', 1, { glide: 1, vel: 0.6 }), I(4, 3.5, 'C#5', 'lean', 2.5, { pluck: false, glide: 1, vib: 12 }),     // up over the A chord
+  I(5, 2.5, 'E5', 'land', 3.5, { pluck: false, glide: 1, vib: 14 }),
+  I(6, 2, 'G4', 'blue', 2, { pluck: false, glide: 2 }), I(7, 0, 'E4', 'land', 3, { pluck: false, glide: 1, vib: 12 }),   // a long fall to the blue G, home to E
+  I(8, 0, 'D#5', 'lean', 3, { glide: 1, vel: 0.62, vib: 12 }), I(9, 0, 'E5', 'land', 1.5, { pluck: false, glide: 1, vib: 10 }),   // climbing over B7 into A7
+  I(9, 2.5, 'C#5', 'land', 1.5, { pluck: false, glide: 1, vib: 10 }),
+  I(10, 0, null, 'land', 4, { chord: 1200, glide: 0.75, vel: 0.5, vib: 12 }),                                                 // the E chord at the twelfth
+  I(11, 1, null, 'land', 2.5, { chord: 700, pluck: false, glide: 1.5, vib: 10 }),                                            // the whole chord slides down to B
+  I(11, 3.5, null, 'pass', 0.5, { chord: 1100, vel: 0.5 }), I(12, 0, null, 'land', 6, { chord: 1200, pluck: false, glide: 0.4, vib: 14 }),
 ];
 const sp = slidePlayer({ intents, context: ctx, t0: T0, start: 600, seed: 5, deaf, tone: { body: true, pol2: true, glass: 1, give: 0.25, pan: 0.25 } });
 ev.push(...sp.events);

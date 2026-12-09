@@ -22,6 +22,11 @@
 //         against the chord, then rest.
 //   blue: held where it is aimed (no correcting), however it beats; with "resolve": a note, it then creeps there and
 //         settles by ear.
+// Glides: "glide": s, the hand travels that long to the note, plucked as it sets out if plucked at all (else 0.10 s ahead,
+// at its own speed); the target moves on a minimum-jerk path and the hand follows it.
+// Long notes (held 1.4 s or more): when the strings under the note have fallen to 0.1 of their pluck (-20 dB, about
+// every two beats here), the player picks them again where the glass is, a little softer than the first pluck (x 0.85),
+// as players keep a slide note going on an acoustic. (First tried at 0.3, -10 dB: a pick every 0.8 s, the note chopped.)
 // Vibrato: on notes held 0.6 s or more, from 0.35 s, growing over 0.5 s, about the settled place ("vib" cents, default 10).
 // Strings, chosen as the hand sets out: a plucked note goes on the string under the glass whose place for it is nearest
 // the hand (or "string"); a note not plucked ("pluck": false) is carried by the string still ringing whose place is nearest,
@@ -83,10 +88,10 @@ function slidePlayer(o) {
   const path = []; let r = p, k = 0, nextListen = Infinity, cur = null;
   const events = []; let curLog = null, step = 0, vph = 0, vibFrom = Infinity, vibTo = -Infinity, vibDepth = 0, settled = null;
   for (let t = (plan.length ? plan[0].t - 0.3 : 0); t < tEnd; t += dt) {
-    while (k < plan.length && t >= plan[k].t - 0.10) {       // set out for the next note
+    while (k < plan.length && t >= plan[k].t - (plan[k].glide ?? 0.10)) {   // set out for the next note
       const n = plan[k]; cur = n; k++; Object.assign(n, resolve(n, n.t));
       if (curLog && settled !== null) curLog.settled = +settled.toFixed(1);
-      n.target0 = n.aim + n.err + (n.how === 'lean' ? (n.lean ?? 25) : 0); r = n.target0; settled = null;
+      n.target0 = n.aim + n.err + (n.how === 'lean' ? (n.lean ?? 25) : 0); n.from = p; n.tSet = t; r = n.glide ? p : n.target0; settled = null;
       nextListen = o.deaf || n.how === 'pass' ? Infinity : n.how === 'lean' ? n.t + 0.5 * (n.hold ?? 1) : n.how === 'blue' ? (n.resolve ? n.t + 0.6 * (n.hold ?? 1) : Infinity) : n.t + 0.18;
       vibFrom = (n.hold ?? 1) >= 0.6 ? n.t + 0.35 : Infinity; vibDepth = n.vib ?? 10;
       // the fingers: damp what would beat at the new place, and the strings about to be plucked
@@ -101,18 +106,28 @@ function slidePlayer(o) {
         if (damp || levelOf(s, n.t) < 0.01) { s.ev.len = +Math.max(0.05, n.t - 0.02 - (s.ev.t - (o.t0 ?? 0))).toFixed(3); s.ev.release = again ? 0.06 : 0.15;
           if (damp && !again) log.push({ t: +n.t.toFixed(2), damped: s.string, why: s.why }); ring.splice(ring.indexOf(s), 1); }
       }
-      if (pluck) for (const sname of n.strings) { const ev = { t: +((o.t0 ?? 0) + n.t).toFixed(4), src: 'string', version: 'slide2', note: sname, open: sname,
+      const tp = n.glide ? t : n.t;                            // plucked, then slid: a slow glide is plucked as it sets out
+      if (pluck) for (const sname of n.strings) { const ev = { t: +((o.t0 ?? 0) + tp).toFixed(4), src: 'string', version: 'slide2', note: sname, open: sname,
           cents: OPEN[sname], open_cents: OPEN[sname], hand: 'sampled', len: 8, release: 0.3, vel: n.vel ?? 0.6, vib: { depth: 0 }, seed: 300 + events.length, ...(o.tone || {}) };
-        events.push(ev); ring.push({ string: sname, t0: n.t, vel: n.vel ?? 0.6, ev }); }
+        events.push(ev); ring.push({ string: sname, t0: tp, vel: n.vel ?? 0.6, vel0: n.vel ?? 0.6, ev }); }
       log.push(curLog = { t: +n.t.toFixed(2), note: n.note ?? `chord at ${n.aim.toFixed(0)}`, how: n.how ?? 'land', ...(n.repluck ? { replucked: 'the string had died away' } : {}), on: n.strings.join('+'), aim: +n.aim.toFixed(1), set_out_for: +n.target0.toFixed(1) });
     }
     if (cur && t >= nextListen) {                             // listen, and move toward where it beats least
       const toward = cur.how === 'blue' && cur.resolve ? 1200 * Math.log2(spHz(cur.resolve) / openHz(cur.strings[0])) : cur.aim;
       r = sweet(toward, t); settled = r; nextListen = t + 0.2;
     }
+    if (cur && cur.glide && t < cur.t) { const u = Math.min(1, (t - cur.tSet) / ((cur.t - cur.tSet) || 1)); r = cur.from + (cur.target0 - cur.from) * u * u * u * (10 - 15 * u + 6 * u * u); }
+    if (cur && t >= cur.t + 0.3 && t < cur.t + (cur.hold ?? 1) - 0.5 && (cur.hold ?? 1) >= (o.sustainFrom ?? 1.4) && !o.deaf_sustain) {   // keep a long note going
+      const sts = ring.filter(q => cur.strings.includes(q.string));
+      if (sts.length && sts.every(q => levelOf(q, t) < 0.1 * q.vel0 && t - q.t0 > 1.0)) {
+        for (const st of sts) { st.ev.len = +Math.max(0.05, t - 0.01 - (st.ev.t - (o.t0 ?? 0))).toFixed(3); st.ev.release = 0.05; ring.splice(ring.indexOf(st), 1);
+          const vel = +(st.vel0 * 0.85).toFixed(3), ev = { ...st.ev, t: +((o.t0 ?? 0) + t).toFixed(4), len: 8, release: 0.3, vel, seed: 300 + events.length };
+          events.push(ev); ring.push({ string: st.string, t0: t, vel, vel0: st.vel0, ev }); }
+        log.push({ t: +t.toFixed(2), repicked: sts.map(q => q.string).join('+'), under: cur.note ?? 'chord' }); }
+    }
     const a = W * W * (r - p) - 2 * Z * W * v; v += a * dt; p += v * dt;
     let vib = 0;
-    if (t >= vibFrom && (k >= plan.length || t < plan[k].t - 0.10)) { const g = Math.min(1, (t - vibFrom) / 0.5); vph += 2 * Math.PI * 5.3 * (1 + 0.05 * Math.sin(t * 1.7)) * dt; vib = vibDepth * g * g * (3 - 2 * g) * Math.sin(vph); }
+    if (t >= vibFrom && (k >= plan.length || t < plan[k].t - (plan[k].glide ?? 0.10))) { const g = Math.min(1, (t - vibFrom) / 0.5); vph += 2 * Math.PI * 5.3 * (1 + 0.05 * Math.sin(t * 1.7)) * dt; vib = vibDepth * g * g * (3 - 2 * g) * Math.sin(vph); }
     else vph = 0;
     if (step++ % 2 === 0) path.push([+t.toFixed(3), +(p + vib).toFixed(2)]);
   }
