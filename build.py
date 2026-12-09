@@ -309,7 +309,7 @@ def record_score(path, name):
         if not os.path.exists(cached):
             wav = f'{R}/cache/audio/tmp_{name}_{where}.wav'
             subprocess.run(['node', f'{R}/models/render_score.js', path, wav, 'middle' if where == 'forest' else where], check=True, capture_output=True)
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav, '-codec:a', 'libmp3lame', '-b:a', '128k', cached], check=True)
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav, '-codec:a', 'libmp3lame', '-b:a', '96k' if where == 'dry' else '128k', cached], check=True)   # dry copies at 96k since 2026-12-09: the page reached its 256 MiB limit
             os.remove(wav)
         shutil.copy(cached, f'{S}/audio/{name}_{where}.mp3'); out[where] = {'url': f'audio/{name}_{where}.mp3', 'key': key}
     return out
