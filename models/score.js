@@ -209,6 +209,8 @@ function renderScore(score, sr = 44100, opts = {}) {
       //   "pol2": true: the string swings in two directions. The pluck sends some of it along the top, not into it; that
       //     part pushes the bridge less, so it lasts longer (T60 x 1.6) and sits 2 cents apart (the bridge is stiffer
       //     one way than the other): heard as the note blooming and slowly beating. Share 0.5: choices.
+      //   "open_cents": the open string's tuning off equal temperament, for strings tuned by ear (open E's G# string sits
+      //     -13.7 cents, a pure 5:4 above E).
       //   "unstopped": true: a string the glass does not touch (the thumb's open bass strings), so no loss to it.
       //   "glass": level: the glass rubbing along a plain string while it moves, a hiss in 1.5-6 kHz that grows with its
       //     speed (full at 0.3 m/s); 1 = 0.006 x vel, a choice.
@@ -231,11 +233,13 @@ function renderScore(score, sr = 44100, opts = {}) {
         const vib = isSlide ? { rate: 5.5, depth: 14, after: isSlide2 ? 0.35 : 0.12, ...(e.vib || {}) } : null;
         let cents = tt => cAt(tt) + (vib && vib.depth ? vib.depth * Math.sin(2 * Math.PI * vib.rate * Math.max(0, tt - vib.after)) * Math.min(1, Math.max(0, (tt - vib.after) / 0.25)) : 0);
         if (isSlide2) {
-          const fO = e.open ? noteToHz(e.open) : f0, c0 = 1200 * Math.log2(f0 / fO), Lsc = 0.648;
+          const fO = e.open ? noteToHz(e.open, +e.open_cents || 0) : f0, c0 = 1200 * Math.log2(f0 / fO), Lsc = 0.648;
           const xOf = c => Lsc * (1 - 2 ** (-(c0 + c) / 1200)), cOf = x => -1200 * Math.log2(1 - Math.min(0.95, x) / Lsc) - c0;
           const mj = u => u * u * u * (10 - 15 * u + 6 * u * u);          // minimum jerk, rest to rest
+          let kc = 1; const sampled = e.hand === 'sampled';               // "hand": "sampled": the path is a hand already moving (models/slideplayer.js), read straight between its points                                                       // a cursor: the path is read forward, sample by sample
           const xAt = tt => { if (tt <= bend[0][0]) return xOf(bend[0][1]); const z = bend[bend.length - 1]; if (tt >= z[0]) return xOf(z[1]);
-            for (let k = 1; k < bend.length; k++) if (tt <= bend[k][0]) { const [p0, c1] = bend[k - 1], [p1, c2] = bend[k], x1 = xOf(c1), x2 = xOf(c2); return x1 + (x2 - x1) * mj((tt - p0) / ((p1 - p0) || 1)); } };
+            while (kc < bend.length - 1 && tt > bend[kc][0]) kc++; while (kc > 1 && tt <= bend[kc - 1][0]) kc--;
+            const [p0, c1] = bend[kc - 1], [p1, c2] = bend[kc], x1 = xOf(c1), x2 = xOf(c2); const u = (tt - p0) / ((p1 - p0) || 1); return x1 + (x2 - x1) * (sampled ? u : mj(u)); };
           let _vs = ((e.seed ?? 3) * 48271) % 2147483646 + 1; const vr = () => ((_vs = (_vs * 16807) % 2147483647) / 2147483647) * 2 - 1;
           const wob = []; for (let k = 0; k < 64; k++) wob.push([vr(), vr()]);   // the hand's wander, one value a quarter second
           const wAt = (tt, j) => { const q = tt / 0.25, k = Math.min(62, Math.floor(q)), u = q - k; return wob[k][j] + (wob[k + 1][j] - wob[k][j]) * (0.5 - 0.5 * Math.cos(Math.PI * u)); };
@@ -250,7 +254,7 @@ function renderScore(score, sr = 44100, opts = {}) {
         const s2 = isSlide2 && e.pol2 ? new _SV[ver](sr) : null;
         if (s2) s2.pluck(f0 * 2 ** (2 / 1200), { pos: e.pos, give: e.give, vel: (e.vel ?? 0.7) * 0.5, seed: (e.seed ?? (7 + i)) + 101, t60: 7 * Math.pow(82.4069 / f0, 0.35) * 1.6 });
         for (let k = 0; k < src.length; k++) src[k] = s.tick() + (s2 ? s2.tick() : 0);
-        const fOpen = isSlide ? (e.open ? noteToHz(e.open) : f0) : f0, wound = isSlide && (e.wound ?? fOpen < 196), lnR = Math.log(isSlide2 ? (e.unstopped ? 1 : 0.999) : 0.995); let _rs = ((e.seed ?? (7 + i)) * 7919) % 2147483646 + 1; const rs = () => ((_rs = (_rs * 16807) % 2147483647) / 2147483647) * 2 - 1;
+        const fOpen = isSlide ? (e.open ? noteToHz(e.open, isSlide2 ? +e.open_cents || 0 : 0) : f0) : f0, wound = isSlide && (e.wound ?? fOpen < 196), lnR = Math.log(isSlide2 ? (e.unstopped ? 1 : 0.999) : 0.995); let _rs = ((e.seed ?? (7 + i)) * 7919) % 2147483646 + 1; const rs = () => ((_rs = (_rs * 16807) % 2147483647) / 2147483647) * 2 - 1;
         let ph = 0, amp = 1, xPrev = null, nextTick = 0, tk = 0;
         const tmp = isSlide2 && e.body ? new Float32Array(n) : null, glass = isSlide2 ? +(e.glass || 0) : 0;
         let gx = xPrev, gb1 = 0, gb2 = 0, gy1 = 0, gy2 = 0; const gw = 2 * Math.PI * 3000 / sr, gq = 0.7, gal = Math.sin(gw) / (2 * gq);
