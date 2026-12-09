@@ -1,0 +1,19 @@
+RAYS: What Is Under the Surface
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 29 sounds (19 pure, short, 6 harmonic, 3 pure, long, 1 struck), A4 to E7, 79% in key, median step 3.5. MELODY.
+  0:01.9 A4  0:02.9 C5  0:05.7 A5  0:11.5 G5  0:28.8 A#5  0:35.0 B5  0:39.7 E5  0:40.6 A5  0:43.5 G5  1:15.3 G5  1:20.6 C#6  1:23.1 G#5  2:10.8 F#5  2:12.7 E6  2:16.2 A6  2:17.1 E7 ...
+From below: 9 sounds (8 harmonic, 1 struck), F2 to G2, 11% in key, median step 0.5. Not melody: 11% in key, no more than chance would give (p = 1.00).
+  0:00.0 G2  0:05.7 F2  0:20.2 F2  0:40.6 F2  2:09.9 G2  2:24.2 G2  2:26.6 F#2  2:36.2 G2  2:38.6 G2
+From the left: 18 sounds (11 harmonic, 3 pure, long, 2 struck, 2 pure, short), E4 to A5, 67% in key, median step 3. Not melody: 67% in key, no more than chance would give (p = 0.32).
+  0:00.0 F4  0:01.9 A4  0:02.9 C5  0:05.7 A5  0:10.5 A4  0:13.3 E4  0:19.3 A4  0:27.8 C5  0:28.8 B4  0:37.9 C5  0:40.6 A5  0:43.5 G5  1:23.1 G#5  2:17.1 A5  2:17.7 G5  2:22.2 E5 ...
+From the right: 31 sounds (28 harmonic, 2 pure, short, 1 pure, long), F4 to E5, 90% in key, median step 2. MELODY.
+  0:01.9 A4  0:02.9 C5  0:04.8 B4  0:08.6 F4  0:11.4 G4  0:22.1 D5  0:23.1 E5  0:25.9 D5  0:28.9 B4  0:45.8 E5  0:48.2 D5  1:12.0 D5  1:18.7 B4  1:27.2 B4  1:30.8 D5  1:39.2 D5 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 21%
+  from above / from the right: 3%
+  from below / from the left: 0%
+  from below / from the right: 0%
+  from the left / from the right: 4%

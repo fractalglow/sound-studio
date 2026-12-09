@@ -457,4 +457,4 @@ function renderScore(score, sr = 44100, opts = {}) {
   return { L, R, sr, said, peak, gain };
 }
 
-if (typeof module !== 'undefined') module.exports = { renderScore, noteToHz, expandScore, chordNotes, synthChord };
+if (typeof module !== 'undefined') module.exports = { renderScore, noteToHz, expandScore, chordNotes, synthChord, scoreClock };
