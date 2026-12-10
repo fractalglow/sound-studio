@@ -1,0 +1,19 @@
+RAYS: What We Hear in Each Other
+Heard from 4 vantage points. Rays v0.1; definitions in the file's header. Measurements and stated rules only.
+
+From above: 434 sounds (424 pure, short, 10 harmonic), G5 to G7, 94% in key, median step 0. MELODY.
+  0:03.2 E6  0:03.3 A5  0:04.2 G6  0:04.4 G6  0:04.4 G6  0:04.5 G6  0:04.6 G6  0:06.7 G#6  0:07.4 F#6  0:07.8 D#6  0:10.2 F#6  0:12.5 F6  0:13.1 F6  0:13.5 F#6  0:14.0 C#6  0:14.6 D#6 ...
+From below: 15 sounds (14 harmonic, 1 pure, long), A#2 to F4, 67% in key, median step 3. Not melody: 67% in key, no more than chance would give (p = 0.62).
+  0:00.9 D4  0:05.5 D3  0:06.3 A#2  0:19.5 E3  0:27.8 F4  2:07.0 B3  3:12.6 D#3  3:15.7 F3  3:17.5 B3  3:17.8 C4  3:21.0 B3  3:31.3 C4  3:37.3 B3  3:55.9 C4  3:57.9 C4
+From the left: 109 sounds (88 pure, short, 21 harmonic), B3 to F6, 86% in key, median step 0. MELODY.
+  0:00.9 D4  0:02.4 F4  0:03.2 A4  0:03.3 A5  0:13.1 F6  0:13.4 A5  0:19.4 E6  0:21.4 A5  0:21.7 A5  0:27.6 G5  0:27.8 G5  0:28.7 G5  0:29.6 G5  0:29.9 G5  0:30.0 G5  0:30.1 G5 ...
+From the right: 80 sounds (66 pure, short, 14 harmonic), D4 to A5, 80% in key, median step 0. Not melody: only 2 pitch class(es) carry 8%+.
+  0:00.9 D4  0:02.4 F4  0:08.4 D5  0:17.2 D5  0:21.3 A5  0:21.4 A5  0:21.4 A5  0:23.2 D5  0:23.3 D5  0:32.4 D5  0:32.5 D5  0:43.8 B4  0:43.8 B4  0:45.9 F#5  0:46.1 F#5  0:46.1 F#5 ...
+
+How alike the rays are (share of sounds two vantages both hear):
+  from above / from below: 0%
+  from above / from the left: 1%
+  from above / from the right: 0%
+  from below / from the left: 2%
+  from below / from the right: 1%
+  from the left / from the right: 4%

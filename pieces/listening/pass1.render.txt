@@ -1,0 +1,26 @@
+rendered 300.23 s: 0 string plucks, 0 stones, 0 drops, 0 raindrops, 56 cello lines, 54 flute lines, 208 nylon-string notes on 1 guitar
+warning: event 49: a bend 6 cents past hole 6's blow limit was held at the limit
+warning: event 51: a bend 6 cents past hole 6's blow limit was held at the limit
+warning: event 52: a bend 6 cents past hole 5's blow limit was held at the limit
+warning: event 53: a bend 6 cents past hole 4's blow limit was held at the limit
+warning: event 54: a bend 6 cents past hole 6's blow limit was held at the limit
+warning: event 56: a bend 6 cents past hole 6's blow limit was held at the limit
+warning: event 57: a bend 6 cents past hole 7's draw limit was held at the limit
+warning: event 58: a bend 6 cents past hole 8's draw limit was held at the limit
+warning: event 59: a bend 6 cents past hole 6's blow limit was held at the limit
+warning: event 61: a bend 6 cents past hole 6's blow limit was held at the limit
+warning: event 62: a bend 6 cents past hole 5's blow limit was held at the limit
+warning: event 63: a bend 6 cents past hole 4's blow limit was held at the limit
+warning: event 64: a bend 6 cents past hole 6's blow limit was held at the limit
+warning: event 66: a bend 6 cents past hole 6's blow limit was held at the limit
+warning: event 67: a bend 6 cents past hole 5's blow limit was held at the limit
+warning: event 68: a bend 6 cents past hole 4's blow limit was held at the limit
+warning: event 69: a bend 6 cents past hole 5's blow limit was held at the limit
+warning: event 71: a bend 6 cents past hole 5's blow limit was held at the limit
+warning: event 72: a bend 6 cents past hole 4's blow limit was held at the limit
+warning: event 74: a bend 6 cents past hole 6's blow limit was held at the limit
+warning: event 76: a bend 6 cents past hole 6's blow limit was held at the limit
+warning: event 77: a bend 6 cents past hole 5's blow limit was held at the limit
+warning: event 78: a bend 6 cents past hole 4's blow limit was held at the limit
+warning: event 285: no hole of a F# harp plays F4, plain or bent
+in the stone hall, listening near the stage; sounds at stage
