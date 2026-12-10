@@ -1,0 +1,365 @@
+{
+ "folds": [
+  {
+   "a": [
+    23.0,
+    28.5
+   ],
+   "b": [
+    145.5,
+    151.0
+   ],
+   "lag_s": 122.5,
+   "affinity": 0.84,
+   "len": 6
+  },
+  {
+   "a": [
+    176.0,
+    182.5
+   ],
+   "b": [
+    223.0,
+    229.5
+   ],
+   "lag_s": 47.0,
+   "affinity": 0.86,
+   "len": 8
+  },
+  {
+   "a": [
+    217.0,
+    222.5
+   ],
+   "b": [
+    232.0,
+    237.5
+   ],
+   "lag_s": 15.0,
+   "affinity": 0.85,
+   "len": 6
+  }
+ ],
+ "mirror_folds": [
+  {
+   "a": [
+    35.0,
+    38.0
+   ],
+   "b": [
+    241.0,
+    244.0
+   ],
+   "affinity": 0.94,
+   "len": 6
+  },
+  {
+   "a": [
+    35.0,
+    38.0
+   ],
+   "b": [
+    237.5,
+    240.5
+   ],
+   "affinity": 0.86,
+   "len": 6
+  },
+  {
+   "a": [
+    190.0,
+    193.0
+   ],
+   "b": [
+    195.0,
+    198.0
+   ],
+   "affinity": 0.85,
+   "len": 6
+  },
+  {
+   "a": [
+    191.5,
+    194.5
+   ],
+   "b": [
+    199.5,
+    202.5
+   ],
+   "affinity": 0.82,
+   "len": 6
+  },
+  {
+   "a": [
+    213.0,
+    216.0
+   ],
+   "b": [
+    303.5,
+    306.5
+   ],
+   "affinity": 0.85,
+   "len": 6
+  },
+  {
+   "a": [
+    299.0,
+    302.0
+   ],
+   "b": [
+    304.5,
+    307.5
+   ],
+   "affinity": 0.9,
+   "len": 6
+  }
+ ],
+ "uniform": 0.09043836938874018,
+ "direction": [
+  {
+   "kind": "balanced",
+   "from_s": 10.5,
+   "to_s": 16.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 16.5,
+   "to_s": 19.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 22.0,
+   "to_s": 24.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 37.5,
+   "to_s": 39.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 43.0,
+   "to_s": 45.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 49.5,
+   "to_s": 51.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 53.5,
+   "to_s": 56.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 60.5,
+   "to_s": 63.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 71.5,
+   "to_s": 73.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 75.5,
+   "to_s": 78.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 79.5,
+   "to_s": 82.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 86.5,
+   "to_s": 91.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 91.0,
+   "to_s": 93.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 97.5,
+   "to_s": 100.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 102.5,
+   "to_s": 105.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 105.5,
+   "to_s": 108.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 118.0,
+   "to_s": 121.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 121.5,
+   "to_s": 125.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 125.5,
+   "to_s": 129.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 133.0,
+   "to_s": 135.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 143.0,
+   "to_s": 146.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 156.0,
+   "to_s": 159.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 159.5,
+   "to_s": 164.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 172.0,
+   "to_s": 175.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 177.5,
+   "to_s": 183.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 185.0,
+   "to_s": 187.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 191.0,
+   "to_s": 193.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 194.5,
+   "to_s": 197.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 197.0,
+   "to_s": 199.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 200.0,
+   "to_s": 205.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 206.0,
+   "to_s": 208.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 208.0,
+   "to_s": 212.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 212.0,
+   "to_s": 215.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 215.0,
+   "to_s": 221.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 221.5,
+   "to_s": 226.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 230.5,
+   "to_s": 233.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 233.5,
+   "to_s": 236.5
+  },
+  {
+   "kind": "balanced",
+   "from_s": 240.0,
+   "to_s": 242.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 244.0,
+   "to_s": 246.0
+  },
+  {
+   "kind": "balanced",
+   "from_s": 249.5,
+   "to_s": 254.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 254.5,
+   "to_s": 259.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 262.0,
+   "to_s": 265.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 265.5,
+   "to_s": 268.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 272.5,
+   "to_s": 275.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 278.5,
+   "to_s": 281.5
+  },
+  {
+   "kind": "inbound",
+   "from_s": 284.5,
+   "to_s": 289.5
+  },
+  {
+   "kind": "outbound",
+   "from_s": 292.5,
+   "to_s": 295.0
+  },
+  {
+   "kind": "inbound",
+   "from_s": 295.0,
+   "to_s": 297.0
+  },
+  {
+   "kind": "outbound",
+   "from_s": 297.0,
+   "to_s": 302.0
+  }
+ ]
+}
