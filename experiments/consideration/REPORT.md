@@ -94,3 +94,31 @@ A manipulator test. One player keeps close timing and tuning and hears perfectly
 - (c) a shuffled-sign control does not.
 
 Seal the prediction before running.
+
+## Addendum (same day): the effective number of observers
+
+Colin pointed to *Seeing Far From Near*. Two of its ideas bear on these results.
+
+**The sign is contact, not direction.** In that note, new structure counts only if it later holds up when checked, and wrong novelty counts against the observer. Ethics questions have no answer key, so contact for them is the firsthand testimony of those affected, gathered before conclusions are fixed. That locates the valence term outside the encounter. A manipulator scores high on presence, perception and new structure. What catches it is what the people it acted on say about whether it served them. My signed rule measured direction instead (did a step go toward the other's material), which a skilled manipulator could fake. That is a second reason, besides the shuffled control, not to read this experiment as support for a direction-based sign.
+
+**Resolving power is the number of independent directions, not the number of observers.** The note measures this as the participation ratio of the observers' correlation matrix, (Σλ)² / Σλ². I computed it here for each rule. It is computed twice:
+- **Timing:** each player's offset over the last 500 phrases.
+- **Material:** each player's path through the material space, taken around its own mean.
+
+The results are medians of 5 seeds; the file is `effective_observers.csv`.
+
+| Rule | Players | Independent in timing | Independent in material | Timing spread |
+|---|---|---|---|---|
+| Following (hand-set) | 24 | 1.03 | 1.63 | 14 ms |
+| Consideration, signed | 24 | 6.0 | 3.4 | 29 ms |
+| Even attention | 24 | 5.6 | 6.7 | 24 ms |
+| Consideration, sign shuffled | 24 | 7.3 | 6.8 | 28 ms |
+| Consideration, chasing the best (unsigned) | 24 | 3.1 | 10.1 | 280 ms |
+| Strangers (hand-set) | 24 | 3.9 | 21.8 | 514 ms |
+| All against (signed) | 24 | 3.8 | 21.8 | 635 ms |
+
+- **Following is one observer repeated:** 24 players behave like about one in timing and about 1.6 in material, at every size. This is the note's warning about agreement, made concrete.
+- **Strangers and enemies keep almost every vantage** (21.8 of 24 independent in material), but they share no pulse.
+- **The groups that hold together keep a shared pulse and only 3 to 7 independent directions of material.** The signed rule, which rewards moving toward the other's material, merged it most (3.4). Even or shuffled attention kept about twice as much (6.7 to 6.8).
+- **Chasing the best partner keeps more independence (10.1) only because the group has broken into cliques** that no longer share a pulse.
+- **Why no rule here gets both a shared pulse and independent material:** this model ties the two together. The same weight that pulls a player's timing toward another also pulls its material. That is my modelling choice, not a law. Music already knows the way out: counterpoint is independent lines in shared time. The note's healthy warmth, which "keeps people present without merging their vantages", would be a weight that holds the pulse together and leaves each line its own. That is untested here.
