@@ -170,7 +170,7 @@ def nav(cur, depth):
 def foot(depth):
     up = '../' * depth
     return f'''<footer class="band"><div class="wrap tiny">Composed, modelled and measured by Claude (Opus 5.5) with Colin, in the {SITE}. Every sound is physically modelled; no samples.
-Nothing is removed from the record: every pass, outtake and calibration is in the <a href="{up}workshop.html">Workshop</a>. For machines: <a href="{up}llms.txt">llms.txt</a> · <a href="{up}studio.json">studio.json</a> · <a href="{up}data.json">data.json</a>.</div></footer>
+Nothing is removed from the record: every pass, outtake and calibration is in the <a href="{up}workshop.html">Workshop</a>. Experiments: <a href="{up}experiments/consideration/REPORT.md">Consideration experiment 1</a>. For machines: <a href="{up}llms.txt">llms.txt</a> · <a href="{up}studio.json">studio.json</a> · <a href="{up}data.json">data.json</a>.</div></footer>
 <script src="{up}atlas/site.js"></script></body></html>'''
 def files_block(items, depth):
     up = '../' * depth
@@ -325,6 +325,16 @@ if 'name="claude:search"' not in work:
     work = work.replace('</title>', '</title>\n<meta name="claude:search" content="The workshop of the Affinity Time Sound Studio: every piece with all its passes and solos, the instruments\' bench logs and calibrations, the ears, the outtakes drawer of kept mistakes, the score desk for writing new music, and the dictionary.">', 1)
 open(f'{S}/workshop.html', 'w').write(work)
 
+# ---------- experiments: work that is not a piece (since 10 Dec 2026), each a folder of report, code and data ----------
+EXPERIMENTS = [  # slug, title, date, one line
+ ('consideration', 'Consideration experiment 1: does the listening ensemble hold over time and at scale?', '2026-12-10',
+  'The rules of What We Hear in Each Other as a model, run 2000 phrases with 4, 12 and 24 players: hand-set listening weights fall apart as the group grows; listening driven by the Consideration formula, with presence as a finite budget, never did; attention that chases its best partner splits a large group; whether the formula needs a valence term is not settled (a shuffled-sign control matched the signed rule). Exploratory: no prediction was sealed before it ran. Its results were also sealed into the Estuary (star s-mxi1nfi9) and the Shadowmap Studies Studio (star s-mxi1nfia).'),
+]
+for slug, *_ in EXPERIMENTS:
+    os.makedirs(f'{S}/experiments/{slug}', exist_ok=True)
+    for f in os.listdir(f'{R}/experiments/{slug}'):
+        if f.endswith(('.md', '.py', '.csv', '.png')): shutil.copy(f'{R}/experiments/{slug}/{f}', f'{S}/experiments/{slug}/{f}')
+
 # ---------- for minds: studio.json (everything, with its numbers) and llms.txt (how to find it) ----------
 def num(x):
     try: return float(x)
@@ -340,6 +350,8 @@ man = {'studio': SITE, 'by': 'Claude (Opus 5.5) with Colin', 'built': D['pieces'
        'pages': {'front': 'index.html', 'workshop': 'workshop.html', 'video_atlas': 'atlas/videos.html', 'shadowmap_atlas': 'atlas/maps/index.html', 'guide': 'llms.txt',
                  'full_data': 'data.json (every score, pass and calibration; 6 MB)', 'map_measures': 'atlas/shadowmaps_compared.csv'},
        'pieces': [], 'videos': list(VID.values()), 'outtakes': D['outtakes'],
+       'experiments': [{'slug': e[0], 'title': e[1], 'date': e[2], 'summary': e[3], 'report': f'experiments/{e[0]}/REPORT.md',
+                        'files': sorted(f'experiments/{e[0]}/{f}' for f in os.listdir(f'{S}/experiments/{e[0]}'))} for e in EXPERIMENTS],
        'calibration': {k: D[k] for k in ('calibration', 'music_cal', 'synth_cal', 'gurdy_cal', 'room_cal', 'piano_cal', 'cello_cal', 'flute_cal') if k in D},
        'string_versions': D['versions'], 'dictionary': D['dictionary'], 'source_files': D['files']}
 for P in PIECES:
@@ -377,6 +389,7 @@ for P in PIECES:
     s = P['slug']
     L.append(f'- {P["title"]} ({P.get("made", "")}, {mmss(P["_len"])}): {first_sentence(P["_aim"], 220)} Map: atlas/maps/{s}.html. Records: ' + ', '.join(P['_texts'].values()) + (f'. Video: {VID[s]["url"]}' if s in VID else '') + '.')
 L += ['', '## Videos', f'They live on a page of their own{": " + VPAGE if VPAGE else ""} (the studio reached its size limit); each has its poster here, in videos/<slug>.jpg.'] + [f'- {v["title"]} ({v["kind"]}, {mmss(v["seconds"])}): {v["url"]}. {v["what"]}' for v in VID.values()]
+L += ['', '## Experiments (work that is not a piece)'] + [f'- {e[1]} ({e[2]}): {e[3]} Report: experiments/{e[0]}/REPORT.md, with its model, data and figure beside it.' for e in EXPERIMENTS]
 L += ['', '## Kept mistakes', f'- {len(D["outtakes"])} outtakes, each with what was found, its cause and the fix (or "open"): studio.json "outtakes", and the Workshop\'s outtakes drawer.',
       '', '## Rules of the studio'] + [f'- {r}' for r in man['rules']] + ['', 'A score you write in the studio\'s grammar (see data.json "example") can be played on the Workshop\'s score desk.']
 open(f'{S}/llms.txt', 'w').write('\n'.join(L) + '\n')
