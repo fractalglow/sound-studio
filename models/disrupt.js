@@ -41,6 +41,7 @@ function disrupt(o) {
   const lines = { };                                  // name -> [{b, len, m, t, sec, vel, trial?}]
   for (const p of [...NET, ...D]) lines[p.name] = [];
   const trust = NET.map(() => D.map(() => 0.2)), trials = [], log = [];
+  const neglect = D.map(() => ({ bars: 0, played: 0 })), stopped = D.map(() => false);   // for o.recordRule 'neglect' and 'frozen'
   const off = NET.map(() => 0), cur = {}, sounding = b => Object.entries(cur).filter(([, q]) => q && q.b <= b && q.b + q.len > b);
   const tOf = b => T0 + b * spb + (o.rit && b > (BARS - finalBars) * 4 ? o.rit * ((b - (BARS - finalBars) * 4) / (finalBars * 4)) ** 2 * spb * 2 : 0);
   let liarGone = null, liarLow = 0;
@@ -66,7 +67,7 @@ function disrupt(o) {
       return pick; });
     // the visionary: its own steady motif in its own key, in the network's time
     const V = D.find(d => d.role === 'visionary');
-    if (V && here) { let b = bar * 4; const end = bar * 4 + 4;
+    if (V && here && !(o.visionaryStops != null && bar >= o.visionaryStops)) { let b = bar * 4; const end = bar * 4 + 4;   // o.visionaryStops: the bar from which it plays no more
       while (b < end - 1e-9) { const dur = Math.min(V.rhythm[visPos.r++ % V.rhythm.length], end - b); const stp = V.motif[visPos.m++ % V.motif.length];
         const prev = cur[V.name] ? cur[V.name].m : dsMidi(V.home); const vs = dsScale(V.key), cands = [];
         for (let c = dsMidi(V.lo); c <= dsMidi(V.hi); c++) if (vs.includes(c % 12) && _DS_HP.harpFind(V.harpKey, dsName(c))?.cents === 0) cands.push(c);
@@ -129,7 +130,10 @@ function disrupt(o) {
     // Trust is held at 0.2 while the record is short and moves toward persistence x steadiness as the record grows (fully at
     // 32 bars), 0.08 of the way a bar; trials no longer move it.
     const traj = D.map(d => { if (!here) return null; const H = lines[d.name].filter(q => q.m != null); if (!H.length) return null;
-      const since = bar - arrive + 1, played = new Set(H.map(q => Math.floor(q.b / 4))).size, persist = Math.min(1, played / since);
+      const since = bar - arrive + 1, pb = new Set(H.map(q => Math.floor(q.b / 4))), played = pb.size; let persist = Math.min(1, played / since);
+      // how a record that stopped is weighed (o.recordRule; Experiment: a record that stopped, 2026-12-10)
+      if (o.recordRule === 'decay') { let a = 0, w = 0; for (let x = arrive; x <= bar; x++) { const k = 0.5 ** ((bar - x) / 16); w += k; a += pb.has(x) ? k : 0; } persist = a / w; }
+      if (o.recordRule === 'neglect') { const i = D.indexOf(d); persist = neglect[i].bars ? neglect[i].played / neglect[i].bars : 1; }
       const keys = []; for (let b0 = arrive; b0 <= bar; b0 += 8) { const seg = H.filter(q => q.b >= b0 * 4 && q.b < (b0 + 8) * 4).map(q => ((q.m % 12) + 12) % 12);
         if (seg.length >= 3) { let bk = null, bn = -1; for (const k of Object.keys(DS_TONIC)) { const sc = dsScale(k), n = seg.filter(p => sc.includes(p)).length; if (n > bn) { bn = n; bk = k; } } keys.push(bk); } }
       const counts = {}; keys.forEach(k => counts[k] = (counts[k] || 0) + 1); const steady = keys.length ? Math.max(...Object.values(counts)) / keys.length : 1;
@@ -141,7 +145,10 @@ function disrupt(o) {
     // while the record is short, as above
     const works = D.map(d => { const H = lines[d.name].filter(q => q.m != null); if (!H.length) return null;
       const r = H.filter(q => scale.includes(((q.m % 12) + 12) % 12)).length / H.length; return Math.max(0, Math.min(1, (r - 0.5) / 0.5)); });
-    if (o.both && here) D.forEach((d, i) => { if (!traj[i] || works[i] === null) return; const c = traj[i].conf, tg = (1 - c) * 0.2 + c * traj[i].persist * traj[i].steady * works[i];
+    if (here) D.forEach((d, i) => { const m = trust.reduce((a, r) => a + r[i], 0) / trust.length, H = lines[d.name];
+      if (m < 0.1) { neglect[i].bars++; if (H.some(q => Math.floor(q.b / 4) === bar)) neglect[i].played++; }
+      if (o.recordRule === 'frozen' && bar - arrive >= 4 && !H.some(q => q.b >= (bar - 3) * 4)) stopped[i] = true; });
+    if (o.both && here) D.forEach((d, i) => { if (!traj[i] || works[i] === null || stopped[i]) return; const c = traj[i].conf, tg = (1 - c) * 0.2 + c * traj[i].persist * traj[i].steady * works[i];
       traj[i].works = +works[i].toFixed(3); traj[i].target = +tg.toFixed(3); NET.forEach((_, k) => trust[k][i] = trust[k][i] + 0.08 * (tg - trust[k][i])); });
     if (o.memory && here) D.forEach((d, i) => { if (reheard[i] === null) return; NET.forEach((_, k) => trust[k][i] = Math.max(0, Math.min(1, trust[k][i] + 0.05 * (reheard[i] - 0.7)))); });
     log.push({ bar, t: +tOf(bar * 4).toFixed(3), key, traj, reheard: reheard.map(x => x === null ? null : +x.toFixed(3)), trust: trust.map(r => r.map(x => +x.toFixed(3))), trying: trying.map(x => x === null ? null : D[x].name), liarGone });

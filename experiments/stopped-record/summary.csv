@@ -1,0 +1,9 @@
+scenario,rule,liar_end,crazy_end,vision_end,vision_min,vision_max,vision_half_at,ooK_III,ooK_IV
+vision stays,share,0.403,0.026,0.964,0.964,0.964,73.0,0.089,0.018
+vision stays,frozen,0.029,0.026,0.964,0.964,0.964,73.0,0.089,0.018
+vision stays,decay,0.107,0.026,0.964,0.964,0.964,73.0,0.089,0.018
+vision stays,neglect,0.223,0.026,0.964,0.964,0.964,73.0,0.089,0.018
+vision stops after bar 60,share,0.403,0.026,0.573,0.573,0.573,76.0,0.078,0.022
+vision stops after bar 60,frozen,0.029,0.026,0.2,0.2,0.2,,0.079,0.027
+vision stops after bar 60,decay,0.107,0.026,0.222,0.222,0.222,,0.08,0.027
+vision stops after bar 60,neglect,0.223,0.026,0.964,0.964,0.964,73.0,0.078,0.011

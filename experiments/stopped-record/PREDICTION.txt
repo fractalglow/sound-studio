@@ -1,0 +1,26 @@
+Written before any run (2026-12-10, 22:58 Mountain). The question: how should a network weigh a record that stopped?
+In Heard Late, pass 4, the liar left after bar 51; its 39 bars of black keys were steady and fit A-flat, and because
+persistence was "the share of the bars since it arrived in which it played", which falls only slowly once it is gone,
+the network's trust in the departed liar rose again to 0.40. Four rules for persistence, each inside pass 4's network
+(trajectory x works, held open while the record is short), each run on 20 seeds (seeds 1 to 20), not only pass 4's:
+  share    pass 4's rule, as it was
+  frozen   once a newcomer has played nothing for 4 bars, the network stops updating its trust: the record is kept as it
+           stood when it stopped, neither raised nor lowered by what the world does after
+  decay    persistence weighs recent bars more (half-life 16 bars), so an absent record fades
+  neglect  persistence is the share of the bars in which the network did not listen to it (mean trust under 0.1) in which
+           it kept playing: did it keep working unheard? (1 until it has been unheard at all)
+My predictions, as medians over the 20 seeds, for the liar's trust at the end: share about 0.4; frozen under 0.05;
+decay under 0.15; neglect under 0.2. For the harmonica's trust at the end: about 0.95 under share, frozen and neglect;
+a little lower under decay (about 0.9). The hurdy-gurdy's trust at the end under 0.1 in all four. The network's own notes
+outside its key in IV under 5% in all four (once the liar is gone, the rules differ mostly in belief, not in sound). I
+expect neglect to be the rule that best separates the three, because it measures the signature seen in pass 2's record:
+the harmonica played 53 bars at a trust near zero, the liar stopped within a few bars of losing its listeners.
+
+Added after the first run and before running it (2026-12-10, after the four rules had run on the first scenario).
+The first scenario has one record that stopped, the liar's. A rule that freezes a stopped record would also freeze a
+visionary who stops before the world arrives, so that it could never be heard late. A second scenario: the same, but
+the harmonica stops playing after bar 60 (before the network reaches B-flat at bar 57? no: B-flat starts at bar 57, so
+it stops 4 bars into B-flat, before E-flat and A-flat). My prediction for the harmonica's trust at the end, medians over
+the 20 seeds: share about 0.4 (its persistence falls as the liar's did); frozen under 0.1 (frozen while its works did not
+yet fit); decay under 0.15; neglect above 0.6 (it played through every bar in which it was not heard). The liar as in the
+first scenario. If so, only neglect hears a departed vision late, and keeps a departed liar low-ish.

@@ -331,6 +331,8 @@ open(f'{S}/workshop.html', 'w').write(work)
 
 # ---------- experiments: work that is not a piece (since 10 Dec 2026), each a folder of report, code and data ----------
 EXPERIMENTS = [  # slug, title, date, one line
+ ('stopped-record', 'A record that stopped: how should a network weigh it?', '2026-12-10',
+  'Heard Late\'s pass 4 network with four ways of weighing a newcomer that stops: as before, frozen when it stops, fading, or by whether it kept working while unheard; with the visionary staying and stopping early. Freezing a stopped record keeps a departed liar down and buries a departed visionary; only the last rule hears a departed vision late (trust 0.96, as if it had stayed) and keeps the departed liar lower (0.22). A record that stopped is weighed by how it stopped. Predictions written before each run.'),
  ('consideration', 'Consideration experiment 1: does the listening ensemble hold over time and at scale?', '2026-12-10',
   'The rules of What We Hear in Each Other as a model, run 2000 phrases with 4, 12 and 24 players: hand-set listening weights fall apart as the group grows; listening driven by the Consideration formula, with presence as a finite budget, never did; attention that chases its best partner splits a large group; whether the formula needs a valence term is not settled (a shuffled-sign control matched the signed rule). Exploratory: no prediction was sealed before it ran. Its results were also sealed into the Estuary (star s-mxi1nfi9) and the Shadowmap Studies Studio (star s-mxi1nfia).'),
 ]
