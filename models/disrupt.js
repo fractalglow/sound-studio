@@ -89,7 +89,7 @@ function disrupt(o) {
             const z = { b, len: dur, m, t: tOf(b) + off[j] / 1000, vel: p.vel, trial: d.name }; lines[p.name].push(z); cur[p.name] = z; onsets.push(b); prev = m; b += dur;
             inKey += scale.includes(((m % 12) + 12) % 12) ? 1 : 0; n++; }
           const contact = n ? inKey / n : 0, delta = 0.12 * (contact - 0.7);
-          if (!o.trajectory) NET.forEach((_, k) => trust[k][tr] = Math.max(0, Math.min(1, trust[k][tr] + (k === j ? 1 : 0.5) * delta)));
+          if (!o.trajectory && !o.both) NET.forEach((_, k) => trust[k][tr] = Math.max(0, Math.min(1, trust[k][tr] + (k === j ? 1 : 0.5) * delta)));
           trials.push({ bar, player: p.name, newcomer: d.name, role: d.role, contact: +contact.toFixed(3), key }); }
       }
       while (b < end - 1e-9) {                             // its own line
@@ -136,6 +136,13 @@ function disrupt(o) {
       const conf = Math.min(1, since / 32), target = (1 - conf) * 0.2 + conf * persist * steady;
       return { persist: +persist.toFixed(3), steady: +steady.toFixed(3), conf: +conf.toFixed(3), target: +target.toFixed(3) }; });
     if (o.trajectory && here) D.forEach((d, i) => { if (!traj[i]) return; NET.forEach((_, k) => trust[k][i] = trust[k][i] + 0.08 * (traj[i].target - trust[k][i])); });
+    // actions and works (o.both): the trajectory's score times whether the works hold up, which is all a newcomer has played,
+    // heard again against the key the network is in now (0 at half or less in key, 1 when all of it is); held open at 0.2
+    // while the record is short, as above
+    const works = D.map(d => { const H = lines[d.name].filter(q => q.m != null); if (!H.length) return null;
+      const r = H.filter(q => scale.includes(((q.m % 12) + 12) % 12)).length / H.length; return Math.max(0, Math.min(1, (r - 0.5) / 0.5)); });
+    if (o.both && here) D.forEach((d, i) => { if (!traj[i] || works[i] === null) return; const c = traj[i].conf, tg = (1 - c) * 0.2 + c * traj[i].persist * traj[i].steady * works[i];
+      traj[i].works = +works[i].toFixed(3); traj[i].target = +tg.toFixed(3); NET.forEach((_, k) => trust[k][i] = trust[k][i] + 0.08 * (tg - trust[k][i])); });
     if (o.memory && here) D.forEach((d, i) => { if (reheard[i] === null) return; NET.forEach((_, k) => trust[k][i] = Math.max(0, Math.min(1, trust[k][i] + 0.05 * (reheard[i] - 0.7)))); });
     log.push({ bar, t: +tOf(bar * 4).toFixed(3), key, traj, reheard: reheard.map(x => x === null ? null : +x.toFixed(3)), trust: trust.map(r => r.map(x => +x.toFixed(3))), trying: trying.map(x => x === null ? null : D[x].name), liarGone });
   }

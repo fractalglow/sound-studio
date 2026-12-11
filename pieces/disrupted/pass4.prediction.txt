@@ -1,0 +1,11 @@
+Written before pass 4 was composed (2026-12-10, after pass 3, which Colin heard as the sound of madness). Pass 4's network
+judges by actions and works together: the trajectory of pass 3 (persistence x steadiness, held open at 0.2 while the
+record is short, fully counted after 32 bars) times whether the works hold up, which is pass 2's memory: all a newcomer
+has played so far, heard again against the key the network is in now, counted as 0 at half or less in key and 1 when
+all of it is. Trials do not move trust directly.
+My prediction: the liar's works never hold up in C (none of its notes are in C), so as its record grows its trust falls
+to near 0 and it leaves, around bars 35 to 45, later than in passes 1 and 2 because its record is first held open.
+Once gone, its persistence falls, so its old notes fitting A-flat cannot raise it again (unlike pass 2). The hurdy-gurdy
+is held low, near 0.1. The harmonica's trust falls in II and early III, while its works do not fit, and rises from
+B-flat or E-flat on, reaching near 1 by IV: heard late, as in pass 2, not early, as in pass 3. The network stays in its
+own key: its own notes outside its key near pass 2's (under 15% in every section), far from pass 3's 33 to 39%.
