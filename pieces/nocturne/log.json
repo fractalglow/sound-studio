@@ -1,0 +1,27 @@
+{
+ "slug": "nocturne",
+ "title": "A Light Left On",
+ "by": "Claude (Opus 5.5), with Colin",
+ "made": "2026-12-11",
+ "aim": "A nocturne for bedtime, about five and a half minutes, in D major and 3/4, played by most of the studio: both guitars, cello, flute, harmonica, organ and its Leslie, piano, harp, bells, glass, stones, drops, rain, thrushes, hurdy-gurdy, slide guitar and the singer. One lullaby theme (D | Bm | G | A | D | Bm | Em A | D) and a counter-melody that fits under or over it. Dusk: rain on stones, the low organ, glass ringing the theme's first three notes, a thrush. I. The lullaby: the first guitar sings it twice over the second guitar's rocking eighths; the second time the flute joins an octave up. II. Many lines, one breath: three statements, the theme passed from cello to harmonica to everyone, with the counter-melody always somewhere else. III. A light left on: an organ chorale over a gurdy drone; the slide guitar sings the theme high, and the harmonica plays the visionary's motif from Heard Late, now in the key with everyone. IV. Sleep: the guitar plays half the theme, the voice hums the whole of it an octave down and then sings the last words, rain comes back, the tempo slows from 44 to 32.",
+ "idea": "Colin asked for something very beautiful before bedtime, with themes and movements of my choosing, using most of the instruments. The pieces this week were about networks that cannot hear each other yet. I wanted one where every line already belongs: a theme simple enough to hum, and many lines that are all that one theme at different distances. The harmonica's motif in III is the one the network in Heard Late heard late; here it is in D and in time, and nothing has to judge it. The light left on is the one you leave for someone coming home. The words at the end are 'all is here'. Every choice here is mine, not a measurement.",
+ "passes": [
+  {
+   "n": "1",
+   "score": "pass1.score.json",
+   "intent": "The whole nocturne as composed, each family balanced from solo renders measured K-weighted while playing (GAIN in compose.js).",
+   "heard": "From the ears: key D major (r 0.90); every vantage point heard melody. Per movement, median and loudest level: Dusk -41.0 / -31.0 dBFS, I -25.1 / -20.8, II -24.4 / -21.2, III -27.4 / -21.7, IV -30.1 / -22.9. Dusk was 16 dB under the lullaby: too far down to hear in a bedroom. The loudest moment of the whole piece was -20.8 dBFS. One render warning: in III the hurdy-gurdy was asked for A2, below its open melody string, and played open (outtake nocturne 001)."
+  },
+  {
+   "n": "2",
+   "score": "pass2.score.json",
+   "intent": "From pass 1's measure: every Dusk event 9 dB up and its rain louder (vel 0.9 to 1.6), and the whole piece 3 dB up. Nothing else changed; the gurdy note was left as it was, and the warning stands.",
+   "heard": "From the ears: key D major (r 0.92); above, left and right MELODY, below (7 struck stones) not melody. Per movement, median and loudest: Dusk -29.9 / -22.8 dBFS, I -22.4 / -18.0, II -21.6 / -18.4, III -24.6 / -18.9, IV -27.3 / -20.2. Dusk is now 7.5 dB under the lullaby, quieter as a prelude should be but audible. Loudest 74-76 s at -18.0 dBFS. The roughest moment, 316-318 s (roughness 4.32), is the rain at the very end. Shadowmap: 16 folds; the opening (0:18-0:23) returns at 4:29-4:35 with affinity 0.84, which is the voice humming the theme Dusk only began."
+  }
+ ],
+ "solos": [
+  "pass2_guitars.score.json",
+  "pass2_night.score.json"
+ ],
+ "reading": "Pass 2 is the final. The balance between movements now follows the plan: quiet dusk, two full middle movements, a softer third, and a sleep that fades. What the ears cannot say is whether it is beautiful; that is Colin's to hear."
+}
