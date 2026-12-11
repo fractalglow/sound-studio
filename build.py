@@ -382,7 +382,7 @@ def piece(slug, final_pass, solo_names, music_file):
     if os.path.exists(f'{d}/pass{final_pass}.journey.txt'): log['journey'] = open(f'{d}/pass{final_pass}.journey.txt').read()
     log['marks'] = log['passes'][-1]['score'].get('marks', [])
     return log
-data['pieces'] = [piece('disrupted', 2, ['the network alone', 'the three newcomers'], 'pass2.music.txt'),
+data['pieces'] = [piece('disrupted', 4, ['the network alone', 'the three newcomers'], 'pass4.music.txt'),
                   piece('counterpoint', 1, ['the four, without the organ', 'the organ alone'], 'pass1.music.txt'),
                   piece('listening', 2, ['the guitar and the cello', 'the flute and the harmonica'], 'pass2.music.txt'),
                   piece('underneath-full', 2, ['the water and the stones', 'the cello and the flute', 'the organ, the hurdy-gurdy and the harmonica'], 'pass2.music.txt'),
