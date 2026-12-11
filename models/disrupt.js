@@ -58,8 +58,11 @@ function disrupt(o) {
       off[j] = no[j] - 0.5 * pull + 12 * R.g(); });
     const netOff = off.reduce((a, x) => a + x, 0) / off.length;
     // which network players try which newcomer this bar
+    // each newcomer is asked in a fresh random order every bar, so none is tried first by its place in the list
+    // (until 2026-12-10 the piano, first in the list, was always asked first: outtake disrupt 001)
     const trying = NET.map((p, j) => { if (!here || last) return null; let pick = null;
-      D.forEach((d, i) => { if (d.role === 'liar' && liarGone !== null) return; const pr = Math.min(0.6, 0.06 + 0.5 * trust[j][i]); if (pick === null && R.u() < pr) pick = i; });
+      const order = D.map((_, i) => i); for (let a = order.length - 1; a > 0; a--) { const c = Math.floor(R.u() * (a + 1)); [order[a], order[c]] = [order[c], order[a]]; }
+      for (const i of order) { const d = D[i]; if (d.role === 'liar' && liarGone !== null) continue; const pr = Math.min(0.6, 0.06 + 0.5 * trust[j][i]); if (pick === null && R.u() < pr) pick = i; }
       return pick; });
     // the visionary: its own steady motif in its own key, in the network's time
     const V = D.find(d => d.role === 'visionary');
@@ -86,7 +89,7 @@ function disrupt(o) {
             const z = { b, len: dur, m, t: tOf(b) + off[j] / 1000, vel: p.vel, trial: d.name }; lines[p.name].push(z); cur[p.name] = z; onsets.push(b); prev = m; b += dur;
             inKey += scale.includes(((m % 12) + 12) % 12) ? 1 : 0; n++; }
           const contact = n ? inKey / n : 0, delta = 0.12 * (contact - 0.7);
-          NET.forEach((_, k) => trust[k][tr] = Math.max(0, Math.min(1, trust[k][tr] + (k === j ? 1 : 0.5) * delta)));
+          if (!o.trajectory) NET.forEach((_, k) => trust[k][tr] = Math.max(0, Math.min(1, trust[k][tr] + (k === j ? 1 : 0.5) * delta)));
           trials.push({ bar, player: p.name, newcomer: d.name, role: d.role, contact: +contact.toFixed(3), key }); }
       }
       while (b < end - 1e-9) {                             // its own line
@@ -121,8 +124,20 @@ function disrupt(o) {
     }
     // memory (o.memory): the network hears again all that each newcomer has played so far, against the key it is in now
     const reheard = D.map(d => { const H = lines[d.name].filter(q => q.m != null); return H.length ? H.filter(q => scale.includes(((q.m % 12) + 12) % 12)).length / H.length : null; });
+    // trajectory (o.trajectory): judged by actions and works over t1. Persistence: the share of the bars since it arrived in
+    // which it played. Steadiness: the share of its 8-bar stretches whose best-fitting major key is its most common one.
+    // Trust is held at 0.2 while the record is short and moves toward persistence x steadiness as the record grows (fully at
+    // 32 bars), 0.08 of the way a bar; trials no longer move it.
+    const traj = D.map(d => { if (!here) return null; const H = lines[d.name].filter(q => q.m != null); if (!H.length) return null;
+      const since = bar - arrive + 1, played = new Set(H.map(q => Math.floor(q.b / 4))).size, persist = Math.min(1, played / since);
+      const keys = []; for (let b0 = arrive; b0 <= bar; b0 += 8) { const seg = H.filter(q => q.b >= b0 * 4 && q.b < (b0 + 8) * 4).map(q => ((q.m % 12) + 12) % 12);
+        if (seg.length >= 3) { let bk = null, bn = -1; for (const k of Object.keys(DS_TONIC)) { const sc = dsScale(k), n = seg.filter(p => sc.includes(p)).length; if (n > bn) { bn = n; bk = k; } } keys.push(bk); } }
+      const counts = {}; keys.forEach(k => counts[k] = (counts[k] || 0) + 1); const steady = keys.length ? Math.max(...Object.values(counts)) / keys.length : 1;
+      const conf = Math.min(1, since / 32), target = (1 - conf) * 0.2 + conf * persist * steady;
+      return { persist: +persist.toFixed(3), steady: +steady.toFixed(3), conf: +conf.toFixed(3), target: +target.toFixed(3) }; });
+    if (o.trajectory && here) D.forEach((d, i) => { if (!traj[i]) return; NET.forEach((_, k) => trust[k][i] = trust[k][i] + 0.08 * (traj[i].target - trust[k][i])); });
     if (o.memory && here) D.forEach((d, i) => { if (reheard[i] === null) return; NET.forEach((_, k) => trust[k][i] = Math.max(0, Math.min(1, trust[k][i] + 0.05 * (reheard[i] - 0.7)))); });
-    log.push({ bar, t: +tOf(bar * 4).toFixed(3), key, reheard: reheard.map(x => x === null ? null : +x.toFixed(3)), trust: trust.map(r => r.map(x => +x.toFixed(3))), trying: trying.map(x => x === null ? null : D[x].name), liarGone });
+    log.push({ bar, t: +tOf(bar * 4).toFixed(3), key, traj, reheard: reheard.map(x => x === null ? null : +x.toFixed(3)), trust: trust.map(r => r.map(x => +x.toFixed(3))), trying: trying.map(x => x === null ? null : D[x].name), liarGone });
   }
   for (const k in lines) for (const q of lines[k]) q.sec = tOf(q.b + q.len) - tOf(q.b);
   // the score

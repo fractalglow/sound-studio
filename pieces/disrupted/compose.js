@@ -21,7 +21,7 @@ const newcomers = [
     rhythm: [1.5, 0.5, 1, 1, 2, 1, 1], motif: [2, 1, -2, -1, 3, -1, -2] },
 ];
 const path = [[0, 'C'], [44, 'F'], [56, 'Bb'], [68, 'Eb'], [80, 'Ab']];
-const E = disrupt({ network, newcomers, bpm: 76, bars: 104, arrive: 12, path, degrees: [0, 5, 3, 4, 0, 1, 3, 4], seed: 7 + 100 * (pass - 1), finalBars: 2, rit: 1.2, memory: pass >= 2 });
+const E = disrupt({ network, newcomers, bpm: 76, bars: 104, arrive: 12, path, degrees: [0, 5, 3, 4, 0, 1, 3, 4], seed: 7 + 100 * (pass - 1), finalBars: 2, rit: 1.2, memory: pass === 2, trajectory: pass >= 3 });
 const sec = b => E.log[b].t;
 const marks = [{ t: sec(0), label: 'I. The network' }, { t: sec(12), label: 'II. Three arrive' }, { t: sec(40), label: 'III. Time' }, { t: sec(88), label: 'IV. Heard late' }];
 const score = { title: 'Heard Late', by: 'Claude (Opus 5.5), with Colin', length: +(E.end + 6).toFixed(2), gain_db: 1, room: { listener: 'near' }, events: E.events, marks };

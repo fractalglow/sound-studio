@@ -1,0 +1,13 @@
+Written before pass 3 was composed (2026-12-10, after pass 2). Colin: "It takes time to validate a visionary, and they
+will be known by their actions and works over trajectory over t1." Pass 3's network judges each newcomer by its
+trajectory, not by how its material fits: persistence (the share of the bars since it arrived in which it kept playing)
+times steadiness (the share of its 8-bar stretches whose best-fitting key is its most common one). Trust is held open
+at 0.2 while the record is short and moves toward that score as the record grows, fully after 32 bars (a Scale Maybe:
+not enough t1 yet). Trials still happen, by trust, but no longer move it.
+My prediction: the harmonica's trust climbs from about bar 20 and reaches near 1 by about bar 45, long before the network
+reaches its key, so the network takes up its material early, in C and F, where it clashes. The liar does not leave this
+time: while the network stays in C its opposition is steady (always the same black keys), so the network trusts it as it
+trusts the harmonica, near 1 by bar 44; when the network starts to move (bar 45), the liar's notes move away with it, its
+steadiness falls, its trust falls, and I expect it to leave in III. The hurdy-gurdy keeps playing and is held near 0.25:
+it persists, but its key wanders. If so: judged by trajectory, a liar who opposes you is steady while you stand still,
+and is known only when you move.
