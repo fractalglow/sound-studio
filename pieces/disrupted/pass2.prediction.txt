@@ -1,0 +1,11 @@
+Written before pass 2 was composed (2026-12-10, after pass 1). Pass 1's network judged each newcomer only by its trials
+in the moment: the liar left at bar 21 with no listeners, the hurdy-gurdy kept about 0.3 trust (its random notes landed in
+the key often enough), and the harmonica's trust fell to 0 before the network reached its key, so it was barely tried
+even after the arrival (0.1 trust at the end). Pass 2 gives the network a memory: every bar it hears again everything each
+newcomer has played so far, against the key it is in now, and trust moves toward that.
+My prediction: the harmonica's re-heard fit stays under 0.7 until E-flat (bar 69), then passes (about 0.86 in E-flat, 1.0
+in A-flat), and its trust climbs from there, so the network takes up its motif in IV, late. The hurdy-gurdy's re-heard fit
+hovers near 0.58 (7 of 12 notes in any major key) and its trust falls toward 0 over III. The liar's re-heard fit rises as
+the key flattens, because the notes it chose against C were black keys, which A-flat holds: I expect its trust to rise
+again in A-flat, to perhaps 0.3, after it has gone. If that happens, a remembering network re-hears a liar's opposition
+as foresight, which is the confusion Colin named.

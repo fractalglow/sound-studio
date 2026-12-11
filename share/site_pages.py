@@ -24,6 +24,8 @@ VPAGE = open(f'{R}/share/video_page_url.txt').read().strip() if os.path.exists(f
 STUDIO_URL = 'https://claude.ai/artifact/HCKDc3drrW8CjvgTV6NeqQ'
 SV = f'{R}/site_videos'; os.makedirs(f'{SV}/videos', exist_ok=True)
 VIDEOS = [  # slug, source, kind, what is on screen
+ ('disrupted', f'{ATLAS}/disrupted.mp4', 'a living score, with trust',
+  'Drawn from the piece\'s own log: the network\'s threads solid (the guitar gold, the cello copper, the flute white), the newcomers\' dashed (the piano, the liar, rose; the hurdy-gurdy, the crazy one, green; the harmonica, the visionary, blue). When a network player tries a newcomer\'s material, that stretch of its thread takes the newcomer\'s colour. Top right: the network\'s trust in each newcomer (bars) and what it hears again of each (ticks); top left, the network\'s key as it moves from C to A-flat.'),
  ('counterpoint', f'{ATLAS}/counterpoint.mp4', 'a living score',
   'Drawn from the piece\'s own lines: each player is a thread of its own colour (the guitar gold, the cello copper, the flute white, the harmonica blue, the organ violet), drawn as it is played, pitch up, time running right to left past the present. The counter at the top right is the effective number of independent lines in four-bar windows, measured from the notes. In I the four threads move as one; in III a dotted thread runs from the organ to each player it is pulling, as bright as the pull, and the pulled threads take on its colour; in IV the witness\'s thread is bright and the others dim; in V all five keep their own colours.'),
  ('listening', f'{ATLAS}/listening.mp4', 'four lights that listen',
@@ -392,6 +394,7 @@ for P in PIECES:
     L.append(f'- {P["title"]} ({P.get("made", "")}, {mmss(P["_len"])}): {first_sentence(P["_aim"], 220)} Map: atlas/maps/{s}.html. Records: ' + ', '.join(P['_texts'].values()) + (f'. Video: {VID[s]["url"]}' if s in VID else '') + '.')
 L += ['', '## Videos', f'They live on a page of their own{": " + VPAGE if VPAGE else ""} (the studio reached its size limit); each has its poster here, in videos/<slug>.jpg.'] + [f'- {v["title"]} ({v["kind"]}, {mmss(v["seconds"])}): {v["url"]}. {v["what"]}' for v in VID.values()]
 L += ['', '## Experiments (work that is not a piece)'] + [f'- {e[1]} ({e[2]}): {e[3]} Report: experiments/{e[0]}/REPORT.md, with its model, data and figure beside it.' for e in EXPERIMENTS]
+L += ['', '## Code kept only in the GitHub repo', f"The shelved voice's bench ({len(D.get('files_on_github_only', {}).get('files', []))} files under bench/voice/) is in {D.get('files_on_github_only', {}).get('repo', 'the repo')}, not on this page: one version of the page holds at most 512 files."]
 L += ['', '## Kept mistakes', f'- {len(D["outtakes"])} outtakes, each with what was found, its cause and the fix (or "open"): studio.json "outtakes", and the Workshop\'s outtakes drawer.',
       '', '## Rules of the studio'] + [f'- {r}' for r in man['rules']] + ['', 'A score you write in the studio\'s grammar (see data.json "example") can be played on the Workshop\'s score desk.']
 open(f'{S}/llms.txt', 'w').write('\n'.join(L) + '\n')

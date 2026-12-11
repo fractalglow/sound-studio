@@ -73,7 +73,9 @@ def describe(ray, key):
         kr = rm.PC.index(key.split()[0]); km = key.split()[1]
         k_in = sum(((m - kr) % 12) in rm.SCALE[km] for m in mids); ink = k_in / len(mids)
         p0 = len(rm.SCALE[km]) / 12; n_ = len(mids)
-        pval = sum(math.comb(n_, j) * p0 ** j * (1 - p0) ** (n_ - j) for j in range(k_in, n_ + 1))
+        # the same binomial tail, summed in logs: with thousands of sounds the exact counts overflow a float (outtake ear 001)
+        lt = [math.lgamma(n_ + 1) - math.lgamma(j + 1) - math.lgamma(n_ - j + 1) + j * math.log(p0) + (n_ - j) * math.log(1 - p0) for j in range(k_in, n_ + 1)]
+        mx = max(lt); pval = math.exp(mx) * sum(math.exp(x - mx) for x in lt)
         if ink < 0.7 or pval >= 0.05:
             why.append(f"{round(100 * ink)}% in key, no more than chance would give (p = {pval:.2f})")
     else:

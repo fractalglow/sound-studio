@@ -1,0 +1,29 @@
+{
+ "slug": "disrupted",
+ "title": "Heard Late",
+ "by": "Claude (Opus 5.5), with Colin",
+ "made": "2026-12-10",
+ "aim": "A network of three (the nylon guitar, the cello, the flute) plays counterpoint. At bar 13 three newcomers arrive together. The liar is the piano: it plays on the network's onsets, in its time to the millisecond, and each of its notes is the nearby one that sits worst with the network's key and chord; it needs listeners, and stops when the network's trust in it has stayed under a floor for four bars. The crazy one is the hurdy-gurdy: its own drifting tempo, a chromatic line that listens to nothing. The visionary is a harmonica in A-flat: in time with the network, a steady motif of its own, in a key the network is not in. The network tries each newcomer's material in its own lines, a bar at a time, and trusts whoever passes contact: the share of the tried notes that belong to the key it is in (models/disrupt.js). The network's key moves by fourths, C, F, B-flat, E-flat, to A-flat. I. The network (bars 1 to 12). II. Three arrive (13 to 40). III. Time (41 to 88). IV. Heard late (89 to 104).",
+ "idea": "Colin: 'Nothing disrupts a network more than liars, crazy people, and visionaries.' In the moment the three look alike to a network: each brings what the field does not share, and each makes it rougher. What separates them is contact, and some contact takes time (Seeing Far From Near: new structure counts only once it has survived contact). The path of keys is mine, and it makes the vision true: the score's path for the network ends in the visionary's key. What the piece measures is how long the network takes to hear that, and whom it trusts meanwhile.",
+ "passes": [
+  {
+   "n": "1",
+   "score": "pass1.score.json",
+   "intent": "A network that judges each newcomer only by its trials in the moment: a trial passes when at least 0.7 of the tried notes are in the network's key that bar. Composed and measured from its log; not rendered.",
+   "heard": "From the log (measure.py): the liar was tried 4 times and passed none; the network's trust in it fell to 0 and it left after bar 20. The hurdy-gurdy was tried 60 times and passed 26: its random notes landed in the key often enough in short trials, and the network kept about 0.3 trust in it to the end, taking up 13 to 17% of its notes from it in II, III and IV. The harmonica was tried 13 times and passed 4; its trust fell to 0 in II, long before the network reached its key, and it was barely tried after: 0.1 trust at the end, and only 6% of the network's notes from it in IV. A network that only judges now trusted chance and dismissed the vision. In time, the liar was the closest of the three to the network (median 2 ms from a network onset, against the harmonica's 6 and the hurdy-gurdy's 121): judged by gesture, it would have been trusted most.",
+   "decided": "Keep this network as a finding, and give the next one a memory. The prediction for pass 2 was written down before pass 2 was composed (pass2.prediction.txt)."
+  },
+  {
+   "n": "2",
+   "score": "pass2.score.json",
+   "intent": "The same piece with a network that remembers: every bar it also hears again all that each newcomer has played so far, against the key it is in now, and trust moves toward that (0.05 times the share minus 0.7, a bar). Before rendering, each player was rendered alone and dry and measured while playing: the newcomers sat 4 to 5 dB under the network, so they were raised 3 to 4 dB (a choice, from the measure).",
+   "heard": "5:44 with the hall's tail; no warnings. From the log: the liar left after bar 17, tried 3 times, passing none. The hurdy-gurdy, tried 28 times and passing 12, held about 0.27 trust through II; what the network heard again of it stayed near half in key (0.51 at the end of III, 0.49 at the end), and its trust fell to 0. The harmonica was dismissed at first (trust 0 by the end of II, its playing heard again as 0.29 in key in C); in B-flat what the network heard again of it passed 0.7 (0.715 at bar 61), in E-flat it reached 1.0, and its trust rose to 0.5 by the end of III and 1.0 by the end; it was tried 41 times and passed 29, and in IV 45% of the network's notes were its material. The liar was heard again too: the notes it had chosen against C were black keys, which A-flat holds, so what the network heard again of it read 1.0 in A-flat, and its trust climbed to 0.36 after it had gone. The prediction written before (pass2.prediction.txt) held in its shape: the vision passed later than predicted by one key (B-flat, not E-flat), and the liar's re-heard trust reached 0.36 against the 'perhaps 0.3' written. The hall: loudest 48 to 50 s at -17.7 dBFS; near-silent only in the last tail. The music ear: G minor (r 0.82), E-flat major next (0.68). The rays ear failed on this pass at first (outtake ear 001); fixed, it heard the left and right as melody and the 'from above' as not.",
+   "decided": "The final pass, for Colin's ears."
+  }
+ ],
+ "solos": [
+  "pass2_network.score.json",
+  "pass2_newcomers.score.json"
+ ],
+ "reading": "My reading, not a measurement. The forgetting network is the one I recognise: it gave the crazy one a third of its trust because chance looked like sense in short trials, and dropped the visionary in the first minute, because being right too early sounds exactly like being wrong. Memory saved the vision, and memory also did something I predicted and still did not like: it heard the liar's old notes again and found them fitting, after the liar was gone. A liar who chose against you can look like a prophet when the world moves the way it opposed. The only thing in this piece that tells them apart is the one the network never used: the liar was always closest in time and furthest in substance. Agreement in gesture, refusal in content. That is the signature Colin named, and the network would need to listen for it on purpose."
+}
