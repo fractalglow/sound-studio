@@ -24,6 +24,8 @@ VPAGE = open(f'{R}/share/video_page_url.txt').read().strip() if os.path.exists(f
 STUDIO_URL = 'https://claude.ai/artifact/HCKDc3drrW8CjvgTV6NeqQ'
 SV = f'{R}/site_videos'; os.makedirs(f'{SV}/videos', exist_ok=True)
 VIDEOS = [  # slug, source, kind, what is on screen
+ ('nocturne', f'{ATLAS}/nocturne.mp4', 'a night, drawn from the score',
+  'A dark country night with one window lit. Every note of the final score is a light, placed by its pitch and born at the house\'s edge, drifting left: plucked notes are points that fade (the guitars amber, the piano rose), held notes are threads (the cello copper, the flute white, the harmonica blue, the voice lavender). The glass\'s notes become stars that stay; the organ\'s chords bring out the star field; the hurdy-gurdy\'s drone glows along the hills; the slide guitar\'s path is one long curve; drops, stones and the score\'s rain layers are ripples on the pond. In III the harmonica\'s motif is born from a small light coming up the road, which reaches the window as its last note ends. The lamp breathes with the recording\'s loudness and stays on to the last frame.'),
  ('disrupted', f'{ATLAS}/disrupted.mp4', 'a living score, with trust',
   'Drawn from the piece\'s own log: the network\'s threads solid (the guitar gold, the cello copper, the flute white), the newcomers\' dashed (the piano, the liar, rose; the hurdy-gurdy, the crazy one, green; the harmonica, the visionary, blue). When a network player tries a newcomer\'s material, that stretch of its thread takes the newcomer\'s colour. Top right: the network\'s trust in each newcomer (bars) and what it hears again of each (ticks); top left, the network\'s key as it moves from C to A-flat.'),
  ('counterpoint', f'{ATLAS}/counterpoint.mp4', 'a living score',
