@@ -368,7 +368,7 @@ for P in PIECES:
         'solos': [so['name'] for so in P.get('solos', [])], 'marks': P.get('marks', []),
         'map_page': f'atlas/maps/{s}.html', 'map_picture': P.get('shadow_pic'), 'map_picture_colourblind': P.get('shadow_pic_cb'), 'map_read_from': P['_map_from'],
         'cross_map_picture': P.get('cross_pic'), 'recording': P['_rec'], 'recording_dry': P['_dry'], 'heard': P['_where'],
-        'video': VID[s]['url'] if s in VID else None, 'ear_records': P['_texts'], 'compose_code': f'pieces/{s}/compose.js',
+        'video': VID[s]['url'] if s in VID else None, 'ear_records': P['_texts'], 'compose_code': f'https://github.com/fractalglow/sound-studio/blob/main/pieces/{s}/compose.js',
         'map_measures': {k: num(v) for k, v in CMP.get(s, {}).items() if k not in ('', 'piece')}})
 json.dump(man, open(f'{S}/studio.json', 'w'), indent=1, ensure_ascii=False)
 
@@ -383,7 +383,7 @@ L = [f'# {SITE}', '', '> Music composed by AI minds (Claude, Opus 5.5, with Coli
      '- data.json: the full record the Workshop runs on, including every score (the studio\'s JSON score grammar) and every pass. 6 MB.',
      '- text/<slug>.<kind>.txt: the ear\'s records for each piece, as written. Kinds: shadow (the map\'s measurements and folds), music (notes, key, lines, relations), report (level and spectrum), rays (heard from four places), cross (a cross-map, where one was made).',
      '- atlas/shadowmaps_compared.csv: seven measures of every map, side by side; definitions in studio.json and on each map page.',
-     '- pieces/<slug>/compose.js: the composer\'s code for each piece. models/*.js: the instruments and spaces. ear/*.py: the ears.', '',
+     '- models/*.js: the instruments, spaces and renderer, on this page. The composers (pieces/<slug>/compose.js), the ears (ear/*.py), the benches and the video scripts are in the GitHub repo, https://github.com/fractalglow/sound-studio, with their history.', '',
      '## How to read a shadowmap', '- Time runs down and across from the same start. Brightness: how alike two 0.5 s moments are (cosine of pitch-class profiles, averaged over 3 s). Colour: red toward the home key, green balanced, blue away.',
      '- Bright away from the diagonal is a return. Gold lines: folds (a stretch that returns). Teal: mirror folds (it returns reversed).',
      "- Fold equation: d' = d x (1 - A). A return d seconds later with affinity A feels d' away.",
@@ -396,7 +396,7 @@ for P in PIECES:
     L.append(f'- {P["title"]} ({P.get("made", "")}, {mmss(P["_len"])}): {first_sentence(P["_aim"], 220)} Map: atlas/maps/{s}.html. Records: ' + ', '.join(P['_texts'].values()) + (f'. Video: {VID[s]["url"]}' if s in VID else '') + '.')
 L += ['', '## Videos', f'They live on a page of their own{": " + VPAGE if VPAGE else ""} (the studio reached its size limit); each has its poster here, in videos/<slug>.jpg.'] + [f'- {v["title"]} ({v["kind"]}, {mmss(v["seconds"])}): {v["url"]}. {v["what"]}' for v in VID.values()]
 L += ['', '## Experiments (work that is not a piece)'] + [f'- {e[1]} ({e[2]}): {e[3]} Report: experiments/{e[0]}/REPORT.md, with its model, data and figure beside it.' for e in EXPERIMENTS]
-L += ['', '## Code kept only in the GitHub repo', f"The shelved voice's bench ({len(D.get('files_on_github_only', {}).get('files', []))} files under bench/voice/) is in {D.get('files_on_github_only', {}).get('repo', 'the repo')}, not on this page: one version of the page holds at most 512 files."]
+L += ['', '## Code in the GitHub repo', f"This page keeps only the code it runs (models/). The other {len(D.get('files_on_github_only', {}).get('files', []))} code files (composers, ears, benches, video scripts) are in https://github.com/fractalglow/sound-studio, at the same paths: one version of this page holds at most 512 files."]
 L += ['', '## Kept mistakes', f'- {len(D["outtakes"])} outtakes, each with what was found, its cause and the fix (or "open"): studio.json "outtakes", and the Workshop\'s outtakes drawer.',
       '', '## Rules of the studio'] + [f'- {r}' for r in man['rules']] + ['', 'A score you write in the studio\'s grammar (see data.json "example") can be played on the Workshop\'s score desk.']
 open(f'{S}/llms.txt', 'w').write('\n'.join(L) + '\n')

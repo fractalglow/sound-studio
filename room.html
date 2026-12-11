@@ -641,7 +641,9 @@ fetch('data.json').then(r => r.json()).then(D => {
   if (D.timing) TPAIRS = D.timing.pairs;
   if (D.timing) $('#tCheck').innerHTML = D.timing.pairs.map(p => `<li><b>${esc(p.id)}</b>: ${esc(p.check_said)}</li>`).join('');
   if (D.dictionary) $('#dict tbody').innerHTML = D.dictionary.map(d => `<tr><td>${esc(d.term)}</td><td>${esc(d.at)}</td><td>${esc(d.studio)} <code>${esc(d.code)}</code><div class="st">${esc(d.status)}</div></td><td>${esc(d.wrong)}</td></tr>`).join('');
-  $('#files').innerHTML = (D.files || []).map(f => `<a href="${esc(f)}">${esc(f)}</a>`).join(' · ');
+  const G = D.files_on_github_only || { files: [] };
+  $('#files').innerHTML = (D.files || []).map(f => `<a href="${esc(f)}">${esc(f)}</a>`).join(' · ')
+    + (G.files.length ? `<br><br>In the GitHub repo (the composers, ears, benches and video scripts): ` + G.files.map(f => `<a href="${esc(G.blob + f)}" target="_blank" rel="noopener">${esc(f)}</a>`).join(' · ') : '');
   $('#mcal tbody').innerHTML = (D.music_cal || []).map((c, i) => `<tr><td>${esc(c.title)}</td><td>${esc(c.want)}</td><td>${esc(c.got)}<details><summary>full report</summary><pre class="rep">${esc(c.report)}</pre></details></td><td>${c.score ? `<button class="play" data-m="${i}">Play</button>` : ''}</td></tr>`).join('');
   $('#mcal').addEventListener('click', e => { const b = e.target.closest('.play'); if (!b) return; if (b.classList.contains('on')) { stopScore(); return; } const c = D.music_cal[+b.dataset.m]; playScore(c.score, c.title, b, $('#mSaid')); });
   $('#cal tbody').innerHTML = D.calibration.map(c => `<tr><td>${esc(c.test)}</td><td>${+(+c.want).toPrecision(5)}</td><td>${c.got == null ? '–' : +(+c.got).toPrecision(5)}</td><td class="${c.pass ? 'pass' : 'fail'}">${c.pass ? 'matched' : 'missed'}</td></tr>`).join('');

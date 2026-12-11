@@ -309,10 +309,13 @@ FILES = ['models/string.js', 'models/sources.js', 'models/score.js', 'models/ren
          'pieces/lib.js', 'pieces/pass.sh', 'pieces/same-clock/compose.js', 'pieces/one-note/compose.js', 'pieces/converging/compose.js']
 # One version of the studio holds at most 512 files (found 2026-12-10, publishing Heard Late). The shelved voice's bench
 # (bench/voice/, kept since the voice work was shelved) is served from the GitHub repo instead of the page; nothing is lost.
+# From 2026-12-11 the page keeps only the code it runs (models/: the instruments, spaces and renderer the Workshop plays in
+# the browser); the composers, ears, benches and video scripts are linked to the public GitHub repo, where every file is,
+# with its history. Before this the page held a copy of each, and reached its 512-file limit.
 GITHUB = 'https://github.com/fractalglow/sound-studio'
-ELSEWHERE = [f for f in FILES if f.startswith('bench/voice/')]
+ELSEWHERE = [f for f in FILES if not f.startswith('models/')]
 FILES = [f for f in FILES if f not in ELSEWHERE]
-data['files_on_github_only'] = {'repo': GITHUB, 'files': ELSEWHERE}
+data['files_on_github_only'] = {'repo': GITHUB, 'blob': GITHUB + '/blob/main/', 'files': ELSEWHERE}
 for f in FILES:
     os.makedirs(os.path.dirname(f'{S}/{f}'), exist_ok=True)
     shutil.copy(f'{R}/{f}', f'{S}/{f}')
