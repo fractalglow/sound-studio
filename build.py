@@ -343,26 +343,22 @@ MODEL_HASH = hashlib.sha1(b''.join(open(f'{R}/models/{m}', 'rb').read() for m in
 # their recordings were copied to the new keys rather than made again (as before, for changes that provably touch nothing old)
 FOREST_HASH = hashlib.sha1(open(f'{R}/models/forest.js', 'rb').read() + open(f'{R}/models/render_score.js', 'rb').read()).hexdigest()[:10]
 
-def BITRATE(wav, where):
-    # dry copies at 96k since 2026-12-09, when the page reached its 256 MiB limit; since 2026-12-14 (What Returns, the first
-    # piece near ten minutes, when the page reached the limit again) a recording longer than eight minutes is kept at 96k
-    # from the middle and 64k dry
-    long = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', wav], capture_output=True, text=True).stdout.strip()
-    long = float(long or 0) > 480
-    return ('64k' if long else '96k') if where == 'dry' else ('96k' if long else '128k')
-
 def record_score(path, name):
     """One score rendered ahead of time, cached by the score and the models. A score in the forest (models/forest.js,
     which only node runs) is rendered in the forest and dry; any other in the stone hall from the middle and dry."""
     os.makedirs(f'{S}/audio', exist_ok=True); os.makedirs(f'{R}/cache/audio', exist_ok=True)
     sc = open(path, 'rb').read(); forest = json.loads(sc).get('space') == 'forest'; out = {}
-    for where in (('forest', 'dry') if forest else ('middle', 'dry')):
+    # Since 2026-12-14 the page keeps one recording of each score, as heard in its space (the middle of the hall, or the
+    # forest), at 128k: the page reached its 256 MiB limit twice (2026-12-09, 2026-12-14), and Colin left the choice to me.
+    # The dry copies (77 MiB) were the one thing the page can make for itself: the workshop renders any score live in the
+    # browser where it has no recording, as it always has for every pass but the last. Nothing else was removed.
+    for where in (('forest',) if forest else ('middle',)):
         key = hashlib.sha1(sc + MODEL_HASH.encode() + where.encode() + (FOREST_HASH.encode() if forest else b'')).hexdigest()[:12]
         cached = f'{R}/cache/audio/{name}_{where}_{key}.mp3'
         if not os.path.exists(cached):
             wav = f'{R}/cache/audio/tmp_{name}_{where}.wav'
             subprocess.run(['node', f'{R}/models/render_score.js', path, wav, 'middle' if where == 'forest' else where], check=True, capture_output=True)
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav, '-codec:a', 'libmp3lame', '-b:a', BITRATE(wav, where), cached], check=True)   # dry copies at 96k since 2026-12-09: the page reached its 256 MiB limit
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav, '-codec:a', 'libmp3lame', '-b:a', '128k', cached], check=True)
             os.remove(wav)
         shutil.copy(cached, f'{S}/audio/{name}_{where}.mp3'); out[where] = {'url': f'audio/{name}_{where}.mp3', 'key': key}
     return out
