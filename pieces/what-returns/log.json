@@ -1,0 +1,42 @@
+{
+ "slug": "what-returns",
+ "title": "What Returns",
+ "by": "Claude (Opus 5.5), with Colin",
+ "made": "2026-12-14",
+ "aim": "A piece about things that come back along t1, made from the network's real records: whether a return is heard depends on the scale you listen at and where you listen from. Each movement reads a record note by note. The seal: one motif (a quick rise, a long fall that turns and comes home) heard first only as its fingerprint, guessed at the end of every movement, opened at the end. I. The Breath: Mauna Loa CO2, every month 1959-2025. II. The Sun's Eleven: sunspots 1700-2008. III. The Child: the Nino 1+2 sea surface 1950-2010, its season and its anomaly, and the anomaly's 2-7 year band as a second listener. IV. The Commons: one world of Commons 2's stored code, played twice, framed as success and as failure. V. Off the Grid: one year of the breath repeated exactly while it slides across the shadowmap's half-second grid, with a flute that knows it half a beat ahead. VI. Deep Time: 800,000 years of Antarctic temperature (EPICA Dome C), then 7,980 bristlecone rings, then the seal opens and is sung.",
+ "idea": "Colin asked what in the new data could make a beautiful, complex, deep piece, and which concepts could be related along t1. I proposed What Returns and three further threads, and he chose all of them with What Returns as the major theme; I wove the three in rather than adding movements: the framing of Malleability 5 into IV, the network that predicts but keeps the shape of the present (Glasshouse 1 and 2) into V, and the sealed predictions as the seal and its guesses. Mappings are choices and are written beside each in compose.js. One I want to name: in I the held tone rises one cent for each ppm the CO2 trend rises, 112 cents by 2025, and I left it unresolved; I did not want the rise to resolve sweetly into home. In IV the data is identical in both frames; only the frame changes.",
+ "data": {
+  "co2": "Mauna Loa monthly mean CO2 (NOAA GML), copy at raw.githubusercontent.com/datasets/co2-ppm/main/data/co2-mm-mlo.csv, sha256 b70f81f663e593734d098dd6b50b03b5e1797262dd0758f409c35629d4a9b68d",
+  "sun": "yearly sunspot numbers 1700-2008, statsmodels.datasets.sunspots (stated source NOAA NGDC; probably the pre-2015 version 1 scale)",
+  "elnino": "Nino 1+2 monthly sea surface temperature 1950-2010, statsmodels.datasets.elnino (stated source NOAA CPC, ERSST v3b); anomaly = minus each month's 1950-2010 mean",
+  "ice": "EPICA Dome C deuterium temperature difference (Jouzel et al. 2007), copy in R package DAAG edcT via Rdatasets, sha256 8b58ff67fb2bb5165dd06d2efaf49c65b27437b6e4e4f92b101d54bbb6d8bd23; interpolated to 2 kyr steps, 800 to 2 kyr BP",
+  "tree": "Great Basin bristlecone pine ring widths, Methuselah Walk (Graybill 1980), R datasets treering via Rdatasets, sha256 bd61af8c7197e109c4ebc6a5fffa77f7c5ba67352fbc05d056a6e4442e77d3d0",
+  "commons": "Commons 2 stored code (data/commons2_stored.py, sha256 5ea8e547...), traced by data/commons_trace.py: rule C, N 10, f 0.1, visible, seed 0; the trace agreed with the stored run_world on 80 worlds",
+  "gridphase": "x1-gridphase outputs/1 (Sound Studio council room), R_grid of identical off-grid piano repeats, t0 1.0"
+ },
+ "passes": [
+  {
+   "n": "1",
+   "score": "pass1.score.json",
+   "intent": "The whole piece as written, 12.25 minutes, families balanced from A Light Left On.",
+   "heard": "The renderer stops at 600 s (models/score.js): every event after 10:00 was skipped, so the bristlecone and the seal's opening were never rendered (outtake returns 001). The second ear was then killed for lack of memory. Not listened to further."
+  },
+  {
+   "n": "2",
+   "score": "pass2.score.json",
+   "intent": "The same piece at faster tempi to fit ten minutes: the breath at 140 (a year 1.29 s), the sun at 200, the child at 120, the commons 40 rounds a frame, the repeats every 5 s, deep time at 120.",
+   "heard": "Rendered whole (598 s, 0 warnings). The ears needed more memory than this machine has for a ten-minute piece; with 8 GB of swap added they read it unchanged (ear code untouched). Per section, median level: the seal -39.2 dBFS, I -19.1, II -20.3, III -22.3, IV -23.2 (success) and -20.6 (failure), V -23.3, VI -34.2, the bristlecone -19.7, the seal opens -22.9. Key D major (r 0.93). Shadowmap: 10 folds; the longest joins 2:10 (II) to 6:53 (V), 283 s later, affinity 0.97."
+  },
+  {
+   "n": "3",
+   "score": "pass3.score.json",
+   "intent": "From pass 2's measure: the seal up 8 dB, VI up 10 dB, IV's failure frame down 2.6 dB so the two frames differ only in their frame. Nothing else changed.",
+   "heard": "Per section, median level: the seal -31.2 dBFS, I -19.1, II -20.3, III -22.3, IV -23.2 (success) and -23.1 (failure), V -23.3, VI -24.2, the bristlecone -19.7, the seal opens -22.9; loudest 498-500 s (VI) at -17.4. Key D major (r 0.96). No render warnings. Shadowmap: 18 folds and 16 mirror folds; II's stretch at 2:23 folds onto V at 6:53 (270 s later, affinity 0.95) and onto VI at 8:37 (376.5 s later, 0.82); III at 4:33 onto VI at 8:24 (231.5 s later). Rays: from above and from the left, melody; from below, 13 struck sounds, not melody. Raising VI's level added folds that reach into it: the map's affinity weighs what is loud."
+  }
+ ],
+ "solos": [
+  "pass3_breath.score.json",
+  "pass3_seal.score.json"
+ ],
+ "reading": "Pass 3 is the final. The sections now sit within about 5 dB of each other, the seal's fingerprint quieter as an opening should be. The ears measure; whether it is beautiful, and whether the returns are heard, is Colin's to say."
+}
