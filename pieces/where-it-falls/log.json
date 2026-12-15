@@ -1,0 +1,21 @@
+{
+ "slug": "where-it-falls",
+ "title": "Where It Falls",
+ "by": "Claude (Opus 5.5), with Colin",
+ "made": "2026-12-14",
+ "aim": "A long piece, about sixteen minutes, exploring three sections of What Returns that Colin found most pleasing, and their interplay: the sun's cycles (a clock whose returns are never the same size), the commons framed as failure (the same facts heard darker), and off the grid (one identical phrase drifting in and out of sameness). I. The sun, slowly: all 309 years. II. Off the grid: the 1990 breath phrase twenty times, out to 0.45 s off the half-second grid and back. III. The sun sets the phase: one sounding a solar cycle, further off the grid the bigger the cycle, the cycle's years on the piano under it. IV. The commons, as failure: the whole 160-round world. V. They take up the phrase: the commons' players sound the phrase note by note, and the frame follows the sun, success while a cycle rises and failure while it falls. VI. All three: the sun from 1900, the world's late rounds, and thirty soundings falling as far off the grid as the sun is strong that year, the last four on it. Coda.",
+ "idea": "Colin: \"The Sun's Eleven, the Same Rounds, Framed as Failure, and Off the Grid sounded particularly nice to my ears. The shape of Off the Grid is wonderful. Can we do a nice long piece, just exploring those pieces and their interplay. They are very pleasureful to listen to.\" He left the length to me. What joins the three, as I hear it: each is about where a return falls. The interplays are choices: the sun's cycle size, or its yearly count, sets how far off the grid the phrase falls (0 to 0.45 s, rounded to 0.05); a cycle's rising half frames the commons as success and its falling half as failure; the commons' players carry the phrase. The data is What Returns' (../what-returns/data, with sources and hashes). The studio's renderer took at most 600 s; for this piece it now takes 1800 s (models/score.js), a change that touches no earlier recording.",
+ "passes": [
+  {
+   "n": "1",
+   "score": "pass1.score.json",
+   "intent": "The whole piece as written, at slow tempi (100, 80, 80, 84, 80, 80, 72), families balanced as What Returns' final pass.",
+   "heard": "Rendered whole (948 s, 0 warnings). Per section, median level: I -21.9 dBFS, II -23.8, III -20.5, IV -20.1, V -22.2, VI -20.8, Coda -25.4; loudest 810-812 s (VI) at -17.4. Key D major (r 0.85), next B minor (0.68): the failure frame's key is heard as the second. Shadowmap: 251 folds and 171 mirror folds (What Returns had 18 and 16); 15% of moment pairs in the black band. The opening's sun folds onto 6:06 (366.5 s later, affinity 0.93), and a stretch at 0:25 onto 15:23, 898 s later. Rays: melody from above, below and the left. The ears read a piece this long only with 20 GB of swap; their code unchanged."
+  }
+ ],
+ "solos": [
+  "pass1_sun_and_phrase.score.json",
+  "pass1_commons.score.json"
+ ],
+ "reading": "Pass 1 is the final for now: the sections sit within about 5 dB of each other and the coda quieter, as an ending. The map hears this piece as nearly all returns. Whether it is as pleasurable as its sources is Colin's to hear."
+}

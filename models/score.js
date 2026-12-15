@@ -228,10 +228,10 @@ function _defaultPlace(e) {                      // where a sound stands in the 
 // opts.room: null for the dry studio, or {listener: 'near' | 'middle' | 'mouth', cave: true}; it overrides score.room.
 function renderScore(score, sr = 44100, opts = {}) {
   const said = [], warn = msg => said.push('warning: ' + msg);
-  const len = Math.min(600, Math.max(0.5, +score.length || 0));
+  const len = Math.min(1800, Math.max(0.5, +score.length || 0));
   if (!score.length) warn('no "length" given; using the last event plus 6 s');
   const events = expandScore(score, warn);
-  const total = score.length ? len : Math.min(600, Math.max(1, ...events.map(e => (+e.t || 0) + 6)));
+  const total = score.length ? len : Math.min(1800, Math.max(1, ...events.map(e => (+e.t || 0) + 6)));
   const N = Math.round(total * sr);
   const roomSpec = opts && 'room' in opts ? opts.room : (score.room || null);   // score.room false: dry, whatever the listener chose
   const stems = {}, stem = p => stems[p] || (stems[p] = { L: new Float32Array(N), R: new Float32Array(N) });
