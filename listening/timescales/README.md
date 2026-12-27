@@ -21,6 +21,17 @@ no string or reed to model: the sounding thing is an age. It has no score, no pa
 - What surrounds you (the bedrock, the caldera, this year's grass, your own lifetime) is a held note, not a stroke.
 - Turned to "On its way", pitch means nearness instead of age. With time flowing, every note sinks as its thing gets older.
 
+## Choices added later on 27 December 2026
+Colin: "Let's keep all futures open by giving all of those options for the user." Nothing was taken away; the first behavior is still the default.
+- **Which way time runs.** Backward, every note climbs as its thing gets younger, then stops at the moment it began.
+- **What becomes of things.** *Keep going*: nothing alive now ever ends. *Can end*: trees reach about the greatest age known for their kind
+  (1,000 years, a round figure), grass starts over each spring, and an ended thing is a quarter as loud. *Chance*: one made-up future, drawn at random.
+  It never draws an ending for the listener.
+- **Sound made for** a phone speaker or headphones. Headphones removes the added volume and overtones described below. Pitches are the same.
+- While time runs, each thing also sounds at the moment it begins or ends.
+
+The recording and `listen.js` here are from before these choices.
+
 ## Heard, and kept
 - The first version was silent for its first listener. It was playing in a remote browser whose sound stayed on the far computer. Not a fault in the sound.
 - While that was unknown, the volume was more than doubled and extra overtones were added to the deep notes so a phone speaker could carry them.
