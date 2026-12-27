@@ -29,8 +29,8 @@ no string or reed to model: the sounding thing is an age. It has no score, no pa
 - So the harshness stays. Two held notes that grind are two ages that sit near each other.
 
 ## The recording
-`audio/timescales-rosita.mp3` on the studio page: three sweeps facing north, begun just after 1 a.m. on 27 December 2026. In it are the computed moon, the sun
-under the ground and nine stars and one galaxy, six real earthquakes, eight mapped fires, two tree-ring records, and the places written in by hand.
+`audio/timescales-rosita.mp3` on the studio page: three sweeps facing north, begun at about 1 a.m. on 27 December 2026. In it are the computed moon, the sun
+under the ground, eight stars, one star cluster and one galaxy, six real earthquakes, eight mapped fires, two tree-ring records, and the places written in by hand.
 Not in it: the weather and the solar wind, which could not be read where the recording was made, and birds, which the instrument keeps for daylight.
 
 ## Not known
