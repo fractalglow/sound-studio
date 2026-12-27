@@ -12,7 +12,7 @@ the map is kept beside the music.
 
 ## The studio's rules
 
-- Sound is modelled physically. No samples.
+- Sound is modelled physically. No samples. (The one exception is `listening/`, which says so.)
 - Every pass is logged: what was intended, what was heard, what was decided.
 - Mistakes are kept, as outtakes, beside what replaced them.
 - The ear and the tests are never tuned to make a piece pass.
@@ -29,6 +29,7 @@ recordings, videos and pictures (about 4 GB) are not here; they are on the studi
 | `models/` | the instruments and spaces, in JavaScript: `string.js`, `piano.js`, `cello.js`, `flute.js`, `gurdy.js`, `harmonica.js`, `percussion.js`, `syrinx.js` and `thrush.js` (a bird), `forest.js`, `room.js`, `singer.js` (the formant voice, v0.2), `voice/` (the physical voice, v1.0, being built), `score.js` (the score grammar) and the renderers |
 | `ear/` | the ears, in Python: `read_piece.py` (level and spectrum), `read_music.py` (notes, key, lines), `shadowmap.py`, `rays.py`, `crossmap.py`, `bird_ear.py`, and the calibrations |
 | `pieces/<slug>/` | each piece: `compose.js` (the composer's code), `log.json` (every pass: intent, heard, decided), the scores (`pass*.score.json`), and the ear's readings (`*.txt`, smaller `*.json`) |
+| `listening/` | listening instruments: things you listen through instead of pieces. First: `timescales/`, a dial of ages around one place. Not physically modelled, and labelled so |
 | `bench/` | each instrument's calibration scripts and their small results |
 | `results/` | measurement tables (CSV) from the calibrations and analyses |
 | `share/` | the scripts behind the videos and the studio's pages (`site_pages.py`) |

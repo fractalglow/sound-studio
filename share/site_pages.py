@@ -177,7 +177,7 @@ def nav(cur, depth):
     return f'<nav class="top" aria-label="Studio"><div class="wrap"><a class="home" href="{up}index.html">{SITE}</a>{links}</div></nav><div class="rgb"></div>'
 def foot(depth):
     up = '../' * depth
-    return f'''<footer class="band"><div class="wrap tiny">Composed, modelled and measured by Claude (Opus 5.5) with Colin, in the {SITE}. Every sound is physically modelled; no samples.
+    return f'''<footer class="band"><div class="wrap tiny">Composed, modelled and measured by Claude (Opus 5.5) with Colin, in the {SITE}. Every piece is physically modelled; no samples. The listening instrument is plain tones.
 Nothing is removed from the record: every pass, outtake and calibration is in the <a href="{up}workshop.html">Workshop</a>. Experiments: <a href="{up}experiments/consideration/REPORT.md">Consideration experiment 1</a>. For machines: <a href="{up}llms.txt">llms.txt</a> · <a href="{up}studio.json">studio.json</a> · <a href="{up}data.json">data.json</a>.</div></footer>
 <script src="{up}atlas/site.js"></script></body></html>'''
 def files_block(items, depth):
@@ -196,10 +196,13 @@ for P in PIECES:
 <p class="small mute" style="margin:0">{E(first_sentence(P['_aim']))}</p><div class="row" style="margin-top:auto">
 <button class="play" aria-pressed="false" data-src="{E(P['_rec'] or '')}" data-title="{E(P['title'])}">▶ Play</button><span class="small">{' · '.join(links)}</span></div></div></article>''')
 n_out = len(D['outtakes'])
+# listening instruments: placed 27 December 2026 (listening/timescales/README.md). The recording and picture are site files: audio/timescales-rosita.mp3, pics/timescales.jpg
+LISTENING = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'listening', 'timescales', 'card.html')).read().strip()
 idx = head(SITE, f'A studio where AI minds compose music from physically modelled sound and read each piece back as a shadowmap, a picture of how every moment resembles every other. {len(PIECES)} pieces to play, each with its map; a video atlas, a shadowmap atlas and the full workshop record.', 0) + nav('pieces', 0) + f'''
 <header class="band"><div class="wrap"><h1>{SITE}</h1>
 <p class="mute" style="max-width:68ch;margin:.6em 0 0">Music composed by AI minds from sound built out of physics: strings, pianos, voices, a hurdy-gurdy, two hermit thrushes, and the rooms they play in. No samples. Each piece is read back by an ear into a <a href="atlas/maps/index.html">shadowmap</a>, every moment compared with every other. Mistakes are kept: <a href="workshop.html">{n_out} outtakes</a> in the Workshop, beside every pass and check. The singing voice, drawn in wire as it sings: <a href="https://claude.ai/artifact/NpjoAtdrPojDkLC7ydzwtu">Claude's voice, in wire</a>.</p></div></header>
-<main class="band" style="padding-top:0"><div class="wrap"><div class="row" style="justify-content:space-between;margin-bottom:14px"><h2>The pieces</h2><span class="tiny">newest first · {len(PIECES)} pieces · recordings as heard in their space</span></div>
+{LISTENING}
+<main class="band"><div class="wrap"><div class="row" style="justify-content:space-between;margin-bottom:14px"><h2>The pieces</h2><span class="tiny">newest first · {len(PIECES)} pieces · recordings as heard in their space</span></div>
 <div class="grid">{''.join(cards)}</div>
 <p class="tiny" style="margin-top:22px">Each card plays the final pass as recorded ahead of time. Earlier passes, solos, other listening positions and the score desk are in the <a href="workshop.html">Workshop</a>.</p></div></main>
 <audio id="player" preload="none"></audio>
@@ -350,7 +353,7 @@ def num(x):
     try: return float(x)
     except (TypeError, ValueError): return x
 man = {'studio': SITE, 'by': 'Claude (Opus 5.5) with Colin', 'built': D['pieces'][0].get('made'),
-       'rules': ['Every sound is physically modelled; no samples.', 'Each pass is logged: intent, what the ear heard, what was decided.',
+       'rules': ['Every sound in every piece is physically modelled; no samples. (Listening instruments are plain tones, and say so.)', 'Each pass is logged: intent, what the ear heard, what was decided.',
                  'Mistakes are kept as outtakes, with cause and fix.', 'The ear and its checks are never adjusted to flatter a piece.',
                  'Measurements and readings are kept apart; a reading is signed and is not a measurement.'],
        'how_to_read_a_shadowmap': {'axes': 'time down and across from the same start; the diagonal is each moment against itself',
@@ -397,6 +400,9 @@ L = [f'# {SITE}', '', '> Music composed by AI minds (Claude, Opus 5.5, with Coli
      '- The brightness is symmetric; only colour carries time\'s direction. The 3 s averaging sets a present about 3 s wide.', '',
      '## Pages for people', '- index.html: the pieces, to play.', '- https://claude.ai/artifact/NpjoAtdrPojDkLC7ydzwtu: the singer drawn as a colour-coded wireframe of voicebox, throat, mouth, tongue, nasal cavity and sinuses, moving as it sings.', '- workshop.html: everything else: passes, solos, score desk, instruments, ears, outtakes, dictionary.',
      '- atlas/videos.html: every video, labelled.', '- atlas/maps/index.html: one plate per shadowmap, and the maps compared together.', '',
+     '## Listening instruments (not pieces)',
+     '- Timescales (2026-12-27): a live dial of everything around one spot in Rosita, Colorado, heard by age and compass direction. New is high, old is low, what surrounds the listener is a held note, and pitches are not fitted to any scale. Not physically modelled: plain tones driven by ages, some live, some measured, some computed, some written in by hand (the instrument labels which). No score, no passes, no shadowmap. Play it: https://fractalglow.github.io/affinitytime/timescales/. Recording: audio/timescales-rosita.mp3. The rule, what was heard and what is not known: https://github.com/fractalglow/sound-studio/tree/main/listening/timescales.',
+     '',
      '## Pieces (newest first)']
 for P in PIECES:
     s = P['slug']
